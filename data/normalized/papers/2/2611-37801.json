@@ -1,0 +1,35 @@
+{
+  "type": "paper",
+  "slug": "2611-37801",
+  "name": "Generating Graphs for a Reason: Explanation-Conditioned Adapters for Discrete Flow Matching",
+  "summary": "Generative models based on discrete flow matching can now efficiently produce molecular graphs for a specified target property. The properties of a graph often result from particular structural mot...",
+  "description": "Generative models based on discrete flow matching can now efficiently produce molecular graphs for a specified target property. The properties of a graph often result from particular structural motifs within it. However, since different motifs can lead to the same property value, conditioning on the value alone offers no control over which of them a generated graph contains. For predictive models, such motifs can be identified using methods from explainable artificial intelligence (XAI), a field that aims to explain why a model makes a given prediction. In this work, we use the explanations...",
+  "tags": [
+    "arxiv",
+    "cs.LG"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv abstract",
+      "href": "https://arxiv.org/abs/2611.37801v1"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-11-27",
+      "type": "paper",
+      "title": "Published on arXiv",
+      "description": "Listed in category cs.LG.",
+      "href": "https://arxiv.org/abs/2611.37801v1"
+    }
+  ],
+  "authors": [
+    "Jonas Teufel",
+    "Clemens Binz",
+    "Pascal Friederich"
+  ],
+  "paperId": "2611.37801",
+  "category": "cs.LG",
+  "publishedAt": "2026-11-27",
+  "abstract": "Generative models based on discrete flow matching can now efficiently produce molecular graphs for a specified target property. The properties of a graph often result from particular structural motifs within it. However, since different motifs can lead to the same property value, conditioning on the value alone offers no control over which of them a generated graph contains. For predictive models, such motifs can be identified using methods from explainable artificial intelligence (XAI), a field that aims to explain why a model makes a given prediction. In this work, we use the explanations..."
+}

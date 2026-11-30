@@ -1,0 +1,37 @@
+{
+  "type": "paper",
+  "slug": "2611-37857",
+  "name": "Monitoring Activations for Real-Time Detection of Cyber Misuse",
+  "summary": "A large language model (LLM) that helps a defender secure a system can also assist a user attempting to compromise it. To prevent harmful misuse of LLMs, monitors can be used to recognize when a us...",
+  "description": "A large language model (LLM) that helps a defender secure a system can also assist a user attempting to compromise it. To prevent harmful misuse of LLMs, monitors can be used to recognize when a user starts misusing it and when the LLM starts to provide harmful assistance. However, using a second LLM to check each step of an agentic interaction adds significant inference cost and latency often making this impractical. We introduce Iris Cyber Probe (ICP), a small recurrent classifier that reads the deployed model's activations at every token. We train ICP on top of Beam-501B-A23B using over...",
+  "tags": [
+    "arxiv",
+    "cs.CR"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv abstract",
+      "href": "https://arxiv.org/abs/2611.37857v1"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-11-27",
+      "type": "paper",
+      "title": "Published on arXiv",
+      "description": "Listed in category cs.CR.",
+      "href": "https://arxiv.org/abs/2611.37857v1"
+    }
+  ],
+  "authors": [
+    "Carlo Alfano",
+    "Adam Stein",
+    "Neil Gollapudi",
+    "David Renardy",
+    "Nick Fram"
+  ],
+  "paperId": "2611.37857",
+  "category": "cs.CR",
+  "publishedAt": "2026-11-27",
+  "abstract": "A large language model (LLM) that helps a defender secure a system can also assist a user attempting to compromise it. To prevent harmful misuse of LLMs, monitors can be used to recognize when a user starts misusing it and when the LLM starts to provide harmful assistance. However, using a second LLM to check each step of an agentic interaction adds significant inference cost and latency often making this impractical. We introduce Iris Cyber Probe (ICP), a small recurrent classifier that reads the deployed model's activations at every token. We train ICP on top of Beam-501B-A23B using over..."
+}

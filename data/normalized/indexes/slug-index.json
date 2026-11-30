@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T10:07:58.889Z",
+  "generatedAt": "2026-11-30T11:24:32.861Z",
   "entries": {
     "automatic1111-stable-diffusion-webui": {
       "slug": "automatic1111-stable-diffusion-webui",
@@ -176,224 +176,246 @@
         "jupyter notebook"
       ]
     },
-    "2611-34811": {
-      "slug": "2611-34811",
-      "typedId": "paper/2611-34811",
-      "name": "HOG-WAM: Improving Visual Robustness through Future Gradient Prediction",
+    "2611-37801": {
+      "slug": "2611-37801",
+      "typedId": "paper/2611-37801",
+      "name": "Generating Graphs for a Reason: Explanation-Conditioned Adapters for Discrete Flow Matching",
       "type": "paper",
-      "summary": "World-action models jointly predict future observations and actions, yet visual corruption can disrupt the resulting policies. We introduce HOG-WAM, which adds future Histograms of Oriented Gradien...",
-      "tags": [
-        "arxiv",
-        "cs.CV"
-      ]
-    },
-    "2611-34813": {
-      "slug": "2611-34813",
-      "typedId": "paper/2611-34813",
-      "name": "Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models",
-      "type": "paper",
-      "summary": "Video generation models are increasingly evaluated as visual reasoners: given a first frame and a natural-language prompt, can the model produce the video in which the specified task is carried out...",
-      "tags": [
-        "arxiv",
-        "cs.CV"
-      ]
-    },
-    "2611-34816": {
-      "slug": "2611-34816",
-      "typedId": "paper/2611-34816",
-      "name": "Transferring Architecture as an Optimization Prior",
-      "type": "paper",
-      "summary": "Initialization determines the optimization \"fate\" of a model, going far beyond just setting the scale of its weights. It establishes a fundamental initial geometry over the input data, dictating ce...",
+      "summary": "Generative models based on discrete flow matching can now efficiently produce molecular graphs for a specified target property. The properties of a graph often result from particular structural mot...",
       "tags": [
         "arxiv",
         "cs.LG"
       ]
     },
-    "2611-34830": {
-      "slug": "2611-34830",
-      "typedId": "paper/2611-34830",
-      "name": "Not all world models can doubt: how training objective and architecture shape epistemic uncertainty in JEPA and RSSM world models",
+    "2611-37828": {
+      "slug": "2611-37828",
+      "typedId": "paper/2611-37828",
+      "name": "Explanation-Guided Distillation for Human-Aligned LLM-Judges",
       "type": "paper",
-      "summary": "World models predict how an environment responds to actions, so that candidate actions can be evaluated before execution. Executed actions, or decisions, taken in this manner are only as reliable a...",
-      "tags": [
-        "arxiv",
-        "cs.LG"
-      ]
-    },
-    "2611-34831": {
-      "slug": "2611-34831",
-      "typedId": "paper/2611-34831",
-      "name": "Repairing the Trustworthiness of Distilled Language Models",
-      "type": "paper",
-      "summary": "Knowledge distillation enables the deployment of large language models through smaller student models, but the compression process can introduce regressions in trustworthiness even when downstream...",
-      "tags": [
-        "arxiv",
-        "cs.CL"
-      ]
-    },
-    "2611-34841": {
-      "slug": "2611-34841",
-      "typedId": "paper/2611-34841",
-      "name": "Knowledge-Base Gradient Descent: Self-Structuring Learning through Question Answering",
-      "type": "paper",
-      "summary": "We consider the problem of constructing knowledge bases for applications based on large language models, in which the structure of a knowledge base determines how an application can retrieve and co...",
+      "summary": "Large language models (LLMs) are increasingly used as automated evaluators designed to emulate human judgment, yet reliably matching human ratings remains a challenge. Prompted LLM judges often lac...",
       "tags": [
         "arxiv",
         "cs.AI"
       ]
     },
-    "2611-34843": {
-      "slug": "2611-34843",
-      "typedId": "paper/2611-34843",
-      "name": "Probing Visual Idiosyncrasies in Text-to-Image Models",
+    "2611-37841": {
+      "slug": "2611-37841",
+      "typedId": "paper/2611-37841",
+      "name": "Generalization, Explainability and Limitation of Weight-Space Programming",
       "type": "paper",
-      "summary": "Text-to-Image (T2I) models turn short text descriptions into images, and the leading models now produce images of comparable visual quality. Whether their outputs still carry model-specific charact...",
-      "tags": [
-        "arxiv",
-        "cs.CV"
-      ]
-    },
-    "2611-34852": {
-      "slug": "2611-34852",
-      "typedId": "paper/2611-34852",
-      "name": "DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents",
-      "type": "paper",
-      "summary": "Deep research agents gather information from multiple sources and synthesize it into reports on complex, open-ended questions. Existing benchmarks assess report quality along several dimensions, bu...",
-      "tags": [
-        "arxiv",
-        "cs.CL"
-      ]
-    },
-    "2611-34858": {
-      "slug": "2611-34858",
-      "typedId": "paper/2611-34858",
-      "name": "From Prediction to Decision: Decision-Focused Fine-Tuning of Autoregressive Tabular Transformers for Cost-Sensitive Financial Events",
-      "type": "paper",
-      "summary": "Autoregressive transformers trained on tokenized tabular event streams are a simple and strong baseline for predicting financial events such as fraud. Yet institutions do not act on probabilities;...",
+      "summary": "The surprising ability of large language models (LLMs) to work directly on the weights of neural networks, known as weight-space programming, may be a genuine capability, or a limited one that is l...",
       "tags": [
         "arxiv",
         "cs.LG"
       ]
     },
-    "2611-34862": {
-      "slug": "2611-34862",
-      "typedId": "paper/2611-34862",
-      "name": "BOP-Refer: Benchmark for Monocular 3D and 2D Object Grounding",
+    "2611-37849": {
+      "slug": "2611-37849",
+      "typedId": "paper/2611-37849",
+      "name": "ADEPT: Expert-Guided Policy Learning for Visual Game Agents via Action-Focused Step-Level Supervision",
       "type": "paper",
-      "summary": "We introduce BOP-Refer, the first benchmark for monocular 3D and 2D grounding of everyday and industrial objects sourced from 9 diverse BOP datasets. We pair images from these datasets with VLM-gen...",
+      "summary": "Training visual game agents that map multimodal observations directly to native keyboard-and-mouse actions is challenging: offline imitation suffers from costly data collection, diluted action supe...",
       "tags": [
         "arxiv",
-        "cs.CV"
+        "cs.AI"
       ]
     },
-    "2611-34864": {
-      "slug": "2611-34864",
-      "typedId": "paper/2611-34864",
-      "name": "RePace: Reasoning about Demonstration Speedup for Faster Vision-Language-Action Policies",
+    "2611-37854": {
+      "slug": "2611-37854",
+      "typedId": "paper/2611-37854",
+      "name": "ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision",
       "type": "paper",
-      "summary": "Since vision-language-action (VLA) policies can inherit the slow pace of human demonstrations, accelerating these demonstrations before fine-tuning can lead to faster VLA policies without an additi...",
+      "summary": "Vision-language-action and world-action models have advanced robotic manipulation by learning from large-scale demonstrations. Yet extending this recipe to humanoids is challenging: whole-body demo...",
       "tags": [
         "arxiv",
         "cs.RO"
       ]
     },
-    "2611-34868": {
-      "slug": "2611-34868",
-      "typedId": "paper/2611-34868",
-      "name": "A Survey of Security, Privacy, and Ethics of Large Language Models in Telecom",
+    "2611-37857": {
+      "slug": "2611-37857",
+      "typedId": "paper/2611-37857",
+      "name": "Monitoring Activations for Real-Time Detection of Cyber Misuse",
       "type": "paper",
-      "summary": "Large Language Models (LLMs) are increasingly integrated into telecommunications for customer service, network analytics, and operational support. While offering efficiency and innovation, their de...",
+      "summary": "A large language model (LLM) that helps a defender secure a system can also assist a user attempting to compromise it. To prevent harmful misuse of LLMs, monitors can be used to recognize when a us...",
       "tags": [
         "arxiv",
         "cs.CR"
       ]
     },
-    "2611-34870": {
-      "slug": "2611-34870",
-      "typedId": "paper/2611-34870",
-      "name": "Shape-Aware Three-Way Merge for RDF Knowledge Graphs: The schema defines the conflict: an implementation and evaluation",
+    "2611-37870": {
+      "slug": "2611-37870",
+      "typedId": "paper/2611-37870",
+      "name": "Parvulus: A 10M-Scale World Action Model for Robot Manipulation",
       "type": "paper",
-      "summary": "Merging RDF serializations creates ordering conflicts and misses semantic ones. We describe and evaluate a three-way merge in which the schema defines a conflict: set algebra combines canonical tri...",
+      "summary": "Vision-based robot manipulation increasingly relies on multi-billion parameter models. However, standard imitation learning uses capacity inefficiently. In this work, we show that latent physical g...",
       "tags": [
         "arxiv",
-        "cs.DB"
+        "cs.RO"
       ]
     },
-    "2611-34875": {
-      "slug": "2611-34875",
-      "typedId": "paper/2611-34875",
-      "name": "How Much Do Coding Agents Over-Edit, and Why? An Empirical Study of Unneeded Edits in Repository-Level Agent Patches",
+    "2611-37881": {
+      "slug": "2611-37881",
+      "typedId": "paper/2611-37881",
+      "name": "Puns Lost in Translation: A Location-Based Measure and Benchmark for English-French Pun Translation",
       "type": "paper",
-      "summary": "Agent patches are larger than developers', which is widely read as over-editing. But patch size does not say whether the extra edits are needed, what they are, or where they come from. We introduce...",
+      "summary": "Existing machine translation measures and LLM-as-a-judge setups focus on global fluency and adequacy, so they fail to assess whether English-French translations preserve a pun or wordplay. Pun tran...",
       "tags": [
         "arxiv",
-        "cs.SE"
+        "cs.CL"
       ]
     },
-    "2611-34887": {
-      "slug": "2611-34887",
-      "typedId": "paper/2611-34887",
-      "name": "Interpretable and Accurate Hybrid Decision Trees with Selective Case-Based Splits",
+    "2611-37905": {
+      "slug": "2611-37905",
+      "typedId": "paper/2611-37905",
+      "name": "Neurosymbolic disaster assessment from satellite imagery",
       "type": "paper",
-      "summary": "Decision trees are among the most well-known interpretable models in Machine Learning. Over the years, a wide variety of strategies have been proposed to define split conditions within the greedy l...",
-      "tags": [
-        "arxiv",
-        "cs.LG"
-      ]
-    },
-    "2611-34899": {
-      "slug": "2611-34899",
-      "typedId": "paper/2611-34899",
-      "name": "Enhancing Maritime Domain Awareness using Latent Space Representations",
-      "type": "paper",
-      "summary": "This work presents a novel application of Earth Observation (EO) embeddings for Maritime Domain Awareness (MDA) from the perspective of the geospatial foundation model TerraMind. By operating direc...",
+      "summary": "After disasters, responders use satellite imagery to quickly assess damage and guide response at scale. As priorities evolve, they need timely answers about affected areas, such as how many homes w...",
       "tags": [
         "arxiv",
         "cs.CV"
       ]
     },
-    "2611-34920": {
-      "slug": "2611-34920",
-      "typedId": "paper/2611-34920",
-      "name": "$μ$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents",
+    "2611-37906": {
+      "slug": "2611-37906",
+      "typedId": "paper/2611-37906",
+      "name": "A Proactive Longitudinal Clinical Agent for ICU Monitoring",
       "type": "paper",
-      "summary": "Voice agents in shared spaces must satisfy interdependent multi-user requests while upholding per-user authority, privacy, and task constraints. Existing evaluations offer limited coverage when par...",
+      "summary": "Intensive care unit (ICU) monitoring requires continuous integration of evolving patient records, yet conventional alarm systems lack comprehensive contextual explanations and patient-specific adap...",
+      "tags": [
+        "arxiv",
+        "cs.AI"
+      ]
+    },
+    "2611-37917": {
+      "slug": "2611-37917",
+      "typedId": "paper/2611-37917",
+      "name": "Training with Honeypots: Reshaping How LLMs Fail Under Adversarial Attacks",
+      "type": "paper",
+      "summary": "Automated red-teaming of Large Language Models (LLMs) commonly relies on attack success rates (ASR) as a proxy for real-world harm, implicitly assuming that judge-detected violations correspond to...",
       "tags": [
         "arxiv",
         "cs.CL"
       ]
     },
-    "2611-34928": {
-      "slug": "2611-34928",
-      "typedId": "paper/2611-34928",
-      "name": "Diverse Alternative Reasoning Traces for Hard Math Problems",
+    "2611-37929": {
+      "slug": "2611-37929",
+      "typedId": "paper/2611-37929",
+      "name": "Sat3D-Bench: Benchmarking Large-Scale 3D Scene Generation from a Single Satellite Image",
       "type": "paper",
-      "summary": "Post-training large language models (LLMs) for mathematical reasoning often relies on accepted traces whose final answers pass a verifier. For hard math problems, however, such traces can be rare u...",
+      "summary": "Generating a large-scale 3D urban scene from a single satellite image requires preserving scene-wide layout, surface appearance, and relative vertical structure. Visual plausibility alone does not...",
       "tags": [
         "arxiv",
-        "cs.CL"
+        "cs.CV"
       ]
     },
-    "2611-34934": {
-      "slug": "2611-34934",
-      "typedId": "paper/2611-34934",
-      "name": "Attack Policy Selection can Mislead Monitor Evaluators",
+    "2611-37934": {
+      "slug": "2611-37934",
+      "typedId": "paper/2611-37934",
+      "name": "A Quantum Duality for Grokking Transformers",
       "type": "paper",
-      "summary": "AI monitors, classifiers that flag dangerous behaviour by AI agents, are often evaluated against transcripts generated by attack policies acting as proxies for dangerous behaviour in deployment. We...",
+      "summary": "We present a quantum duality for Transformers, and use it to study Grokking. This duality originates from the exact correspondence between the kernel formulation of Transformers and coherent-state...",
       "tags": [
         "arxiv",
         "cs.LG"
       ]
     },
-    "2611-34942": {
-      "slug": "2611-34942",
-      "typedId": "paper/2611-34942",
-      "name": "Spectrum Adaptation of AI-Native Autoencoder Communications with Transfer Learning",
+    "2611-37936": {
+      "slug": "2611-37936",
+      "typedId": "paper/2611-37936",
+      "name": "Bench the Weights: Can AI Agents Debug Neural Networks?",
       "type": "paper",
-      "summary": "End-to-end physical-layer learning replaces separate modulation, coding, and detection operations with an autoencoder (AE) that consists of a jointly trained encoder-decoder pair at the transmitter...",
+      "summary": "Weight-space programming, the ability to read a network's weights and edit them directly without gradients, is an emerging capability of coding agents. We introduce Bench the Weights, a benchmark t...",
       "tags": [
         "arxiv",
-        "cs.NI"
+        "cs.LG"
+      ]
+    },
+    "2611-37941": {
+      "slug": "2611-37941",
+      "typedId": "paper/2611-37941",
+      "name": "COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields",
+      "type": "paper",
+      "summary": "Everyday manipulation requires both reasoning and dexterity. A robot must interpret vague instructions, distinguish targets from similar distractors, keep track of progress, and plan spatial arrang...",
+      "tags": [
+        "arxiv",
+        "cs.RO"
+      ]
+    },
+    "2611-37948": {
+      "slug": "2611-37948",
+      "typedId": "paper/2611-37948",
+      "name": "CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation",
+      "type": "paper",
+      "summary": "Since the emergence of vision-language-action (VLA) models, research in generalist robot manipulation has increasingly focused on more complex models, incorporating diverse priors and broader model...",
+      "tags": [
+        "arxiv",
+        "cs.RO"
+      ]
+    },
+    "2611-37952": {
+      "slug": "2611-37952",
+      "typedId": "paper/2611-37952",
+      "name": "Native Position Reindexing for Sparse Attention",
+      "type": "paper",
+      "summary": "Sparse attention typically inherits positional encodings designed for dense attention, despite changing each query's context. Although sparse attention bounds the number of attended keys, these enc...",
+      "tags": [
+        "arxiv",
+        "cs.AI"
+      ]
+    },
+    "2611-37953": {
+      "slug": "2611-37953",
+      "typedId": "paper/2611-37953",
+      "name": "Local Matters: Calibration Requirements in Online Conformal Forecasting",
+      "type": "paper",
+      "summary": "This paper emphasizes the significance of the Local Calibration Requirement (LCR) for probabilistic forecasting models used in real-time, risk-aware decision support. We first formalize different g...",
+      "tags": [
+        "arxiv",
+        "stat.ML"
+      ]
+    },
+    "2611-37955": {
+      "slug": "2611-37955",
+      "typedId": "paper/2611-37955",
+      "name": "Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments",
+      "type": "paper",
+      "summary": "A robot in a household faces heterogeneous uncertainty: unknown object locations, unstated arrangement preferences, and a housemate who might move things by unclear habits. Such settings require pl...",
+      "tags": [
+        "arxiv",
+        "cs.AI"
+      ]
+    },
+    "2611-37957": {
+      "slug": "2611-37957",
+      "typedId": "paper/2611-37957",
+      "name": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
+      "type": "paper",
+      "summary": "As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are often incomplete or constrained, requiring agents to ask...",
+      "tags": [
+        "arxiv",
+        "cs.AI"
+      ]
+    },
+    "huggingface-blog-https-huggingface-co-blog-arm-edge-ai-in-wonderland": {
+      "slug": "huggingface-blog-https-huggingface-co-blog-arm-edge-ai-in-wonderland",
+      "typedId": "news/huggingface-blog-https-huggingface-co-blog-arm-edge-ai-in-wonderland",
+      "name": "Edge AI in wonderland",
+      "type": "news",
+      "summary": "Edge AI in wonderland",
+      "tags": [
+        "news",
+        "huggingface-blog"
+      ]
+    },
+    "mit-news-ai-https-news-mit-edu-2026-new-model-helps-ai-and-humans-team-up-effectively-1130": {
+      "slug": "mit-news-ai-https-news-mit-edu-2026-new-model-helps-ai-and-humans-team-up-effectively-1130",
+      "typedId": "news/mit-news-ai-https-news-mit-edu-2026-new-model-helps-ai-and-humans-team-up-effectively-1130",
+      "name": "A new model helps AI and humans team up effectively",
+      "type": "news",
+      "summary": "MIT researchers developed a system that determines when AI assistance is likely to help or hurt human performance, and offers guidance to improve collaboration.",
+      "tags": [
+        "news",
+        "mit-news-ai"
       ]
     },
     "huggingface-blog-https-huggingface-co-blog-video-trainium3": {

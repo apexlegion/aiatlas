@@ -1,0 +1,37 @@
+{
+  "type": "paper",
+  "slug": "2611-37936",
+  "name": "Bench the Weights: Can AI Agents Debug Neural Networks?",
+  "summary": "Weight-space programming, the ability to read a network's weights and edit them directly without gradients, is an emerging capability of coding agents. We introduce Bench the Weights, a benchmark t...",
+  "description": "Weight-space programming, the ability to read a network's weights and edit them directly without gradients, is an emerging capability of coding agents. We introduce Bench the Weights, a benchmark that tests whether AI agents can debug neural networks in weight space. Each of its 42 problems is a public pretrained network, from seven domains and with up to 230 million parameters, in which a bug-injection agent has placed two or three targeted bugs. The bugs touch at most 3% of the weights, are hard to spot, resist simple workarounds and can be reversed exactly. A solver agent receives the mo...",
+  "tags": [
+    "arxiv",
+    "cs.LG"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv abstract",
+      "href": "https://arxiv.org/abs/2611.37936v1"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-11-27",
+      "type": "paper",
+      "title": "Published on arXiv",
+      "description": "Listed in category cs.LG.",
+      "href": "https://arxiv.org/abs/2611.37936v1"
+    }
+  ],
+  "authors": [
+    "Robin Faro",
+    "Antonio Lopardo",
+    "Andrea Miele",
+    "Aurelien Lucchi",
+    "Ilija Bogunovic"
+  ],
+  "paperId": "2611.37936",
+  "category": "cs.LG",
+  "publishedAt": "2026-11-27",
+  "abstract": "Weight-space programming, the ability to read a network's weights and edit them directly without gradients, is an emerging capability of coding agents. We introduce Bench the Weights, a benchmark that tests whether AI agents can debug neural networks in weight space. Each of its 42 problems is a public pretrained network, from seven domains and with up to 230 million parameters, in which a bug-injection agent has placed two or three targeted bugs. The bugs touch at most 3% of the weights, are hard to spot, resist simple workarounds and can be reversed exactly. A solver agent receives the mo..."
+}
