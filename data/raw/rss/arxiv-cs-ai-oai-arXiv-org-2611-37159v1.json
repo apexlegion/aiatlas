@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2611.37159v1",
+  "fetchedAt": "2026-12-01T19:01:39.672Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2611.37159v1",
+    "title": "Proactive Monitoring and Mitigation of Reward Hacking in Recursively Improving AI via Representational Effective Theory",
+    "link": "https://arxiv.org/abs/2611.37159",
+    "description": "arXiv:2611.37159v1 Announce Type: new Abstract: Future AI systems capable of recursive self-improvement could develop undesirable behaviors that were absent at deployment. In this paper, we use Representational Effective Theory (RET), a recently developed interpretability framework that can learn low-dimensional macrostates and their dynamics from an LLM's hidden-state trajectories, to build guardrails for models that change through training. To evaluate the guardrail pipeline, we prepare a RET monitor on an earlier checkpoint of a coding model, without training on model-generated examples of reward hacking. When reinforcement learning amplifies hacking in a later checkpoint, the unchanged RET monitor detects and localizes the behavior. Further, we visualize the model's RET macrostate trajectories, which provide an interpretable account of how reward hacking unfolds, revealing transitions from problem solving to exploit-related reasoning and implementation. Beyond monitoring and interpretation, we use the prepared RET representation to steer generation, suppressing reward hacking while retaining successful, non-hacking answers. Lastly, we show that RET can guide model training to suppress reward hacking and increase the rate of successful, non-hacking answers compared with unguided training. Together, these results demonstrate how RET can detect, interpret, and mitigate behavioral failures as models change, providing a foundation for guardrails in future recursively self-improving AI systems.",
+    "publishedAt": "2026-12-01",
+    "author": "Muhammed Ustaomeroglu, Guannan Qu",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

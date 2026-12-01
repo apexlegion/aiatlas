@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2605.28301v2",
+  "fetchedAt": "2026-12-01T19:01:39.672Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2605.28301v2",
+    "title": "Better Accuracies, Worse Reasoning: A Step-Level Audit of Medical Chain-of-Thought Distillation",
+    "link": "https://arxiv.org/abs/2605.28301",
+    "description": "arXiv:2605.28301v2 Announce Type: replace Abstract: Chain-of-thought (CoT) distillation trains a smaller model to imitate a teacher's reasoning trace, but it is typically evaluated by final-answer metrics. We ask whether gains in answer quality are accompanied by improvements in the trace. In medical QA, where short answer options can leave a richer clinical justification under-specified, a Qwen3-8B student distilled from a DeepSeek-V3-family teacher improves on MedQA-USMLE answer metrics (SC@64 from 74.7% to 84.1%; expected calibration error (ECE) from 0.096 to 0.034). Yet under a style-blind Kimi-K2.6 judge, its per-question factual step-error rate rises by +16.1 percentage points on average (paired 95% CI [14.5, 17.7]), and two clinical experts independently labelling 450 blinded steps each find a gap of about +13 points. In this primary medical setting, answer quality and trace factuality move in opposite directions. This before-after pattern persists across evaluators, teacher strengths, student scales and families, medical benchmarks, and style, segmentation, and answer-correctness controls. Boundary checks narrow the claim: the risk appears when a compact answer under-constrains the rationale and a capable student can imitate expert-like form without reliably grounding each local claim. Standard answer metrics and aggregate hedging rates do not reveal the shift. When such traces are released or reused, answer-level metrics alone are insufficient.",
+    "publishedAt": "2026-12-01",
+    "author": "Zhaoyang Jiang, Xuanqi Peng, Fei Teng, Zhizhong Fu, Yunsoo Kim, Jiacong Mi, Zicheng Li, Honghan Wu",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

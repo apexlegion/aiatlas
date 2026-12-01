@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2611.05124v2",
+  "fetchedAt": "2026-12-01T19:01:39.672Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2611.05124v2",
+    "title": "The Right Source Is Not Enough: Understanding History Interference in Speech-LLM Memory",
+    "link": "https://arxiv.org/abs/2611.05124",
+    "description": "arXiv:2611.05124v2 Announce Type: replace-cross Abstract: Speech large language models retain past utterances to support multi-turn conversations. Yet remembering an event does not ensure that its information is used only when relevant. We investigate why irrelevant utterances in the dialogue history change answers even when the queried event remains represented. Using controlled changes to dialogue history, linear probes, and activation patching in MOSS-Audio and MiMo-Audio, we find that source associations remain decodable on most distractor errors. In multiple-choice QA, interference can persist in question and option states after later access to the irrelevant utterance is blocked, whereas corresponding open-ended errors nearly disappear under the tested blocking conditions. The score shifts induced by early feed-forward gate interventions depend largely on the attention Key vectors at answer option positions. Redistributing attention over the option tokens shifts answer scores even when the corresponding Values and total attention to these tokens are held fixed. On matched pairs where changing only an irrelevant utterance flips correctness, patching these Keys from a correct run repairs most errors, while jointly transferring Keys and Values from the incorrect run often reproduces the same wrong choice. These findings show that recoverable source associations do not ensure correct evidence use: irrelevant past utterances can influence answer selection through later attention over competing options.",
+    "publishedAt": "2026-12-01",
+    "author": "HongJin Song, Weiqiao Shan, Runwu Shi, Yifei Wu, Yujin Wang, Jiale Luo, Jiasheng Kuang, Xinyu Yang, Zhaoqi Cui, Chuizheng Kong, Ziyu Wu, Guowu Tan, Qiuyu Fang, Chunxiang Jin",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

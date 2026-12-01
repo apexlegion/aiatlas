@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2605.26567v2",
+  "fetchedAt": "2026-12-01T19:01:39.672Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2605.26567v2",
+    "title": "MedGuideX: Internalizing Decision Logic from Executable Guidelines into Large Language Models for Clinical Reasoning",
+    "link": "https://arxiv.org/abs/2605.26567",
+    "description": "arXiv:2605.26567v2 Announce Type: replace Abstract: Clinical practice guidelines (CPGs) encode evidence-based decision logic that clinicians apply by evaluating patient variables, conditional criteria, and recommendation rules. However, existing methods often use CPGs as free-text training data or retrieval sources, underutilizing their procedural decision structure. To better exploit this structure, we introduce a guideline-derived training pipeline that transforms CPG recommendations into executable clinical decision logic and uses it to generate factual and counterfactual question-answering data. These data teach models both guideline-supported decisions and how decisions change under different patient conditions. Post-training a medical LLM on the generated data yields MedGuideX. Across four clinical reasoning benchmarks, MedGuideX achieves a 10.42% relative improvement in average accuracy. Physician evaluation further shows that MedGuideX better recovers clinician-authored reasoning steps and produces physician-preferred rationales in faithfulness, validity, completeness, and conciseness. Overall, our results show that executable decision logic from CPGs can be transformed into scalable supervision for building reliable medical LLMs.",
+    "publishedAt": "2026-12-01",
+    "author": "Yuhao Shen, Lang Cao, Simo Du, Yuqing Wang, Juexiao Zhou, Hao Peng, Yue Guo",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

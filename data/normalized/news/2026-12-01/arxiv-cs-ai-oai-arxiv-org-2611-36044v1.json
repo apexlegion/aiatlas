@@ -1,0 +1,30 @@
+{
+  "type": "news",
+  "slug": "arxiv-cs-ai-oai-arxiv-org-2611-36044v1",
+  "name": "A Masked Future Is Not a Hidden Future: Keeping MXFP8 Attention Causal",
+  "summary": "arXiv:2611.36044v1 Announce Type: cross Abstract: Causal attention must prevent future tokens from influencing earlier predictions, including during parallel training and prompt prefill. Its cost g...",
+  "description": "arXiv:2611.36044v1 Announce Type: cross Abstract: Causal attention must prevent future tokens from influencing earlier predictions, including during parallel training and prompt prefill. Its cost grows quadratically with sequence length, making lower-precision arithmetic an attractive way to accelerate these computations. MXFP8 enables fast eight-bit matrix products on NVIDIA Blackwell GPUs, bu...",
+  "tags": [
+    "news",
+    "arxiv-cs-ai"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv cs.AI",
+      "href": "https://arxiv.org/abs/2611.36044"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-01",
+      "type": "milestone",
+      "title": "Published",
+      "description": "Posted by arXiv cs.AI.",
+      "href": "https://arxiv.org/abs/2611.36044"
+    }
+  ],
+  "source": "arXiv cs.AI",
+  "publishedAt": "2026-12-01",
+  "expiryAt": "2026-12-31T00:00:00.000Z",
+  "author": "Pushkar Patel, Romit Jain, Tejesh Bhalla"
+}

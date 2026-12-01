@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2607.18530v2",
+  "fetchedAt": "2026-12-01T19:01:39.672Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2607.18530v2",
+    "title": "Censoring-Aware In-Context Learning for Generalized Supplier Lead Time Estimation in Supply Chain Planning",
+    "link": "https://arxiv.org/abs/2607.18530",
+    "description": "arXiv:2607.18530v2 Announce Type: replace-cross Abstract: Supplier lead time forecasting is a central input to material requirements planning, inventory optimization, and supply chain risk management. Industrial lead time data are naturally right-censored: when forecasts are needed, some orders have not yet arrived. Regression and classification approaches discard this information. We propose LeadTime-ICL (LT-ICL), a censoring-aware in-context learning model for probabilistic lead time forecasting. LT-ICL combines a transformer backbone with a conditional normalizing-flow head, producing a full predictive distribution over lead times. The model is pretrained on synthetic right-censored lead time tasks, enabling in-context adaptation to new industrial datasets without task-specific parameter updates. A general risk decomposition bounds excess CRPS by prior misspecification and amortized approximation errors, identifying two levers for improvement. We evaluate LT-ICL on 24 proprietary supply-chain datasets spanning seven industries that share one input schema, with censoring introduced retrospectively through historical cutoff dates. LT-ICL achieves the lowest point-forecasting error on 13 of the 24 datasets, and the lowest probabilistic forecasting error on 12 datasets, yielding the best average rank across both. These results support right-censored probabilistic forecasting as a practical formulation for supplier lead time prediction and demonstrate that pretrained in-context models can provide accurate, low-adaptation-cost forecasting for industrial planning systems.",
+    "publishedAt": "2026-12-01",
+    "author": "Christopher Wang, Sebastien Ouellet, Behrouz Haji Soleimani, Ali Etemad",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

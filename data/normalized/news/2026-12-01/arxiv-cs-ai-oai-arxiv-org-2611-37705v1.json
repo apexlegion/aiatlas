@@ -1,0 +1,30 @@
+{
+  "type": "news",
+  "slug": "arxiv-cs-ai-oai-arxiv-org-2611-37705v1",
+  "name": "REE-BoN: Efficient Best-of-N Scoring via Depth-wise Retrieve-Rerank",
+  "summary": "arXiv:2611.37705v1 Announce Type: cross Abstract: Best-of-N selection scores N candidates with a reward model, requiring N full forward passes. Since intermediate transformer layers are known to ca...",
+  "description": "arXiv:2611.37705v1 Announce Type: cross Abstract: Best-of-N selection scores N candidates with a reward model, requiring N full forward passes. Since intermediate transformer layers are known to carry rich task-relevant information, we ask whether early layers of a reward model can filter candidates before committing to full-depth evaluation. We propose REE-BoN, a \"retrieve-rerank\" pipeline alo...",
+  "tags": [
+    "news",
+    "arxiv-cs-ai"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv cs.AI",
+      "href": "https://arxiv.org/abs/2611.37705"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-01",
+      "type": "milestone",
+      "title": "Published",
+      "description": "Posted by arXiv cs.AI.",
+      "href": "https://arxiv.org/abs/2611.37705"
+    }
+  ],
+  "source": "arXiv cs.AI",
+  "publishedAt": "2026-12-01",
+  "expiryAt": "2026-12-31T00:00:00.000Z",
+  "author": "Tianyi Li, Aditya A. Ramesh, Nacime Bouziani, Jens Lehmann, Stefanos Laskaridis"
+}

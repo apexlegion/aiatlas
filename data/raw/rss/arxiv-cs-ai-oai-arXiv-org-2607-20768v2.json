@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2607.20768v2",
+  "fetchedAt": "2026-12-01T19:01:39.672Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2607.20768v2",
+    "title": "Are Diversity Metrics Measuring Diversity? A Capability-Controlled Audit of Majority-Vote Gain in LLM Ensembles",
+    "link": "https://arxiv.org/abs/2607.20768",
+    "description": "arXiv:2607.20768v2 Announce Type: replace-cross Abstract: Majority voting over LLMs is often expected to benefit from diversity, and diversity measures are often used to choose models to combine. We ask whether five such measures provide information about majority-vote gain beyond constituent capability. We study their associations with gain over the strongest member under explicit capability controls. We use three settings: MMLU-Pro (30 models, 453 complete items), TruthfulQA (22 models, 400 items; randomized option order), and MuSiQue (20 models, 578 items; correctness-count diagnostic). We find three main results. First, oracle complementarity is common, but size-3 voting beats the strongest member in only 9.95%, 4.68%, and 0.61% of ensembles. Second, strict diversity is nearly collinear with one minus mean accuracy (rho=+0.991/+0.988/+0.967). An exact identity explains much of this relationship, while the observed strength depends on the model pool. Third, best+mean controlled associations depend on the metric and benchmark. Double-fault is negative on MMLU-Pro (-0.398) and TruthfulQA (-0.515), with model-subpool intervals excluding zero; the MuSiQue estimate is weaker, uncertain, and roster-sensitive (-0.175). Its size-3 link to gain is partly algebraic and becomes weaker under stronger capability adjustment. We contribute a capability-controlled measurement audit of diversity statistics for heterogeneous LLM voting",
+    "publishedAt": "2026-12-01",
+    "author": "Donghwan Kim",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

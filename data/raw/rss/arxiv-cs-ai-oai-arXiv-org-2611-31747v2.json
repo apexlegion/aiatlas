@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2611.31747v2",
+  "fetchedAt": "2026-12-01T19:01:39.672Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2611.31747v2",
+    "title": "FN-Prune: Training-Free Expert Pruning with Finite RMSNorm Perturbations",
+    "link": "https://arxiv.org/abs/2611.31747",
+    "description": "arXiv:2611.31747v2 Announce Type: replace Abstract: Retaining model quality when pruning mixture-of-experts language models depends on which experts are removed. Frequency- and magnitude-based scores measure the expert in isolation and overlook how normalization consumes its contribution, since subtracting one expert changes both the direction of the residual stream and the scale applied to what remains. We propose FN-Prune, a training-free criterion that measures this cost directly. Under the checkpoint's original routing, it subtracts each router-weighted expert contribution and scores the induced squared change in the next RMSNorm output, averaged over all calibration tokens in a single forward pass. Low-scoring experts are then physically deleted at uniform per-layer ratios, roughly halving the materialized footprint at 50% removal while raising generation throughput. At that budget, FN-Prune achieves lower WikiText-2 perplexity than the best published methods on Qwen3, ERNIE, and OLMoE, with a 32% reduction on OLMoE, and improves GSM8K accuracy over the best published methods by 7.5 and 7.0 percentage points on Qwen3 and ERNIE. Across three model families and two removal budgets, these results establish the finite normalized perturbation as an effective training-free basis for expert pruning.",
+    "publishedAt": "2026-12-01",
+    "author": "Zeyan Li, Jianfeng Xu",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

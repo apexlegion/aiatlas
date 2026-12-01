@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2505.02170v4",
+  "fetchedAt": "2026-12-01T19:01:39.672Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2505.02170v4",
+    "title": "A data-driven framework for team selection in Fantasy Premier League",
+    "link": "https://arxiv.org/abs/2505.02170",
+    "description": "arXiv:2505.02170v4 Announce Type: replace-cross Abstract: Fantasy Premier League (FPL) requires managers to allocate a \\pounds 100m budget across a 15-player squad and choose a legal starting eleven, captain, and bench under uncertainty about future player points. We integrate player-level forecasts with mixed-integer linear programming (MILP) and compare a two-stage heuristic, which selects starters before reserves, with a joint 15-player model that allocates expenditure endogenously between starters and the bench. An epsilon-constraint frontier characterizes the predicted starter--bench trade-off. Using Gameweeks (GWs) 1--26 of the 2023/24 season for model construction and GWs 27--38 for evaluation, the static policy retains the initial lineup and bench order, whereas the fixed-squad sequential policy updates only the starting eleven and bench order; squad membership and captaincy remain fixed. Under autoregressive integrated moving average (ARIMA) forecasts with order $(1,0,0)$, joint selection scores 743 static and 741 sequential points, compared with 643 under both policies for the heuristic \\pounds 83.5m/\\pounds 16.5m split. Under weighted averaging, the joint and actual-remainder two-stage designs coincide, scoring 721 static and 728 sequential points. Additional analyses examine robust objectives, regularization, coefficient stability, and player availability. The framework supports transparent one-time squad construction and fixed-squad lineup management rather than season-long transfer planning.",
+    "publishedAt": "2026-12-01",
+    "author": "Danial Ramezani, Tai Dinh",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2611.36454v1",
+  "fetchedAt": "2026-12-01T19:01:39.672Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2611.36454v1",
+    "title": "CREST: Exemplar-Free Continual Adaptation of Vision-Language Models via Shared Subspace Flow Routing",
+    "link": "https://arxiv.org/abs/2611.36454",
+    "description": "arXiv:2611.36454v1 Announce Type: cross Abstract: Large vision-language models such as CLIP achieve strong zero-shot transfer across diverse visual domains, yet adapting them sequentially to new tasks risks overwriting prior knowledge and degrading generalization. This challenge intensifies under class-incremental protocols, where absent task identity causes routing failures to cascade into systematic misclassification, producing a persistent performance gap between task-incremental and class-incremental continual learning. We present CREST (Continual REctifiedflow with Shared Transport), a unified framework addressing parameter efficiency, routing fidelity, and zero-shot preservation within a single cohesive design. CREST introduces a shared adapter that keeps dominant parameter count fixed across the task sequence, a flow-matchingbased router operating in the full frozen feature space to maintain discriminative routing as tasks accumulate, and a confidence-driven bypass gate that reverts the visual encoder toward the frozen backbone on out-of-distribution inputs without exemplar storage. On the MTIL benchmark spanning eleven diverse visual domains, CREST achieves 90.1% Last accuracy under the task-incremental protocol and 89.5% under class-incremental evaluation, outperforming the prior state of the art by up to 2.9 points and demonstrating that routing quality rather than adapter capacity is the binding constraint in continual vision language learning.",
+    "publishedAt": "2026-12-01",
+    "author": "Sriram Mandalika, Alexandra Schild, Antonio Rueda-Toicen, Gerard de Melo",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

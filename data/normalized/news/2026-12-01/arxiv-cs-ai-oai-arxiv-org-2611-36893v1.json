@@ -1,0 +1,30 @@
+{
+  "type": "news",
+  "slug": "arxiv-cs-ai-oai-arxiv-org-2611-36893v1",
+  "name": "WEAVE: Compressing State Changes Along Native Evolution in Linear Attention LLMs",
+  "summary": "arXiv:2611.36893v1 Announce Type: new Abstract: A new generation of hybrid linear-attention models replaces much of the growing KV cache with fixed-size recurrent states. Yet agent serving must ret...",
+  "description": "arXiv:2611.36893v1 Announce Type: new Abstract: A new generation of hybrid linear-attention models replaces much of the growing KV cache with fixed-size recurrent states. Yet agent serving must retain many of these states as checkpoints for prefix reuse across turns and branches, creating substantial GPU-memory pressure and costly prefix recomputation under load. We present WEAVE, a training-fr...",
+  "tags": [
+    "news",
+    "arxiv-cs-ai"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv cs.AI",
+      "href": "https://arxiv.org/abs/2611.36893"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-01",
+      "type": "milestone",
+      "title": "Published",
+      "description": "Posted by arXiv cs.AI.",
+      "href": "https://arxiv.org/abs/2611.36893"
+    }
+  ],
+  "source": "arXiv cs.AI",
+  "publishedAt": "2026-12-01",
+  "expiryAt": "2026-12-31T00:00:00.000Z",
+  "author": "Zedong Liu, Xinyang Ma, Man Liu, Bing Lu, Chen Yuhan, Dingwen Tao, Guangming Tan"
+}

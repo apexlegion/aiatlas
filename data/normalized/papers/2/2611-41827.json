@@ -1,0 +1,41 @@
+{
+  "type": "paper",
+  "slug": "2611-41827",
+  "name": "Reciprocal World Models: Mutual Refinement of Planning and Imagination",
+  "summary": "World models support decision-making by predicting the consequences of actions. In sequential action-then-observation generation, however, the action remains fixed as its imagined outcome unfolds,...",
+  "description": "World models support decision-making by predicting the consequences of actions. In sequential action-then-observation generation, however, the action remains fixed as its imagined outcome unfolds, preventing emerging visual evidence from revising that decision. To address this, we introduce the Reciprocal World Model (RecWM), which enables planning and imagination to refine each other within a rollout step. RecWM jointly generates reasoning, actions, and observations through masked discrete diffusion. To support reciprocal refinement, two-stage training first develops action-conditioned obs...",
+  "tags": [
+    "arxiv",
+    "cs.AI"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv abstract",
+      "href": "https://arxiv.org/abs/2611.41827v1"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-11-30",
+      "type": "paper",
+      "title": "Published on arXiv",
+      "description": "Listed in category cs.AI.",
+      "href": "https://arxiv.org/abs/2611.41827v1"
+    }
+  ],
+  "authors": [
+    "Yifei Dong",
+    "Fengyi Wu",
+    "Yetong Sha",
+    "Lingdong Kong",
+    "Wei Chow",
+    "Qi Dai",
+    "Jiachen Li",
+    "Karen Leung",
+    "Zhi-Qi Cheng"
+  ],
+  "paperId": "2611.41827",
+  "category": "cs.AI",
+  "publishedAt": "2026-11-30",
+  "abstract": "World models support decision-making by predicting the consequences of actions. In sequential action-then-observation generation, however, the action remains fixed as its imagined outcome unfolds, preventing emerging visual evidence from revising that decision. To address this, we introduce the Reciprocal World Model (RecWM), which enables planning and imagination to refine each other within a rollout step. RecWM jointly generates reasoning, actions, and observations through masked discrete diffusion. To support reciprocal refinement, two-stage training first develops action-conditioned obs..."
+}

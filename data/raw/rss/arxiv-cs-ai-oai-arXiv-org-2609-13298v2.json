@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2609.13298v2",
+  "fetchedAt": "2026-12-01T19:01:39.672Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2609.13298v2",
+    "title": "Variational Template Matching with Statistical Fusion for Anomaly Detection in Patterned Structures",
+    "link": "https://arxiv.org/abs/2609.13298",
+    "description": "arXiv:2609.13298v2 Announce Type: replace-cross Abstract: Reliable detection of debris and structural defects in patterned images is challenging when anomaly shapes vary and labeled examples are scarce. We develop an interpretable detection framework integrating variational normalized cross-correlation (NCC) template matching and a semivariogram-guided kernel-density estimation (KDE). Detector-specific scores can be combined through image-adaptive fusion of calibrated signed margins, without gradient-based neural-network training. We distinguish the expanded tri-modal formulation from the currently available biological-image experiments, which evaluate NCC--KDE fusion, and retain earlier geometric-matching results under their original evaluation protocol. Across training fractions, the two-detector fusion achieves F1 scores of 0.912--0.938 at 5--20\\% labeled data, although these operating points exceed the specified 5\\% false-positive-rate (FPR) limit. At 50\\% training, fusion achieves F1=0.924 and FPR=0.039, compared with F1=0.992 and FPR=0.010 for a selected ResNet-50 checkpoint. Fusion also exceeds the CNN's F1 after one epoch across the reported fractions, illustrating early-training competitiveness rather than superiority at matched FPR. The study characterizes the benefits and limits of complementary, calibration-based detectors and identifies the controlled experiments needed to evaluate tri-modal fusion conclusively.",
+    "publishedAt": "2026-12-01",
+    "author": "Qinwu Xu, Yifan Jiang",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

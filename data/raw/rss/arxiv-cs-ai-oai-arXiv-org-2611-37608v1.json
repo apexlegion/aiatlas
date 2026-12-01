@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2611.37608v1",
+  "fetchedAt": "2026-12-01T19:01:39.672Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2611.37608v1",
+    "title": "Thinking Like a Mathematician: Counterexample-Guided Bidirectional Reasoning for Mathematical Discovery",
+    "link": "https://arxiv.org/abs/2611.37608",
+    "description": "arXiv:2611.37608v1 Announce Type: new Abstract: As AI integrates into mathematical research, a major unresolved risk is the pursuit of intermediate goals that are either stronger than required by the theorem or too weak to support its conclusion. Mathematicians handle such impasses by reasoning forward from hypotheses and backward from the goal, testing proposed claims against counterexamples, and revising the goal when a route fails. Our agent workflow mirrors this practice, running the three modes concurrently and revising intermediate goals from independently checked findings. It answers Yukic's question with a sharp almost-sure transport law on the square, proves Le Gall's circle-packing conjecture, and proves positive measure for the volumes of field-free tori near axisymmetric vessels, as Grad conjectured. On nine previously solved Erd$\\H{o}$s problems it develops alternative proofs, extensions and conjectures, plus a half-density theorem for a Problem 5 variant. Recording why each goal changed, and what it rests on, turns automated research into reasoning that mathematicians can examine, understand and build on. This study is hopeful to provide a general paradigm for building mathematical research agents inspired by how mathematicians think and reason, and shed light on how to evaluate open-ended automated mathematical discovery beyond merely checking final-theorem correctness.",
+    "publishedAt": "2026-12-01",
+    "author": "Weitao Huang, Renzhen Wang, Yichen Wu, Deyu Meng",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

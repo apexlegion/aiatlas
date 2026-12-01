@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2611.35201v1",
+  "fetchedAt": "2026-12-01T19:01:39.672Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2611.35201v1",
+    "title": "Evaluating Prior Art Search with Large Language Models: Linguistic Complexity and Benchmark Challenges",
+    "link": "https://arxiv.org/abs/2611.35201",
+    "description": "arXiv:2611.35201v1 Announce Type: cross Abstract: Recent advances in large language models (LLMs) have renewed interest in applying artificial intelligence (AI) to prior art search and other patent information retrieval tasks. While these models demonstrate impressive performance across many natural language processing (NLP) benchmarks, their effectiveness in the patent domain remains closely tied to the design and assumptions of the evaluation datasets on which they are tested. This paper argues that reported performance gains in patent retrieval often reflect benchmark construction choices rather than genuine improvements in retrieval capability or usefulness for patent professionals. We examine this issue through two case studies: the USPTO Explainable AI for Patent Professionals Kaggle challenge and the MoZIP multilingual benchmark for intellectual property. Our investigation of the USPTO challenge shows that extremely high scores can be achieved by exploiting weaknesses in query constraints, token counting, and model-dependent nearest-neighbor ground truth. A critical analysis of the MoZIP benchmark reveals similar concerns, including task formulations that diverge from real-world prior art search, reliance on model-induced relevance definitions, and the absence of strong retrieval baselines. Drawing on prior work in patent information retrieval, particularly the CLEF-IP collections, we emphasize the continued importance of benchmark design principles grounded in realistic workflows, transparent relevance judgments, and reproducible evaluation protocols. The findings highlight the risks of evaluating emerging technologies without adhering to established evaluation standards, even as the field rapidly adopts LLM-based methods.",
+    "publishedAt": "2026-12-01",
+    "author": "Renukswamy Chikkamath, Linda Andersson, Markus Endres",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

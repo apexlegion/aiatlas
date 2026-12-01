@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2611.35047v1",
+  "fetchedAt": "2026-12-01T19:01:39.672Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2611.35047v1",
+    "title": "SCoPE: Subnetwork-Configurable Processing Elements for Continual Learning on Edge FPGAs",
+    "link": "https://arxiv.org/abs/2611.35047",
+    "description": "arXiv:2611.35047v1 Announce Type: cross Abstract: In continual learning, neural networks must adapt their inference architecture dynamically to accommodate new tasks. However, traditional approaches, such as memory replay or regularisation-based methods, adapt by updating network weights only, leaving both the neural architecture and the hardware data flow unchanged. In edge computing, where hardware resources are limited, this restricts both the total number of possible tasks and how quickly network parameters can be modified at an architectural level. We propose SCoPE (subnetwork-Configurable Processing Elements), an array of processing elements (PEs) that execute a unique sub-network for each task. Each PE can be configured at runtime using a 1-bit mask for each weight. This enables task-specific network connectivity while keeping the underlying 8-bit weights fixed. To minimize per-task mask storage, we restrict sub-network selection to the classification layers of a pretrained CNN. Experiments on Split- CIFAR-100 using an ImageNet-pretrained ResNet-18 achieve 89.8% accuracy, matching full-precision end-to-end masking baselines while reducing weight size by a factor of 4 and mask storage overhead by a factor of 137. Implementing the proposed hardware architecture using High-Level Synthesis (HLS) on a PYNQ-ZU SoC FPGA achieves a 5.62x speedup in inference time compared to an optimised SIMD C implementation. Additionally, onboard integration with the Zynq System-on-Chip enables direct comparison with conventional full-weight updates. In this case, our 1-bit-per-weight mask reduces task adaptation latency by 7.61x compared to an 8-bit weight update.",
+    "publishedAt": "2026-12-01",
+    "author": "Abdelghani Bourenane, Jean-Pierre David, Julien Denoulet, Tarek Ould-Bachir, Andrea Pinna",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

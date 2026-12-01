@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2511.16961v2",
+  "fetchedAt": "2026-12-01T19:01:39.672Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2511.16961v2",
+    "title": "Comparing verbal, visual and combined explanations for Bayesian Network inferences",
+    "link": "https://arxiv.org/abs/2511.16961",
+    "description": "arXiv:2511.16961v2 Announce Type: replace Abstract: Bayesian Networks (BNs) are an important tool for assisting probabilistic reasoning, but despite being considered transparent models, people have trouble understanding them, and current User Interfaces (UIs) do not clarify the reasoning of BNs. To address this problem, we have designed template-based verbal and visual extensions to the standard BN UI, which can guide users through common inference patterns. We conducted a user study to compare four UI variations: only verbal explanations, only visual explanations, a combination of both modalities, and a baseline UI with no extensions. Our main findings are: (1) users' task performance was better with all three types of extensions than with the baseline UI on Finding questions about the immediate impact of an observation, Path questions about the paths that enable this impact, and Common effect questions about how an observation's impact on one of its possible causes is altered by observing another possible cause; and (2) the verbal and visual modalities together yield a better user performance than just the verbal modality for Path questions, and just the visual modality for Finding questions. In addition, we briefly explored the feasibility of using Large Language Models (LLMs) to implement the verbal explanations. This yielded mixed results, as even with considerable guidance, the output of the LLM was sometimes inaccurate or inconsistent.",
+    "publishedAt": "2026-12-01",
+    "author": "Erik P. Nyberg, Steven Mascaro, Ingrid Zukerman, Michael Wybrow, Duc-Minh Vo, Ann Nicholson",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2607.10020v3",
+  "fetchedAt": "2026-12-01T19:01:39.672Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2607.10020v3",
+    "title": "FindMyText: Robust, Scalable Detection of Text Containment in Large Web-Crawled Corpora",
+    "link": "https://arxiv.org/abs/2607.10020",
+    "description": "arXiv:2607.10020v3 Announce Type: replace-cross Abstract: Identifying whether a text passage is present in a large corpus is central for tasks such as copyright compliance, plagiarism detection, and dataset auditing. This paper presents FindMyText, a new method for detecting text containment - that is, for determining whether a text fragment appears, in part or in full, in a given corpus. The approach builds on prior techniques for document fingerprinting, but extends them with a mechanism to explicitly capture chains of matching fingerprints. By identifying such chains, the approach can reliably detect near-verbatim copies of a given text. Using a benchmarking procedure specifically designed to evaluate text containment, we show that FindMyText outperforms alternative methods. FindMyText can be found at https://github.com/NorskRegnesentral/FindMyText",
+    "publishedAt": "2026-12-01",
+    "author": "Lars Henry Berge Olsen, Pierre Lison, Martin Jullum, Mark Anderson",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

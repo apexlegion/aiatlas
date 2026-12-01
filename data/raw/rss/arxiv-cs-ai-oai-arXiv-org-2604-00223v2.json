@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2604.00223v2",
+  "fetchedAt": "2026-12-01T19:01:39.672Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2604.00223v2",
+    "title": "Diversity-Aware Reverse Kullback-Leibler Divergence for Large Language Model Distillation",
+    "link": "https://arxiv.org/abs/2604.00223",
+    "description": "arXiv:2604.00223v2 Announce Type: replace-cross Abstract: Reverse Kullback-Leibler (RKL) divergence has recently emerged as the preferred objective for large language model (LLM) distillation, consistently outperforming forward KL (FKL), particularly under large vocabularies and significant teacher-student capacity mismatch, where RKL focuses learning on dominant modes rather than enforcing dense alignment. However, RKL introduces a structural limitation that drives the student toward overconfident predictions. We first analyze RKL by decomposing its gradients into target and non-target components, and show that non-target gradients consistently push the target logit upward even when the student already matches the teacher, thereby reducing output diversity. Also, RKL provides weak supervision over non-target classes, leading to poor tail alignment. We thus propose diversity-aware RKL (DRKL), which removes this gradient effect and strengthens non-target supervision while retaining the optimization benefits of RKL. Experiments across datasets and model families show that DRKL consistently outperforms FKL, RKL, and other strong distillation objectives, achieving a superior fidelity-diversity trade-off. Our code is available at https://github.com/lhchau/drkl-diversity-aware-kl.",
+    "publishedAt": "2026-12-01",
+    "author": "Hoang-Chau Luong, Dat Ba Tran, Lingwei Chen",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

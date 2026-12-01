@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2607.01420v4",
+  "fetchedAt": "2026-12-01T19:01:39.672Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2607.01420v4",
+    "title": "MultAttnAttrib: Training-Free Multimodal Attribution in Long Document Question Answering",
+    "link": "https://arxiv.org/abs/2607.01420",
+    "description": "arXiv:2607.01420v4 Announce Type: replace-cross Abstract: As grounded QA systems are increasingly deployed in AI assistants, accurately attributing generated answers to evidence is critical for user trust and model safety. While unimodal attribution has been explored in depth, the multimodal setting remains under-researched. We introduce MultAttnAttrib, a training-free and label-supervised attribution method that reads a model's prefill pass, selected attention heads, and calibrated thresholds to locate source evidence within a document. Across four VLMs, we find that retrieval heads are broadly shared across modalities, but the highest-ranked retrieval heads are modality-specific, with image-retrieval heads consistently concentrated in deeper layers than text-retrieval heads. Given the lack of fine-grained multimodal attribution in long-form documents, we also propose MultAttrEval, which comes with validated ground-truth attributions across six domains. MultAttnAttrib outperforms every prompting and RAG configuration across all three regimes on Qwen3-VL while requiring one-seventh of the direct-prompting inference latency, and remains competitive with frontier models such as GPT-5.4.",
+    "publishedAt": "2026-12-01",
+    "author": "Dang Quang Thien Tran, Quang V. Dang, Vinamra Tyagi, Sai Soorya Rao Veeravalli, Trang Nguyen, Ryan A. Rossi, Franck Dernoncourt, Nedim Lipka, Koustava Goswami, Samyadeep Basu",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

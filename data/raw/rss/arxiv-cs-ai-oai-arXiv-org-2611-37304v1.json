@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2611.37304v1",
+  "fetchedAt": "2026-12-01T19:01:39.672Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2611.37304v1",
+    "title": "EEG-Based Biometric verification in Epilepsy: A Baseline Evaluation Across Multiple Stimulus Conditions",
+    "link": "https://arxiv.org/abs/2611.37304",
+    "description": "arXiv:2611.37304v1 Announce Type: new Abstract: Electroencephalography (EEG)-based biometrics provide a promising approach for identity verification, but the influence of epilepsy on verification performance remains insufficiently investigated. This study systematically evaluates EEG-based biometric verification in healthy participants and participants with epilepsy using a balanced database comprising 60 participants (30 healthy and 30 with epilepsy), yielding 207,360 channel-wise, non-overlapping 10-s EEG segments. Thirty-two-channel interictal EEG was recorded across diverse stimulation conditions. To examine whether epilepsy-related spectral variations influence EEG-based verification, log-absolute power features were extracted from five canonical frequency bands and evaluated using two conventional machine-learning and two deep-learning methods. A progressive evaluation framework introduced increasing mismatch between the enrolment and probe data across stimulus conditions and data-collection protocols (DCP). Performance was evaluated using EER and GMR at FMRs of 0.01\\% and 0.1\\%, together with condition-level statistical comparisons and participant-cluster bootstrap inference. Across both cohorts, verification performance decreased as the mismatch between enrolment and probe conditions increased, while BiLSTM demonstrated the greatest overall robustness across all three experimental settings.",
+    "publishedAt": "2026-12-01",
+    "author": "Krishna Patel, Narayan Vetrekar, Marissa L. de Ataide, Teresa Ferreira, R. S. Gad, Raghavendra Ramachandra",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

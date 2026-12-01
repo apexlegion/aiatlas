@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2601.04339v4",
+  "fetchedAt": "2026-12-01T19:01:39.672Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2601.04339v4",
+    "title": "Unified Text-Image Generation with Weakness-Targeted Post-Training",
+    "link": "https://arxiv.org/abs/2601.04339",
+    "description": "arXiv:2601.04339v4 Announce Type: replace-cross Abstract: Unified multimodal generation architectures that jointly produce text and images have recently emerged as a promising direction for text-to-image (T2I) synthesis. In one approach, the model first generates a textual reasoning trace, and a manual modality switch in the inference pipeline then starts image generation. We study reward-weighted post-training with fully self-generated synthetic data for this reasoning-conditioned generation mode on BAGEL, a 14B mixture-of-transformers model that pairs autoregressive text generation with flow-matching image synthesis. Our post-training enables a learned modality switch, so the model itself can trigger image generation after its reasoning. We train on prompts that target the model's generation weaknesses, which yield better results than general image-caption or benchmark-derived prompts, a gain we do not attribute to weakness targeting alone. Our approach improves multimodal image generation on object-centric prompt alignment and text rendering, while remaining comparable on dense-prompt alignment and knowledge-intensive generation. We examine the impact of joint text-image generation on T2I performance and the relative importance of each modality during post-training. We apply the reward weight to the text loss, the image loss, or both, and compare against image-only post-training on the same images and reward labels. These modality ablations show that weighting both losses is most effective, and that reward weighting outperforms supervised fine-tuning in both multimodal and image-only post-training, especially for text rendering. A comparison of the two generation modes shows that reasoning helps on knowledge-intensive prompts, while image-only generation remains stronger on dense-prompt alignment and text rendering.",
+    "publishedAt": "2026-12-01",
+    "author": "Jiahui Chen, Philippe Hansen-Estruch, Xiaochuang Han, Yushi Hu, Emily Dinan, Amita Kamath, Michal Drozdzal, Reyhane Askari-Hemmat, Luke Zettlemoyer, Marjan Ghazvininejad",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

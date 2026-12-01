@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2508.11441v2",
+  "fetchedAt": "2026-12-01T19:01:39.672Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2508.11441v2",
+    "title": "When Are Local Post-hoc Explanations Informative?",
+    "link": "https://arxiv.org/abs/2508.11441",
+    "description": "arXiv:2508.11441v2 Announce Type: replace-cross Abstract: Local post-hoc explanation algorithms are widely used to gain insight into the behavior of complex machine learning models. However, theoretical guarantees about such algorithms only exist for simple decision functions, and it is unclear whether and under which assumptions similar results might exist for complex models. In this paper, we introduce a theoretical framework to formalize when an explanation provides information about a decision function. We call an explanation informative if it serves to restrict the prediction behavior of the space of plausible decision functions. With this approach, we show that many popular explanation algorithms are not informative when applied to complex decision functions. For example, gradient and counterfactual explanations are uninformative on the space of differentiable functions, while SHAP and anchor explanations are uninformative on the space of decision trees. Conversely, the same methods become informative on suitably restricted classes of simple functions, such as functions with low gradients and curvatures, or bounded-depth trees.",
+    "publishedAt": "2026-12-01",
+    "author": "Eric G\\\"unther, Bal\\'azs Szabados, Robi Bhattacharjee, Sebastian Bordt, Ulrike von Luxburg",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

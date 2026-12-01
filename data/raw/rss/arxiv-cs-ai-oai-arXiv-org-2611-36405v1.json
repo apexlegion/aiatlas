@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2611.36405v1",
+  "fetchedAt": "2026-12-01T19:01:39.672Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2611.36405v1",
+    "title": "Efficient domain-adaptation of Whisper on resource constrained devices",
+    "link": "https://arxiv.org/abs/2611.36405",
+    "description": "arXiv:2611.36405v1 Announce Type: cross Abstract: Mobile speech recognition presents a persistent dilemma: rely on complex and expensive domain-specifically tuned cloud infrastructure or deploy generic on-device models that suf- fer from poor domain adaptation. The evolution of edge devices in terms of computational capabilities opens new avenues to bridge this gap. Achieving the high accuracy of resource- intensive cloud systems on constrained edge hardware drives the demand for algorithmic optimization, particularly through modern techniques that fine-tune foundational models for offline, on-device inference. In this work, we propose a novel pipeline for the domain-specific fine-tuning of foundational speech models for offline, on-device inference. Specifically, we apply Low-Rank Adaptation to the Whisper architecture, deploying and evaluating the optimized model on portable, resource-constrained hardware against real-world audio data. To prove the methodology robustness, datasets across various domains, languages and audio qualities were used. Results highlight that this on-device adaptation significantly improves speech recognition accuracy against baseline models. This research has a major impact mainly in high-stakes edge scenarios, offering critical advantages in strict data privacy, offline availability, reduced operational costs, and increased portability using commodity devices.",
+    "publishedAt": "2026-12-01",
+    "author": "Dionysios Koulouris, Ilias Maglogiannis",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}
