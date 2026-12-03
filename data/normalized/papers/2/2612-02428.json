@@ -1,0 +1,74 @@
+{
+  "type": "paper",
+  "slug": "2612-02428",
+  "name": "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
+  "summary": "Computer graphics separates building a scene from rendering it into pixels, whereas early text-to-video models folded both tasks into one generator. Recent systems are separating them again: what a...",
+  "description": "Computer graphics separates building a scene from rendering it into pixels, whereas early text-to-video models folded both tasks into one generator. Recent systems are separating them again: what a video contains and how it unfolds are increasingly specified upstream -- through detailed prompts, reference images and clips, or spatial proxies from artists, programs, game engines, and simulators -- leaving the video model to preserve what is specified and fill in the remaining visual detail. We call video models used this way generative renderers, and argue that video generation is shifting f...",
+  "tags": [
+    "arxiv",
+    "cs.CV"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv abstract",
+      "href": "https://arxiv.org/abs/2612.02428v1"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-01",
+      "type": "paper",
+      "title": "Published on arXiv",
+      "description": "Listed in category cs.CV.",
+      "href": "https://arxiv.org/abs/2612.02428v1"
+    }
+  ],
+  "authors": [
+    "Xinye Li",
+    "Liuzhou Zhang",
+    "Te Sun",
+    "Shipeng Luo",
+    "Lingshuai Lin",
+    "Yijie Jin",
+    "Zirui Lang",
+    "Guian Fang",
+    "Haoqin Hong",
+    "Xuyang Liu",
+    "Yuxuan Tian",
+    "Chaoran Feng",
+    "Yue Su",
+    "Enjun Du",
+    "Shihong Huang",
+    "Yuzhe Chen",
+    "Jiarui Chen",
+    "Jiaxin Fang",
+    "Kexu Cheng",
+    "Hanqing Wang",
+    "Xiangnan Wu",
+    "Jingwen Wu",
+    "Haojing Chen",
+    "Ye Huang",
+    "Zhenhao Zhang",
+    "Siyuan Li",
+    "Dengpeng Wu",
+    "Haodong Chen",
+    "Disen Lan",
+    "Yuanlei Wang",
+    "Tinghe Zhang",
+    "Wulin Xie",
+    "Shu Wu",
+    "Yan Huang",
+    "Yanbiao Ma",
+    "Shaofeng Zhang",
+    "Yuchao Gu",
+    "Kevin Qinghong Lin",
+    "Zhijie Deng",
+    "Fangqiang Ding",
+    "Linfeng Zhang",
+    "Wai Lam"
+  ],
+  "paperId": "2612.02428",
+  "category": "cs.CV",
+  "publishedAt": "2026-12-01",
+  "abstract": "Computer graphics separates building a scene from rendering it into pixels, whereas early text-to-video models folded both tasks into one generator. Recent systems are separating them again: what a video contains and how it unfolds are increasingly specified upstream -- through detailed prompts, reference images and clips, or spatial proxies from artists, programs, game engines, and simulators -- leaving the video model to preserve what is specified and fill in the remaining visual detail. We call video models used this way generative renderers, and argue that video generation is shifting f..."
+}

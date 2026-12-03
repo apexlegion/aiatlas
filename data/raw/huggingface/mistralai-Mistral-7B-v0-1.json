@@ -1,7 +1,7 @@
 {
   "source": "huggingface",
   "sourceId": "mistralai/Mistral-7B-v0.1",
-  "fetchedAt": "2026-12-01T19:01:37.203Z",
+  "fetchedAt": "2026-12-03T00:14:35.985Z",
   "data": {
     "_id": "650aedb6238a644cb93a52c3",
     "id": "mistralai/Mistral-7B-v0.1",
@@ -24,8 +24,8 @@
       "deploy:sagemaker",
       "region:us"
     ],
-    "downloads": 319883,
-    "likes": 4242,
+    "downloads": 310995,
+    "likes": 4142,
     "modelId": "mistralai/Mistral-7B-v0.1",
     "author": "mistralai",
     "sha": "27d67f1b5f57dc0953326b2601d68371d40ea8da",
@@ -53,11 +53,11 @@
       ],
       "model_type": "mistral",
       "tokenizer_config": {
+        "use_default_system_prompt": false,
         "bos_token": "<s>",
         "eos_token": "</s>",
-        "pad_token": null,
         "unk_token": "<unk>",
-        "use_default_system_prompt": false
+        "pad_token": null
       }
     },
     "cardData": {

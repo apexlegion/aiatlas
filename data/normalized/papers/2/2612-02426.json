@@ -1,0 +1,35 @@
+{
+  "type": "paper",
+  "slug": "2612-02426",
+  "name": "Understanding how Island Connectivity Effects Lineage in Evolutionary Quantum Circuit Search",
+  "summary": "Island models distribute evolutionary search across subpopulations, and the connections between islands can affect diversity and convergence. How these connections shape the search for quantum circ...",
+  "description": "Island models distribute evolutionary search across subpopulations, and the connections between islands can affect diversity and convergence. How these connections shape the search for quantum circuits whose parameters must be trained remains unclear. We study island topology in EXAQC, an asynchronous neuroevolution framework that jointly optimizes variational quantum circuit structures and their parameters. We compare fully connected, ring, star, mesh, tree, and random topologies across four UCI datasets, two image classification datasets, and five reinforcement learning environments. The...",
+  "tags": [
+    "arxiv",
+    "cs.NE"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv abstract",
+      "href": "https://arxiv.org/abs/2612.02426v1"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-01",
+      "type": "paper",
+      "title": "Published on arXiv",
+      "description": "Listed in category cs.NE.",
+      "href": "https://arxiv.org/abs/2612.02426v1"
+    }
+  ],
+  "authors": [
+    "Devroop Kar",
+    "Ryan Vogt",
+    "Travis Desell"
+  ],
+  "paperId": "2612.02426",
+  "category": "cs.NE",
+  "publishedAt": "2026-12-01",
+  "abstract": "Island models distribute evolutionary search across subpopulations, and the connections between islands can affect diversity and convergence. How these connections shape the search for quantum circuits whose parameters must be trained remains unclear. We study island topology in EXAQC, an asynchronous neuroevolution framework that jointly optimizes variational quantum circuit structures and their parameters. We compare fully connected, ring, star, mesh, tree, and random topologies across four UCI datasets, two image classification datasets, and five reinforcement learning environments. The..."
+}

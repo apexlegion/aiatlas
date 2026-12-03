@@ -1,0 +1,35 @@
+{
+  "type": "paper",
+  "slug": "2612-02370",
+  "name": "Controlled Attribution for Selective Visual Reinspection in Multimodal LLMs",
+  "summary": "Multimodal large language models typically apply one visual processing path to questions with sharply different evidence requirements. A localized second view can reveal small objects or text, but...",
+  "description": "Multimodal large language models typically apply one visual processing path to questions with sharply different evidence requirements. A localized second view can reveal small objects or text, but it can also add cost, remove global context, or induce a generic second-pass effect. Accuracy gains alone therefore leave the source of improvement ambiguous. We present a controlled study of selective visual reinspection for frozen multimodal models. Active utility records repairs of incorrect direct answers and harms to correct ones, while matched controls replace the question-conditioned crop w...",
+  "tags": [
+    "arxiv",
+    "cs.CV"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv abstract",
+      "href": "https://arxiv.org/abs/2612.02370v1"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-01",
+      "type": "paper",
+      "title": "Published on arXiv",
+      "description": "Listed in category cs.CV.",
+      "href": "https://arxiv.org/abs/2612.02370v1"
+    }
+  ],
+  "authors": [
+    "Chenghao Yue",
+    "Yu Luo",
+    "Yuanlong Zhang"
+  ],
+  "paperId": "2612.02370",
+  "category": "cs.CV",
+  "publishedAt": "2026-12-01",
+  "abstract": "Multimodal large language models typically apply one visual processing path to questions with sharply different evidence requirements. A localized second view can reveal small objects or text, but it can also add cost, remove global context, or induce a generic second-pass effect. Accuracy gains alone therefore leave the source of improvement ambiguous. We present a controlled study of selective visual reinspection for frozen multimodal models. Active utility records repairs of incorrect direct answers and harms to correct ones, while matched controls replace the question-conditioned crop w..."
+}

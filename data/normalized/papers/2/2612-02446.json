@@ -1,0 +1,38 @@
+{
+  "type": "paper",
+  "slug": "2612-02446",
+  "name": "WASD: Writing Agents Steer Dreams",
+  "summary": "General-purpose agents offer strong spatial and task reasoning but are too slow for closed-loop control; robotic foundation models (RFMs) act at the control rate but struggle in out-of-distribution...",
+  "description": "General-purpose agents offer strong spatial and task reasoning but are too slow for closed-loop control; robotic foundation models (RFMs) act at the control rate but struggle in out-of-distribution states. Combining them is a natural choice but requires a lightweight interface for agents to reliably steer the RFM. We introduce Writing Agents Steer Dreams (WASD), which steers a World Action Model (WAM) by selectively rewriting its imagined future. This interface works across WAMs, improving recovery success by 15.3% absolute over the same correction in language. WASD has two variants: WASD-Z...",
+  "tags": [
+    "arxiv",
+    "cs.RO"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv abstract",
+      "href": "https://arxiv.org/abs/2612.02446v1"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-01",
+      "type": "paper",
+      "title": "Published on arXiv",
+      "description": "Listed in category cs.RO.",
+      "href": "https://arxiv.org/abs/2612.02446v1"
+    }
+  ],
+  "authors": [
+    "Xi Lin",
+    "Zhixu Li",
+    "Wenqian Zhang",
+    "Zhenghao Ni",
+    "Dayong Fang",
+    "Jiachen Li"
+  ],
+  "paperId": "2612.02446",
+  "category": "cs.RO",
+  "publishedAt": "2026-12-01",
+  "abstract": "General-purpose agents offer strong spatial and task reasoning but are too slow for closed-loop control; robotic foundation models (RFMs) act at the control rate but struggle in out-of-distribution states. Combining them is a natural choice but requires a lightweight interface for agents to reliably steer the RFM. We introduce Writing Agents Steer Dreams (WASD), which steers a World Action Model (WAM) by selectively rewriting its imagined future. This interface works across WAMs, improving recovery success by 15.3% absolute over the same correction in language. WASD has two variants: WASD-Z..."
+}
