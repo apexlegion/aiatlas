@@ -1,0 +1,41 @@
+{
+  "type": "paper",
+  "slug": "2612-04935",
+  "name": "PingParty: Real-Time Coordination of Embodied Agent Teams",
+  "summary": "Embodied foundation-model teams are mostly evaluated in worlds that pause while agents think, isolating paused task capability while hiding the physical cost of deliberation and communication. For...",
+  "description": "Embodied foundation-model teams are mostly evaluated in worlds that pause while agents think, isolating paused task capability while hiding the physical cost of deliberation and communication. For real-time tasks, teams must act in small time frames while agents still share private observations about the environment, creating a speed-expressiveness tension seldom covered by existing benchmarks. Our work aims to fill this gap. Here we introduce PingParty, a benchmark that tests the behavior for collaborative tasks when the world keeps running while multiple agents decide, where the action of...",
+  "tags": [
+    "arxiv",
+    "cs.AI"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv abstract",
+      "href": "https://arxiv.org/abs/2612.04935v1"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-03",
+      "type": "paper",
+      "title": "Published on arXiv",
+      "description": "Listed in category cs.AI.",
+      "href": "https://arxiv.org/abs/2612.04935v1"
+    }
+  ],
+  "authors": [
+    "Yunwei Jiang",
+    "Fanrui Zhang",
+    "Kang He",
+    "Zizhen Li",
+    "Jianwen Sun",
+    "Yukang Feng",
+    "Yufei Zheng",
+    "Hongyi Xin",
+    "Kaipeng Zhang"
+  ],
+  "paperId": "2612.04935",
+  "category": "cs.AI",
+  "publishedAt": "2026-12-03",
+  "abstract": "Embodied foundation-model teams are mostly evaluated in worlds that pause while agents think, isolating paused task capability while hiding the physical cost of deliberation and communication. For real-time tasks, teams must act in small time frames while agents still share private observations about the environment, creating a speed-expressiveness tension seldom covered by existing benchmarks. Our work aims to fill this gap. Here we introduce PingParty, a benchmark that tests the behavior for collaborative tasks when the world keeps running while multiple agents decide, where the action of..."
+}

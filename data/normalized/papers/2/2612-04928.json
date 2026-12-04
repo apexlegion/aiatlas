@@ -1,0 +1,40 @@
+{
+  "type": "paper",
+  "slug": "2612-04928",
+  "name": "Learning Memory Update Policies for Streaming Video Understanding through Reinforcement Learning",
+  "summary": "Streaming video understanding requires compact memory that preserves useful information as new observations arrive. Existing training-free methods often compress visual memory using heuristic crite...",
+  "description": "Streaming video understanding requires compact memory that preserves useful information as new observations arrive. Existing training-free methods often compress visual memory using heuristic criteria, while conventional KV-cache pruning has limited applicability to the linear-attention layers of hybrid backbones. We propose MURL (Memory Update Reinforcement Learning), a framework that learns visual-token retention policies for recursive memory updates through reinforcement learning. With the vision-language backbone frozen, a lightweight selector scores tokens from retained history and new...",
+  "tags": [
+    "arxiv",
+    "cs.CV"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv abstract",
+      "href": "https://arxiv.org/abs/2612.04928v1"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-03",
+      "type": "paper",
+      "title": "Published on arXiv",
+      "description": "Listed in category cs.CV.",
+      "href": "https://arxiv.org/abs/2612.04928v1"
+    }
+  ],
+  "authors": [
+    "Xiaokun Sun",
+    "Shida Wang",
+    "Zhou Tao",
+    "Xiang Chen",
+    "Yalong Guan",
+    "Haoke Xiao",
+    "Xiangyu Wu",
+    "Linli Xu"
+  ],
+  "paperId": "2612.04928",
+  "category": "cs.CV",
+  "publishedAt": "2026-12-03",
+  "abstract": "Streaming video understanding requires compact memory that preserves useful information as new observations arrive. Existing training-free methods often compress visual memory using heuristic criteria, while conventional KV-cache pruning has limited applicability to the linear-attention layers of hybrid backbones. We propose MURL (Memory Update Reinforcement Learning), a framework that learns visual-token retention policies for recursive memory updates through reinforcement learning. With the vision-language backbone frozen, a lightweight selector scores tokens from retained history and new..."
+}

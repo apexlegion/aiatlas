@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2612.03947v1",
+  "fetchedAt": "2026-12-04T03:01:56.485Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2612.03947v1",
+    "title": "VolSDEFactor: Learning Symbolic Factors for Stochastic Volatility Forecasting",
+    "link": "https://arxiv.org/abs/2612.03947",
+    "description": "arXiv:2612.03947v1 Announce Type: cross Abstract: Accurate financial volatility forecasts help investors assess market risk and make informed investment decisions. While symbolic factor discovery has advanced stock return prediction, its integration with stochastic volatility modelling remains less explored. We propose VolSDEFactor, a framework that integrates symbolic factor discovery with stochastic volatility forecasting. A grammar masked policy uses a shared structure aware Transformer to generate formulas conditioned on partial expressions, retained factors, and their fitted decoder coefficients. The discovered factors parameterize a local Ornstein-Uhlenbeck process whose analytic conditional moments yield forward volatility forecasts. The policy learns from improvements in cross-sectional forecasting performance after refitting trial factor pools. Empirically, VolSDEFactor achieves the highest mean IC and ICIR and the lowest QLIKE across four Chinese equity universes compared with ten baselines, while using 97% fewer formula discovery attempts and a 60% smaller factor pool capacity compared with recent symbolic alpha discovery baselines.",
+    "publishedAt": "2026-12-03",
+    "author": "Sayan Dhan, Selvaraju Natarajan",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2612.02960v1",
+  "fetchedAt": "2026-12-04T03:01:56.485Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2612.02960v1",
+    "title": "IC-TokComm: Coordinating Importance and Context for Wireless Image Token Communication",
+    "link": "https://arxiv.org/abs/2612.02960",
+    "description": "arXiv:2612.02960v1 Announce Type: cross Abstract: Uniform error protection can allocate redundancy inefficiently across image tokens with unequal reconstruction importance, while context-agnostic decoding leaves inter-token dependencies unexploited. This paper proposes IC-TokComm, a wireless image token communication framework that coordinates importance-aware token protection at the transmitter with context-aware reception. An importance-ordered token representation provides a common sequence for differentiated protection, autoregressive conditioning, and reconstruction. For token transmission, we formulate token grouping to minimize the total coded-bit length under importance-dependent protection requirements. A finite-blocklength-based coded-length model guides adaptive grouping and the assignment of different low-density parity-check (LDPC) code rates. For token reception, an autoregressive model extracts token-level contextual priors, which are incorporated into LDPC belief propagation through extrinsic message exchange. Groupwise cyclic redundancy checks govern acceptance of decoded groups, prior updates for failed groups, and selection of the tokens retained for reconstruction. Stronger protection of more important tokens can preserve reconstruction information and improve the reliability of the context used for recovering other tokens, while contextual decoding can increase the number of reliably retained tokens. Simulations on the ImageNet-1k validation set demonstrate that the proposed IC-TokComm framework achieves lower reconstruction Frechet inception distance and token error rate than the considered baselines while transmitting fewer coded bits.",
+    "publishedAt": "2026-12-03",
+    "author": "Junyong Shin, Jinsung Park, Seung-Woo Ko, Jihong Park, Yo-Seb Jeon",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

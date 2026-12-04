@@ -1,0 +1,30 @@
+{
+  "type": "news",
+  "slug": "arxiv-cs-ai-oai-arxiv-org-2612-02912v1",
+  "name": "What Predicts Forgetting in LoRA Fine-Tuning Across Optimizers",
+  "summary": "arXiv:2612.02912v1 Announce Type: cross Abstract: Which property of a fine-tuning update determines how much a language model forgets? Recent work argues that the KL divergence from the base model...",
+  "description": "arXiv:2612.02912v1 Announce Type: cross Abstract: Which property of a fine-tuning update determines how much a language model forgets? Recent work argues that the KL divergence from the base model on the new task is the one consistent predictor. We test candidate predictors under a stricter protocol: we change the optimizer while holding task, model and LoRA adapter fixed, fit forgetting as a m...",
+  "tags": [
+    "news",
+    "arxiv-cs-ai"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv cs.AI",
+      "href": "https://arxiv.org/abs/2612.02912"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-03",
+      "type": "milestone",
+      "title": "Published",
+      "description": "Posted by arXiv cs.AI.",
+      "href": "https://arxiv.org/abs/2612.02912"
+    }
+  ],
+  "source": "arXiv cs.AI",
+  "publishedAt": "2026-12-03",
+  "expiryAt": "2027-01-02T00:00:00.000Z",
+  "author": "Zhiyong Jin"
+}

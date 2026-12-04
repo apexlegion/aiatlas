@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2611.37610v2",
+  "fetchedAt": "2026-12-04T03:01:56.485Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2611.37610v2",
+    "title": "AutoAlphaBench: Can an Agent Find Alpha that Survives the Future?",
+    "link": "https://arxiv.org/abs/2611.37610",
+    "description": "arXiv:2611.37610v2 Announce Type: replace Abstract: Quantitative investment research seeks signals that hold up on new marketdata and add distinct sources of return to a portfolio. Language-model agents can implement and backtest a human given hypotheses, yet existing evaluations offer limited evidence on whether they can successfully choose what deserves investigating. We thus introduce AutoAlphaBench to compare four research settings under a common evaluation protocol. Agents investigate a provided hypothesis to test execution capability, select ahypothesis within an assigned research direction in Guided, and choose what to investigate independently in Free or with access to earlier proposals in Cascaded. We assess out-of?sample factor quality, factor diversity and portfolio performance. Experiments show thatmodel rankings shifted under independent hypothesis selection, with Opus 5.5 falling fromfirst in Provided Hypothesis to last in Free. Compared with Guided, Cascaded produced greater factor diversity and lower mean factor quality. Its portfolios had smaller maximum drawdowns in most matched comparisons, with lower annualized excess returns on average.These findings motivate research on how autonomous agents can build on prior proposals to discover more complementary signals while sustaining out-of-sample quality.",
+    "publishedAt": "2026-12-03",
+    "author": "Kangcheng Deng, Qixuan Yang, Hui Cai, Jiacheng Lu, Xianwei Li, Rui Sun, Beidi Luan, Jing Li, Daxin Jiang, Zuo Bai",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

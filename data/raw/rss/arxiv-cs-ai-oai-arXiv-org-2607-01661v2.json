@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2607.01661v2",
+  "fetchedAt": "2026-12-04T03:01:56.485Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2607.01661v2",
+    "title": "Diverse Evidence, Better Forecasts: Multi-Agent Deliberation Under Information Asymmetry",
+    "link": "https://arxiv.org/abs/2607.01661",
+    "description": "arXiv:2607.01661v2 Announce Type: replace Abstract: Multi-agent systems are increasingly used for forecasting future events, as deliberation among multiple LLMs is believed to improve reasoning and calibration. Yet existing approaches overlook a critical design choice: what information each agent receives. When all agents are given identical evidence, deliberation collapses into herding rather than genuine belief revision, leaving multi-agent systems little better than a single agent. We identify this as a fundamental gap and propose designed information asymmetry to close it: by partitioning evidence into a shared public pool and disjoint private subsets, we give each agent exclusive knowledge that can reach others only through deliberation. We theoretically show that public/private evidence partitioning reduces inter-agent error correlation, and instantiate this principle in InfoDelphi, a framework combining relevance-aware evidence routing, rationale-based iterative deliberation, and calibrated asymmetric-shrinkage aggregation. On PolyGym, a benchmark of 250 binary questions from real-world prediction markets, and on FutureX, InfoDelphi beats the strongest baseline by 13% and 18% in Brier score. Ablation experiments confirm that removing information asymmetry eliminates most of the deliberation gains, so input diversity, not deliberation alone, drives the improvement.",
+    "publishedAt": "2026-12-03",
+    "author": "Yuante Li, Yicheng Tao, Kate Zhang, Taozhi Wang, Gefei Gu, Yaxin Zhou",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

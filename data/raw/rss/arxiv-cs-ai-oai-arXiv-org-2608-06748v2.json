@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2608.06748v2",
+  "fetchedAt": "2026-12-04T03:01:56.485Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2608.06748v2",
+    "title": "KReF: Retrieval-Based Probabilistic Forecasting and Calibration",
+    "link": "https://arxiv.org/abs/2608.06748",
+    "description": "arXiv:2608.06748v2 Announce Type: replace-cross Abstract: Historical analogs give a simple way to represent plausible futures in time series forecasting.Meanwhile feedback-based online calibration of multi-horizon forecasts may be complicated by delayed feedback. We present KReF, a gradient-free system that retrieves historical trajectories and corrects their marginal quantiles using matured boundary residuals matched to the issued forecast.A rolling memory combines lead-binned retrieval mechanism and a mixture of local and globally pooled empirical residual distributions. In a recurrent two-state model, we derive a fnite-period risk separation that characterizes when the tracking cost of delayed feedback outweighs the estimation cost of conditional residual retrieval. Across seven multivariate datasets at horizons 96 and 720,fxed KReF achieves mean paired relative interval-score reductions of 2.47-13.65% across four matched feedback controllers. Its mean absolute coverage error at nominal 90% is 1.26 percentage points. Within horizon 720, the mean relative score reduction against each of the four feedback controllers increases from the frst to the fnal 180 leads. Although a separately trained PatchTST quantile forecaster achieves lower mean interval scores, applying our calibrator to its predictions reduces the 90% coverage error from 4.54 to 1.48 percentage points across nine transfer tasks, with a mean relative interval-score increase of only 0.40%.",
+    "publishedAt": "2026-12-03",
+    "author": "Yang Zhang, Rui Su",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

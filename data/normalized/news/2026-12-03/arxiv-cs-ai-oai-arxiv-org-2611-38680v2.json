@@ -1,0 +1,30 @@
+{
+  "type": "news",
+  "slug": "arxiv-cs-ai-oai-arxiv-org-2611-38680v2",
+  "name": "Your Query Is My Key: Halving Attention Parameters via Cross-Head Cyclic Rings",
+  "summary": "arXiv:2611.38680v2 Announce Type: replace Abstract: In multi-head self-attention, the logits depend solely on the bilinear product $U_h = W_{Q,h}W_{K,h}^{\\top}$. This creates a $d_h^{2}$-dimensiona...",
+  "description": "arXiv:2611.38680v2 Announce Type: replace Abstract: In multi-head self-attention, the logits depend solely on the bilinear product $U_h = W_{Q,h}W_{K,h}^{\\top}$. This creates a $d_h^{2}$-dimensional gauge redundancy in each head. Thus, we ask: Can we remove half the query-key parameters without losing directional attention? If we keep $W_{Q,h} = W_{K,h}$, then it will remove half the parameters...",
+  "tags": [
+    "news",
+    "arxiv-cs-ai"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv cs.AI",
+      "href": "https://arxiv.org/abs/2611.38680"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-03",
+      "type": "milestone",
+      "title": "Published",
+      "description": "Posted by arXiv cs.AI.",
+      "href": "https://arxiv.org/abs/2611.38680"
+    }
+  ],
+  "source": "arXiv cs.AI",
+  "publishedAt": "2026-12-03",
+  "expiryAt": "2027-01-02T00:00:00.000Z",
+  "author": "Sidharth S S"
+}
