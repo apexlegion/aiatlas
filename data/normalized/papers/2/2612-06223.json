@@ -1,0 +1,41 @@
+{
+  "type": "paper",
+  "slug": "2612-06223",
+  "name": "Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning",
+  "summary": "The Joint-Embedding Predictive Architecture (JEPA) is a new paradigm of machine learning that learns and predicts in representation space rather than input space, and has thus received wide interes...",
+  "description": "The Joint-Embedding Predictive Architecture (JEPA) is a new paradigm of machine learning that learns and predicts in representation space rather than input space, and has thus received wide interest due to its promise in vision and robotics. However, until now, there has been no systematic study of how JEPA pretraining scales. In this work, we study a video JEPA model, LeVJEPA, and derive its scaling laws for encoders of 5.5M--1.01B parameters pretrained on approximately 170,000 hours of video data. We establish an empirical scaling law for training to convergence, a protocol that reflects...",
+  "tags": [
+    "arxiv",
+    "cs.LG"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv abstract",
+      "href": "https://arxiv.org/abs/2612.06223v1"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-03",
+      "type": "paper",
+      "title": "Published on arXiv",
+      "description": "Listed in category cs.LG.",
+      "href": "https://arxiv.org/abs/2612.06223v1"
+    }
+  ],
+  "authors": [
+    "Andy Zeyi Liu",
+    "Haoran Sun",
+    "Yagiz Devre",
+    "Lukas Kuhn",
+    "Michael Li",
+    "Lucas Maes",
+    "Lucas Baker",
+    "Randall Balestriero",
+    "John Sous"
+  ],
+  "paperId": "2612.06223",
+  "category": "cs.LG",
+  "publishedAt": "2026-12-03",
+  "abstract": "The Joint-Embedding Predictive Architecture (JEPA) is a new paradigm of machine learning that learns and predicts in representation space rather than input space, and has thus received wide interest due to its promise in vision and robotics. However, until now, there has been no systematic study of how JEPA pretraining scales. In this work, we study a video JEPA model, LeVJEPA, and derive its scaling laws for encoders of 5.5M--1.01B parameters pretrained on approximately 170,000 hours of video data. We establish an empirical scaling law for training to convergence, a protocol that reflects..."
+}

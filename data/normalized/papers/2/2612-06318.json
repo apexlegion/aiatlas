@@ -1,0 +1,38 @@
+{
+  "type": "paper",
+  "slug": "2612-06318",
+  "name": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+  "summary": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably a...",
+  "description": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps, enabling temporal extrapolation for feature forecasting. However, storing module-level features and their historical states introduces substantial cache memory overhead. To solve this problem, we propose LiteCa, a training-free and plug-and-play memory-efficient feature caching framework. We observe that the Adaptive Layer Normalization (AdaLN) modulation parameters exhibit a low-...",
+  "tags": [
+    "arxiv",
+    "cs.CV"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv abstract",
+      "href": "https://arxiv.org/abs/2612.06318v1"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-03",
+      "type": "paper",
+      "title": "Published on arXiv",
+      "description": "Listed in category cs.CV.",
+      "href": "https://arxiv.org/abs/2612.06318v1"
+    }
+  ],
+  "authors": [
+    "Mian-Heng Shan",
+    "Cheng-De Fan",
+    "Cheng-Yu Yang",
+    "Cheng-Kuan Lin",
+    "Yu-Chee Tseng",
+    "Yu-Lun Liu"
+  ],
+  "paperId": "2612.06318",
+  "category": "cs.CV",
+  "publishedAt": "2026-12-03",
+  "abstract": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps, enabling temporal extrapolation for feature forecasting. However, storing module-level features and their historical states introduces substantial cache memory overhead. To solve this problem, we propose LiteCa, a training-free and plug-and-play memory-efficient feature caching framework. We observe that the Adaptive Layer Normalization (AdaLN) modulation parameters exhibit a low-..."
+}

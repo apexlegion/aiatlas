@@ -1,0 +1,43 @@
+{
+  "type": "paper",
+  "slug": "2612-06192",
+  "name": "Fast Training, Faster Inference: Mask-Driven Multi-Token Prediction for Speech LLMs",
+  "summary": "Speech language models encode a few seconds of audio as hundreds of acoustic tokens. Predicting several tokens in one forward pass can shorten synthesis, but inserting extra prediction positions du...",
+  "description": "Speech language models encode a few seconds of audio as hundreds of acoustic tokens. Predicting several tokens in one forward pass can shorten synthesis, but inserting extra prediction positions during training leaves less room for real speech in each sequence. We introduce Mask-Driven Speech Multi-Token Prediction (MSMTP), which replaces contiguous spans of speech tokens with masks at their original positions. The decoder learns to predict the next real token even where part of its acoustic history is missing. At inference, its native output head predicts up to K+1 tokens from the final re...",
+  "tags": [
+    "arxiv",
+    "eess.AS"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv abstract",
+      "href": "https://arxiv.org/abs/2612.06192v1"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-03",
+      "type": "paper",
+      "title": "Published on arXiv",
+      "description": "Listed in category eess.AS.",
+      "href": "https://arxiv.org/abs/2612.06192v1"
+    }
+  ],
+  "authors": [
+    "Haoning Xu",
+    "Zhaoqing Li",
+    "Shuang Liu",
+    "Huimeng Wang",
+    "Youjun Chen",
+    "Wenqian Cui",
+    "Jiajun Deng",
+    "Tianzi Wang",
+    "Wang Geng",
+    "Xiang Wen",
+    "Xunying Liu"
+  ],
+  "paperId": "2612.06192",
+  "category": "eess.AS",
+  "publishedAt": "2026-12-03",
+  "abstract": "Speech language models encode a few seconds of audio as hundreds of acoustic tokens. Predicting several tokens in one forward pass can shorten synthesis, but inserting extra prediction positions during training leaves less room for real speech in each sequence. We introduce Mask-Driven Speech Multi-Token Prediction (MSMTP), which replaces contiguous spans of speech tokens with masks at their original positions. The decoder learns to predict the next real token even where part of its acoustic history is missing. At inference, its native output head predicts up to K+1 tokens from the final re..."
+}

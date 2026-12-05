@@ -1,0 +1,34 @@
+{
+  "type": "paper",
+  "slug": "2612-06170",
+  "name": "Numerical Replay and Majority Voting in Language-Model Review of Structural Calculation Reports",
+  "summary": "A structural calculation report can pass routine checks and still recommend the wrong action. On synthetic linear-elastic portal-frame and continuous-beam reports, we compared three review policies...",
+  "description": "A structural calculation report can pass routine checks and still recommend the wrong action. On synthetic linear-elastic portal-frame and continuous-beam reports, we compared three review policies. A single verifier (gpt-6.1-sol) reviewed each report alone. A three-model council combined that verifier's vote with two independent votes. A fresh call to the same verifier model received an independent displacement calculation, which we call numerical replay. On held-out reports with planted displacement errors near the project limit, the verifier given the calculation stopped release and name...",
+  "tags": [
+    "arxiv",
+    "cs.CE"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv abstract",
+      "href": "https://arxiv.org/abs/2612.06170v1"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-03",
+      "type": "paper",
+      "title": "Published on arXiv",
+      "description": "Listed in category cs.CE.",
+      "href": "https://arxiv.org/abs/2612.06170v1"
+    }
+  ],
+  "authors": [
+    "Shaoliang Yang",
+    "Jun Wang"
+  ],
+  "paperId": "2612.06170",
+  "category": "cs.CE",
+  "publishedAt": "2026-12-03",
+  "abstract": "A structural calculation report can pass routine checks and still recommend the wrong action. On synthetic linear-elastic portal-frame and continuous-beam reports, we compared three review policies. A single verifier (gpt-6.1-sol) reviewed each report alone. A three-model council combined that verifier's vote with two independent votes. A fresh call to the same verifier model received an independent displacement calculation, which we call numerical replay. On held-out reports with planted displacement errors near the project limit, the verifier given the calculation stopped release and name..."
+}
