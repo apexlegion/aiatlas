@@ -1,0 +1,33 @@
+{
+  "type": "paper",
+  "slug": "2612-07921",
+  "name": "Formatting Instructions For Workshop on Neural Network Artifacts as a New Data Modality",
+  "summary": "Recent work suggests that some language-model representations are especially accessible for verbal report, raising the possibility that models could be trained to faithfully describe their own inte...",
+  "description": "Recent work suggests that some language-model representations are especially accessible for verbal report, raising the possibility that models could be trained to faithfully describe their own internal states. We test whether such verbalization reflects genuine internal access or merely reconstruction from correlated input cues. Across GPT-2 (124M), Qwen2-0.5B-Instruct, and Llama-3.1-8B-Instruct, we causally edit concept directions at intermediate layers and train lightweight LoRA adapters to report the edited concept. Under standard correlated training, all three models achieve near-perfec...",
+  "tags": [
+    "arxiv",
+    "cs.CL"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv abstract",
+      "href": "https://arxiv.org/abs/2612.07921v1"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-04",
+      "type": "paper",
+      "title": "Published on arXiv",
+      "description": "Listed in category cs.CL.",
+      "href": "https://arxiv.org/abs/2612.07921v1"
+    }
+  ],
+  "authors": [
+    "Amartya Hatua"
+  ],
+  "paperId": "2612.07921",
+  "category": "cs.CL",
+  "publishedAt": "2026-12-04",
+  "abstract": "Recent work suggests that some language-model representations are especially accessible for verbal report, raising the possibility that models could be trained to faithfully describe their own internal states. We test whether such verbalization reflects genuine internal access or merely reconstruction from correlated input cues. Across GPT-2 (124M), Qwen2-0.5B-Instruct, and Llama-3.1-8B-Instruct, we causally edit concept directions at intermediate layers and train lightweight LoRA adapters to report the edited concept. Under standard correlated training, all three models achieve near-perfec..."
+}

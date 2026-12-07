@@ -1,0 +1,40 @@
+{
+  "type": "paper",
+  "slug": "2612-07822",
+  "name": "A Successor-Measure-Based Framework for Unsupervised RL",
+  "summary": "In many sequential decision-making domains, the same underlying dynamics are used to solve a wide variety of tasks. Unsupervised reinforcement learning (URL) is a promising approach for developing...",
+  "description": "In many sequential decision-making domains, the same underlying dynamics are used to solve a wide variety of tasks. Unsupervised reinforcement learning (URL) is a promising approach for developing such generalist agents. Rather than assuming a given reward function, URL algorithms leverage a pretraining stage that consists of using reward-free interactions to learn an abstraction of the environment. We can then leverage that pretraining to quickly obtain performant policies for complex downstream tasks. To this end, a wide range of algorithmic paradigms have been proposed, such as Goal-Cond...",
+  "tags": [
+    "arxiv",
+    "cs.LG"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv abstract",
+      "href": "https://arxiv.org/abs/2612.07822v1"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-04",
+      "type": "paper",
+      "title": "Published on arXiv",
+      "description": "Listed in category cs.LG.",
+      "href": "https://arxiv.org/abs/2612.07822v1"
+    }
+  ],
+  "authors": [
+    "Siddhant Agarwal",
+    "Caleb Chuck",
+    "Harshit Sikchi",
+    "Jiaheng Hu",
+    "Max Rudolph",
+    "Scott Niekum",
+    "Peter Stone",
+    "Amy Zhang"
+  ],
+  "paperId": "2612.07822",
+  "category": "cs.LG",
+  "publishedAt": "2026-12-04",
+  "abstract": "In many sequential decision-making domains, the same underlying dynamics are used to solve a wide variety of tasks. Unsupervised reinforcement learning (URL) is a promising approach for developing such generalist agents. Rather than assuming a given reward function, URL algorithms leverage a pretraining stage that consists of using reward-free interactions to learn an abstraction of the environment. We can then leverage that pretraining to quickly obtain performant policies for complex downstream tasks. To this end, a wide range of algorithmic paradigms have been proposed, such as Goal-Cond..."
+}

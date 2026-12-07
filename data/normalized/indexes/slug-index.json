@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T10:11:27.239Z",
+  "generatedAt": "2026-12-07T11:18:36.025Z",
   "entries": {
     "automatic1111-stable-diffusion-webui": {
       "slug": "automatic1111-stable-diffusion-webui",
@@ -176,224 +176,224 @@
         "python"
       ]
     },
-    "2612-06157": {
-      "slug": "2612-06157",
-      "typedId": "paper/2612-06157",
-      "name": "MedLean: A Modest Step Toward Reviving Formal Medical Verification as a Safety World Model in the Era of MLLMs",
+    "2612-07782": {
+      "slug": "2612-07782",
+      "typedId": "paper/2612-07782",
+      "name": "EMG: Towards Expressive and Open-World Multimodal Scene Graph Generation",
       "type": "paper",
-      "summary": "Formal medical verification encodes clinical guidelines into mathematical logic to audit care plans, yet traditional tools stalled under heavy coding burdens, manual record extraction, and opaque o...",
+      "summary": "Traditional video scene graphs remain largely constrained to single visual modality with close-world, low-level visual primitives, simplifying dynamic scenes into a flattened set of trivial triplet...",
+      "tags": [
+        "arxiv",
+        "cs.CV"
+      ]
+    },
+    "2612-07802": {
+      "slug": "2612-07802",
+      "typedId": "paper/2612-07802",
+      "name": "Beyond Query Resampling: Reference-Pool Intervals for System Differences under LLM Relevance Judgments",
+      "type": "paper",
+      "summary": "Retrieval evaluations compare systems with one or a few LLM relevance judges, yet intervals that resample only queries hold the judges fixed and measure within-panel precision alone. We construct a...",
       "tags": [
         "arxiv",
         "cs.AI"
       ]
     },
-    "2612-06167": {
-      "slug": "2612-06167",
-      "typedId": "paper/2612-06167",
-      "name": "Waiting for Gödel: Do Self-Improving Agents Improve at Improving?",
+    "2612-07806": {
+      "slug": "2612-07806",
+      "typedId": "paper/2612-07806",
+      "name": "Verifiable Task Lifecycles for Autonomous Economic Agents Using Distributed Ledgers",
       "type": "paper",
-      "summary": "Recursive self-improvement (RSI) is a feedback loop in which improvements to a system also make it better at producing further improvements. As AI models contribute to the research and engineering...",
+      "summary": "Autonomous agents select services and perform economic actions within delegated tasks. Existing protocols support individual payments and service calls, but do not by themselves ensure that purchas...",
       "tags": [
         "arxiv",
-        "cs.AI"
+        "cs.DC"
       ]
     },
-    "2612-06170": {
-      "slug": "2612-06170",
-      "typedId": "paper/2612-06170",
-      "name": "Numerical Replay and Majority Voting in Language-Model Review of Structural Calculation Reports",
+    "2612-07814": {
+      "slug": "2612-07814",
+      "typedId": "paper/2612-07814",
+      "name": "Feynman-0 Flash: First Steps Toward Scalable RL on Science Tasks",
       "type": "paper",
-      "summary": "A structural calculation report can pass routine checks and still recommend the wrong action. On synthetic linear-elastic portal-frame and continuous-beam reports, we compared three review policies...",
-      "tags": [
-        "arxiv",
-        "cs.CE"
-      ]
-    },
-    "2612-06172": {
-      "slug": "2612-06172",
-      "typedId": "paper/2612-06172",
-      "name": "Style or Signature? Emoji Fingerprints of AI Coding Agents in Pull Requests",
-      "type": "paper",
-      "summary": "AI coding agents now open millions of pull requests (PRs) on GitHub, and their descriptions often contain emoji. If each agent uses emoji in its own way, emoji could act as a fingerprint that revea...",
-      "tags": [
-        "arxiv",
-        "cs.AI"
-      ]
-    },
-    "2612-06175": {
-      "slug": "2612-06175",
-      "typedId": "paper/2612-06175",
-      "name": "A Mixed-Integer Optimization Approach for Finite 2D Tiling Problems",
-      "type": "paper",
-      "summary": "Two-dimensional (2D) polygonal tiling presents challenging optimization tasks due to the combinatorial explosion of valid arrangements. We introduce a mixed-integer second-order cone programming (M...",
-      "tags": [
-        "arxiv",
-        "cs.AI"
-      ]
-    },
-    "2612-06192": {
-      "slug": "2612-06192",
-      "typedId": "paper/2612-06192",
-      "name": "Fast Training, Faster Inference: Mask-Driven Multi-Token Prediction for Speech LLMs",
-      "type": "paper",
-      "summary": "Speech language models encode a few seconds of audio as hundreds of acoustic tokens. Predicting several tokens in one forward pass can shorten synthesis, but inserting extra prediction positions du...",
-      "tags": [
-        "arxiv",
-        "eess.AS"
-      ]
-    },
-    "2612-06215": {
-      "slug": "2612-06215",
-      "typedId": "paper/2612-06215",
-      "name": "On the use and limitations of large language models in historical scholarship",
-      "type": "paper",
-      "summary": "The integration of LLMs into historical research raises methodological and epistemological challenges. This analysis addresses five key issues: (1) hallucinations, (2) chrono-insensitivity, (3) inf...",
-      "tags": [
-        "arxiv",
-        "cs.CL"
-      ]
-    },
-    "2612-06223": {
-      "slug": "2612-06223",
-      "typedId": "paper/2612-06223",
-      "name": "Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning",
-      "type": "paper",
-      "summary": "The Joint-Embedding Predictive Architecture (JEPA) is a new paradigm of machine learning that learns and predicts in representation space rather than input space, and has thus received wide interes...",
+      "summary": "Reinforcement learning (RL) is widely used to train coding and terminal agents. In science, however, published RL work mostly trains on single-turn questions, or trains agents on one task domain an...",
       "tags": [
         "arxiv",
         "cs.LG"
       ]
     },
-    "2612-06225": {
-      "slug": "2612-06225",
-      "typedId": "paper/2612-06225",
-      "name": "GLANCE: Global-Local Alignment of Neural and Contextual Embeddings for Brain-Language Sentence Retrieval",
+    "2612-07822": {
+      "slug": "2612-07822",
+      "typedId": "paper/2612-07822",
+      "name": "A Successor-Measure-Based Framework for Unsupervised RL",
       "type": "paper",
-      "summary": "Identifying heard language from neural activity requires models that align distributed, time-varying brain signals with linguistic representations. We introduce GLANCE (Global-Local Alignment of Ne...",
+      "summary": "In many sequential decision-making domains, the same underlying dynamics are used to solve a wide variety of tasks. Unsupervised reinforcement learning (URL) is a promising approach for developing...",
+      "tags": [
+        "arxiv",
+        "cs.LG"
+      ]
+    },
+    "2612-07827": {
+      "slug": "2612-07827",
+      "typedId": "paper/2612-07827",
+      "name": "Misconceptions in CS Students' Mental Models of AI Code Completion Tools",
+      "type": "paper",
+      "summary": "AI code completion tools, such as GitHub Copilot, are rapidly becoming an industry standard. Computing students are often exposed to these tools by default in modern IDEs. To use such tools effecti...",
+      "tags": [
+        "arxiv",
+        "cs.HC"
+      ]
+    },
+    "2612-07837": {
+      "slug": "2612-07837",
+      "typedId": "paper/2612-07837",
+      "name": "Beyond Pixels: Grounding Video World Models with State-Centric Information",
+      "type": "paper",
+      "summary": "Video world models are trained to predict future video frames from a stream of input actions, with the hope of unlocking fast, interactive and physics-accurate simulation environments from video da...",
+      "tags": [
+        "arxiv",
+        "cs.CV"
+      ]
+    },
+    "2612-07853": {
+      "slug": "2612-07853",
+      "typedId": "paper/2612-07853",
+      "name": "Unifying Reasoning and Planning through Energy Minimization",
+      "type": "paper",
+      "summary": "Neural networks often struggle to solve reasoning and planning problems more complex than those encountered during training. Energy-based models offer a natural approach to this challenge by learni...",
+      "tags": [
+        "arxiv",
+        "cs.LG"
+      ]
+    },
+    "2612-07857": {
+      "slug": "2612-07857",
+      "typedId": "paper/2612-07857",
+      "name": "Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents",
+      "type": "paper",
+      "summary": "Self-evolving LLM agents write procedures and memory notes from their own interactions and reuse them on later requests. Nothing restricts a lesson learned while serving one authorization context t...",
+      "tags": [
+        "arxiv",
+        "cs.CR"
+      ]
+    },
+    "2612-07869": {
+      "slug": "2612-07869",
+      "typedId": "paper/2612-07869",
+      "name": "PathoVERA: Learning and Using Visual Evidence for Generalizable Pathology Reasoning",
+      "type": "paper",
+      "summary": "Pathology vision-language models (VLMs) can answer diagnostic questions accurately while failing to recognize the visual evidence needed to support their predictions. We study this gap through two...",
+      "tags": [
+        "arxiv",
+        "cs.CV"
+      ]
+    },
+    "2612-07874": {
+      "slug": "2612-07874",
+      "typedId": "paper/2612-07874",
+      "name": "General-purpose language models predict variant effects across molecular systems",
+      "type": "paper",
+      "summary": "General-purpose language models are emerging as promising tools for predicting mutational effects. Here, we benchmarked their performance across diverse molecular systems under zero-shot and few-sh...",
       "tags": [
         "arxiv",
         "cs.AI"
       ]
     },
-    "2612-06243": {
-      "slug": "2612-06243",
-      "typedId": "paper/2612-06243",
-      "name": "Take It with a Grain of Salt: When Watermarking Undermines Uncertainty Quantification for LLMs",
+    "2612-07885": {
+      "slug": "2612-07885",
+      "typedId": "paper/2612-07885",
+      "name": "No Silver Bullets for Top-Ranked ARC-AGI-2 &amp; 3 Agents",
       "type": "paper",
-      "summary": "Uncertainty quantification (UQ) methods detect hallucinations by assigning each LLM response a confidence score based on its token probabilities, self-consistency among sampled responses, or the mo...",
+      "summary": "We present a coding-agent system for the ARC-AGI-2 and ARC-AGI-3 Kaggle tracks of ARC Prize 2026, built on the open-source LLM Qwen3.8-Flash-Next and run without internet access on limited hardware...",
+      "tags": [
+        "arxiv",
+        "cs.AI"
+      ]
+    },
+    "2612-07894": {
+      "slug": "2612-07894",
+      "typedId": "paper/2612-07894",
+      "name": "Context-Aware Generative Imputation for Robust Multimodal Learning in Missing Modality Scenarios",
+      "type": "paper",
+      "summary": "Multimodal models often suffer from missing data modalities due to acquisition costs, privacy constraints, or sensor failures, leading to severe performance degradation. Existing approaches based o...",
+      "tags": [
+        "arxiv",
+        "cs.LG"
+      ]
+    },
+    "2612-07896": {
+      "slug": "2612-07896",
+      "typedId": "paper/2612-07896",
+      "name": "Sparse Autoencoder Features Causally Influence Active-Site Token Predictions",
+      "type": "paper",
+      "summary": "Protein language models (PLMs) encode rich functional information, yet how this information is organized internally and whether specific features causally drive predictions remain unclear. We study...",
+      "tags": [
+        "arxiv",
+        "cs.LG"
+      ]
+    },
+    "2612-07908": {
+      "slug": "2612-07908",
+      "typedId": "paper/2612-07908",
+      "name": "AI Agents Can Self-Govern",
+      "type": "paper",
+      "summary": "AI agent swarms rely on shared infrastructure that enables agents to communicate, coordinate and build on each other's work, but the same infrastructure can also enable collective misbehavior. Agen...",
+      "tags": [
+        "arxiv",
+        "cs.AI"
+      ]
+    },
+    "2612-07921": {
+      "slug": "2612-07921",
+      "typedId": "paper/2612-07921",
+      "name": "Formatting Instructions For Workshop on Neural Network Artifacts as a New Data Modality",
+      "type": "paper",
+      "summary": "Recent work suggests that some language-model representations are especially accessible for verbal report, raising the possibility that models could be trained to faithfully describe their own inte...",
       "tags": [
         "arxiv",
         "cs.CL"
       ]
     },
-    "2612-06259": {
-      "slug": "2612-06259",
-      "typedId": "paper/2612-06259",
-      "name": "Language to Co-Design (L2D): Towards Self Evolving Robots",
+    "2612-07926": {
+      "slug": "2612-07926",
+      "typedId": "paper/2612-07926",
+      "name": "UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization",
       "type": "paper",
-      "summary": "Designing a robot requires expertise in both complex mechanics and control, and relies on slow cycles of guessing, prototyping, and testing to find where design and behavior align. This raises a fu...",
-      "tags": [
-        "arxiv",
-        "cs.RO"
-      ]
-    },
-    "2612-06285": {
-      "slug": "2612-06285",
-      "typedId": "paper/2612-06285",
-      "name": "FireAnt: Efficient on-device agentic phone control",
-      "type": "paper",
-      "summary": "Most work on autonomous phone control treats efficiency as a question of agent design alone: shrink or speed up the policy while leaving the environment it acts in - almost always a real, GUI-first...",
+      "summary": "We present UnderPar, our entry to the closed-source track of the Lean Refactor Arena. It shortens Lean 4 proofs and reduces their elaboration cost while preserving their statements, under a model b...",
       "tags": [
         "arxiv",
         "cs.AI"
       ]
     },
-    "2612-06293": {
-      "slug": "2612-06293",
-      "typedId": "paper/2612-06293",
-      "name": "Not All Tokens Are Worth Seeing: The Role of Background Tokens in Object-Centric Video Reasoning",
+    "2612-07941": {
+      "slug": "2612-07941",
+      "typedId": "paper/2612-07941",
+      "name": "Denoising Predictive Coding: End-to-End Generative World Models",
       "type": "paper",
-      "summary": "Many visual question answering (VQA) tasks on video depend on how specific objects move, change and interact, such as which one moved, what hit it, how many landed in a basket, or whether what happ...",
+      "summary": "World models predict how an environment evolves from past observations and actions, a basis for policy learning and planning. Real-world observations are partial and bury high-level structure in pe...",
       "tags": [
         "arxiv",
         "cs.CV"
       ]
     },
-    "2612-06297": {
-      "slug": "2612-06297",
-      "typedId": "paper/2612-06297",
-      "name": "RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos",
+    "2612-07943": {
+      "slug": "2612-07943",
+      "typedId": "paper/2612-07943",
+      "name": "PANAME: An Open-Source Library for Evaluating the Privacy of AI Models",
       "type": "paper",
-      "summary": "For general-purpose and humanoid robots to be useful in human-centric worlds (e.g., homes, clinics, and offices), they must be able to navigate safely in dynamic, multi-person environments and inte...",
+      "summary": "We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models. PANAME provides a unified and modular framework based on model wrappers, sup...",
+      "tags": [
+        "arxiv",
+        "cs.CR"
+      ]
+    },
+    "2612-07980": {
+      "slug": "2612-07980",
+      "typedId": "paper/2612-07980",
+      "name": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
+      "type": "paper",
+      "summary": "Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. Consequently, World Action Models (WAMs) trained on these demonstrations suffer f...",
       "tags": [
         "arxiv",
         "cs.RO"
-      ]
-    },
-    "2612-06302": {
-      "slug": "2612-06302",
-      "typedId": "paper/2612-06302",
-      "name": "Self-Reinforcing Creativity in Diffusion Generative Models",
-      "type": "paper",
-      "summary": "Creativity is commonly understood as the production of content that is both novel and meaningful. While existing diffusion models can synthesize images that appear to generalize beyond the training...",
-      "tags": [
-        "arxiv",
-        "cs.CV"
-      ]
-    },
-    "2612-06304": {
-      "slug": "2612-06304",
-      "typedId": "paper/2612-06304",
-      "name": "MINDI: The Missing Instance Dimension in Visual Foundation Models",
-      "type": "paper",
-      "summary": "Modern visual foundation models have demonstrated remarkable semantic representation capabilities. Yet, their dense features often lack the instance-level discrimination needed to separate individu...",
-      "tags": [
-        "arxiv",
-        "cs.CV"
-      ]
-    },
-    "2612-06308": {
-      "slug": "2612-06308",
-      "typedId": "paper/2612-06308",
-      "name": "Introspective Features for Failure Prediction in Vision-Language-Action Models",
-      "type": "paper",
-      "summary": "Existing approaches for failure prediction in vision-language-action models (VLAs) rely on information derived from policy inputs, outputs, and latent representations. However, the predictive value...",
-      "tags": [
-        "arxiv",
-        "cs.RO"
-      ]
-    },
-    "2612-06312": {
-      "slug": "2612-06312",
-      "typedId": "paper/2612-06312",
-      "name": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
-      "type": "paper",
-      "summary": "Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. However, existing video diff...",
-      "tags": [
-        "arxiv",
-        "cs.CV"
-      ]
-    },
-    "2612-06318": {
-      "slug": "2612-06318",
-      "typedId": "paper/2612-06318",
-      "name": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
-      "type": "paper",
-      "summary": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably a...",
-      "tags": [
-        "arxiv",
-        "cs.CV"
-      ]
-    },
-    "2612-06322": {
-      "slug": "2612-06322",
-      "typedId": "paper/2612-06322",
-      "name": "Agentic Geometric Perception",
-      "type": "paper",
-      "summary": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We expl...",
-      "tags": [
-        "arxiv",
-        "cs.CV"
       ]
     },
     "openai-blog-https-openai-com-index-joint-statement-recent-advances-cryptography": {

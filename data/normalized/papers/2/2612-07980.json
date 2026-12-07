@@ -1,0 +1,36 @@
+{
+  "type": "paper",
+  "slug": "2612-07980",
+  "name": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
+  "summary": "Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. Consequently, World Action Models (WAMs) trained on these demonstrations suffer f...",
+  "description": "Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. Consequently, World Action Models (WAMs) trained on these demonstrations suffer from action-exposure bias: during closed-loop execution, deviations of predicted actions from expert actions shift the visited state distribution away from the training data, degrading subsequent predictions and compounding into task failure. To expose the policy to frequent state shifts and diverse failure modes during training, we construct a composite-task dataset in the RoboCasa simulation fram...",
+  "tags": [
+    "arxiv",
+    "cs.RO"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv abstract",
+      "href": "https://arxiv.org/abs/2612.07980v1"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-04",
+      "type": "paper",
+      "title": "Published on arXiv",
+      "description": "Listed in category cs.RO.",
+      "href": "https://arxiv.org/abs/2612.07980v1"
+    }
+  ],
+  "authors": [
+    "Jaden Park",
+    "Yiqun Mei",
+    "Yong Jae Lee",
+    "Shraman Pramanick"
+  ],
+  "paperId": "2612.07980",
+  "category": "cs.RO",
+  "publishedAt": "2026-12-04",
+  "abstract": "Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. Consequently, World Action Models (WAMs) trained on these demonstrations suffer from action-exposure bias: during closed-loop execution, deviations of predicted actions from expert actions shift the visited state distribution away from the training data, degrading subsequent predictions and compounding into task failure. To expose the policy to frequent state shifts and diverse failure modes during training, we construct a composite-task dataset in the RoboCasa simulation fram..."
+}

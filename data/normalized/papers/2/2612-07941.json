@@ -1,0 +1,39 @@
+{
+  "type": "paper",
+  "slug": "2612-07941",
+  "name": "Denoising Predictive Coding: End-to-End Generative World Models",
+  "summary": "World models predict how an environment evolves from past observations and actions, a basis for policy learning and planning. Real-world observations are partial and bury high-level structure in pe...",
+  "description": "World models predict how an environment evolves from past observations and actions, a basis for policy learning and planning. Real-world observations are partial and bury high-level structure in perceptual detail, calling for a stochastic world model whose representation is learned end to end with the dynamics. However, existing stochastic world models predict in pixels or in reconstruction-oriented VAE features fixed before the dynamics are learned. To address this, we propose Denoising Predictive Coding (DPC), which turns a video generative model into a Joint-Embedding Predictive Architec...",
+  "tags": [
+    "arxiv",
+    "cs.CV"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv abstract",
+      "href": "https://arxiv.org/abs/2612.07941v1"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-04",
+      "type": "paper",
+      "title": "Published on arXiv",
+      "description": "Listed in category cs.CV.",
+      "href": "https://arxiv.org/abs/2612.07941v1"
+    }
+  ],
+  "authors": [
+    "Dongwon Kim",
+    "Yeho Gwon",
+    "Gawon Seo",
+    "Ying Wang",
+    "Gaoyue Zhou",
+    "Jeany Son",
+    "Suha Kwak"
+  ],
+  "paperId": "2612.07941",
+  "category": "cs.CV",
+  "publishedAt": "2026-12-04",
+  "abstract": "World models predict how an environment evolves from past observations and actions, a basis for policy learning and planning. Real-world observations are partial and bury high-level structure in perceptual detail, calling for a stochastic world model whose representation is learned end to end with the dynamics. However, existing stochastic world models predict in pixels or in reconstruction-oriented VAE features fixed before the dynamics are learned. To address this, we propose Denoising Predictive Coding (DPC), which turns a video generative model into a Joint-Embedding Predictive Architec..."
+}
