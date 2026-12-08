@@ -1,0 +1,39 @@
+{
+  "type": "paper",
+  "slug": "2612-11717",
+  "name": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction",
+  "summary": "On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D representations that render stably from free viewpoints. Existing feed-forward...",
+  "description": "On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D representations that render stably from free viewpoints. Existing feed-forward methods rapidly reconstruct scenes by predicting Gaussian representations aligned with individual input observations, such as views or timesteps. This observation-wise discrete prediction prevents them from directly consolidating multi-view and temporal observations into a shared continuous, compact 4D representation, resulting in temporal flickering and redundant Gaussian primitives. Conversely,...",
+  "tags": [
+    "arxiv",
+    "cs.CV"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv abstract",
+      "href": "https://arxiv.org/abs/2612.11717v1"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-07",
+      "type": "paper",
+      "title": "Published on arXiv",
+      "description": "Listed in category cs.CV.",
+      "href": "https://arxiv.org/abs/2612.11717v1"
+    }
+  ],
+  "authors": [
+    "Yujie Guo",
+    "Lingteng Qiu",
+    "Yihui Yang",
+    "Yudong Jin",
+    "Rui Peng",
+    "Zilong Dong",
+    "Xiaowei Zhou"
+  ],
+  "paperId": "2612.11717",
+  "category": "cs.CV",
+  "publishedAt": "2026-12-07",
+  "abstract": "On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D representations that render stably from free viewpoints. Existing feed-forward methods rapidly reconstruct scenes by predicting Gaussian representations aligned with individual input observations, such as views or timesteps. This observation-wise discrete prediction prevents them from directly consolidating multi-view and temporal observations into a shared continuous, compact 4D representation, resulting in temporal flickering and redundant Gaussian primitives. Conversely,..."
+}

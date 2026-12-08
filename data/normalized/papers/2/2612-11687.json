@@ -1,0 +1,35 @@
+{
+  "type": "paper",
+  "slug": "2612-11687",
+  "name": "MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding",
+  "summary": "Procedure coding turns each operative note into Current Procedural Terminology (CPT) codes that determine reimbursement and compliance, so every code must follow from documented facts and obey inte...",
+  "description": "Procedure coding turns each operative note into Current Procedural Terminology (CPT) codes that determine reimbursement and compliance, so every code must follow from documented facts and obey interacting billing rules that change every year. We present MedNav, which grounds large language model (LLM) reasoning in an executable knowledge graph compiled from coding guidelines. The LLM acts as an agent that can only navigate the graph through tools, quoting the note for each fact it records; a deterministic executor selects the codes, enforces every encoded rule, and asks the surgeon a target...",
+  "tags": [
+    "arxiv",
+    "cs.CL"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv abstract",
+      "href": "https://arxiv.org/abs/2612.11687v1"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-07",
+      "type": "paper",
+      "title": "Published on arXiv",
+      "description": "Listed in category cs.CL.",
+      "href": "https://arxiv.org/abs/2612.11687v1"
+    }
+  ],
+  "authors": [
+    "Amir Aghdam",
+    "Shawn Bonk",
+    "Mahdi Alizadeh"
+  ],
+  "paperId": "2612.11687",
+  "category": "cs.CL",
+  "publishedAt": "2026-12-07",
+  "abstract": "Procedure coding turns each operative note into Current Procedural Terminology (CPT) codes that determine reimbursement and compliance, so every code must follow from documented facts and obey interacting billing rules that change every year. We present MedNav, which grounds large language model (LLM) reasoning in an executable knowledge graph compiled from coding guidelines. The LLM acts as an agent that can only navigate the graph through tools, quoting the note for each fact it records; a deterministic executor selects the codes, enforces every encoded rule, and asks the surgeon a target..."
+}

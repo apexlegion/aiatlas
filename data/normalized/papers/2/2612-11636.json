@@ -1,0 +1,37 @@
+{
+  "type": "paper",
+  "slug": "2612-11636",
+  "name": "Many Benign Errors are Better than A Few Severe Ones: Evaluating Hallucination Severity",
+  "summary": "Prior work on evaluating factuality in summarization has largely treated hallucinations as binary property, where content is either supported by the reference or it is not. However, modern LLMs inc...",
+  "description": "Prior work on evaluating factuality in summarization has largely treated hallucinations as binary property, where content is either supported by the reference or it is not. However, modern LLMs increasingly generate summaries that go beyond the literal source, including inferences and implicatures that are only partially grounded in it. The factual severity of such content can vary widely---from benign reasonable inferences to consequential distortions, and a binary label cannot distinguish between the two. We therefore propose a framework for quantifying hallucination severity along two in...",
+  "tags": [
+    "arxiv",
+    "cs.CL"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv abstract",
+      "href": "https://arxiv.org/abs/2612.11636v1"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-07",
+      "type": "paper",
+      "title": "Published on arXiv",
+      "description": "Listed in category cs.CL.",
+      "href": "https://arxiv.org/abs/2612.11636v1"
+    }
+  ],
+  "authors": [
+    "Sanjana Ramprasad",
+    "Pranav Mani",
+    "Chenhao Tan",
+    "Byron C. Wallace",
+    "Elisa Ferracane"
+  ],
+  "paperId": "2612.11636",
+  "category": "cs.CL",
+  "publishedAt": "2026-12-07",
+  "abstract": "Prior work on evaluating factuality in summarization has largely treated hallucinations as binary property, where content is either supported by the reference or it is not. However, modern LLMs increasingly generate summaries that go beyond the literal source, including inferences and implicatures that are only partially grounded in it. The factual severity of such content can vary widely---from benign reasonable inferences to consequential distortions, and a binary label cannot distinguish between the two. We therefore propose a framework for quantifying hallucination severity along two in..."
+}

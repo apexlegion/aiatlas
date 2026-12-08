@@ -1,0 +1,36 @@
+{
+  "type": "paper",
+  "slug": "2612-11704",
+  "name": "Data-Aware Inductive Miner (Extended Version)",
+  "summary": "Modeling and analyzing data-dependent dynamic systems is a fundamental problem in AI, with applications spanning planning, verification, business process management, and process mining. A central t...",
+  "description": "Modeling and analyzing data-dependent dynamic systems is a fundamental problem in AI, with applications spanning planning, verification, business process management, and process mining. A central task in this setting is process discovery, which aims at automatically synthesizing symbolic process models from execution traces. Algorithms used in practice reconstruct control flow accurately but either ignore the data or fit data conditions to a control-flow structure fixed beforehand, so the data never influences which structure is discovered. We extend the Inductive Miner to discover Data Pet...",
+  "tags": [
+    "arxiv",
+    "cs.AI"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv abstract",
+      "href": "https://arxiv.org/abs/2612.11704v1"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-07",
+      "type": "paper",
+      "title": "Published on arXiv",
+      "description": "Listed in category cs.AI.",
+      "href": "https://arxiv.org/abs/2612.11704v1"
+    }
+  ],
+  "authors": [
+    "Margarida Ferreira",
+    "Inês Lynce",
+    "Ruben Martins",
+    "Alessandro Gianola"
+  ],
+  "paperId": "2612.11704",
+  "category": "cs.AI",
+  "publishedAt": "2026-12-07",
+  "abstract": "Modeling and analyzing data-dependent dynamic systems is a fundamental problem in AI, with applications spanning planning, verification, business process management, and process mining. A central task in this setting is process discovery, which aims at automatically synthesizing symbolic process models from execution traces. Algorithms used in practice reconstruct control flow accurately but either ignore the data or fit data conditions to a control-flow structure fixed beforehand, so the data never influences which structure is discovered. We extend the Inductive Miner to discover Data Pet..."
+}

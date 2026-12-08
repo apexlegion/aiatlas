@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T11:18:36.025Z",
+  "generatedAt": "2026-12-08T13:01:56.352Z",
   "entries": {
     "automatic1111-stable-diffusion-webui": {
       "slug": "automatic1111-stable-diffusion-webui",
@@ -176,224 +176,268 @@
         "python"
       ]
     },
-    "2612-07782": {
-      "slug": "2612-07782",
-      "typedId": "paper/2612-07782",
-      "name": "EMG: Towards Expressive and Open-World Multimodal Scene Graph Generation",
+    "2612-11626": {
+      "slug": "2612-11626",
+      "typedId": "paper/2612-11626",
+      "name": "Value Suppression Is Not Evidence of Deletion: Auditing Offline RL Unlearning Against Retained-Data Retraining",
       "type": "paper",
-      "summary": "Traditional video scene graphs remain largely constrained to single visual modality with close-world, low-level visual primitives, simplifying dynamic scenes into a flattened set of trivial triplet...",
-      "tags": [
-        "arxiv",
-        "cs.CV"
-      ]
-    },
-    "2612-07802": {
-      "slug": "2612-07802",
-      "typedId": "paper/2612-07802",
-      "name": "Beyond Query Resampling: Reference-Pool Intervals for System Differences under LLM Relevance Judgments",
-      "type": "paper",
-      "summary": "Retrieval evaluations compare systems with one or a few LLM relevance judges, yet intervals that resample only queries hold the judges fixed and measure within-panel precision alone. We construct a...",
-      "tags": [
-        "arxiv",
-        "cs.AI"
-      ]
-    },
-    "2612-07806": {
-      "slug": "2612-07806",
-      "typedId": "paper/2612-07806",
-      "name": "Verifiable Task Lifecycles for Autonomous Economic Agents Using Distributed Ledgers",
-      "type": "paper",
-      "summary": "Autonomous agents select services and perform economic actions within delegated tasks. Existing protocols support individual payments and service calls, but do not by themselves ensure that purchas...",
-      "tags": [
-        "arxiv",
-        "cs.DC"
-      ]
-    },
-    "2612-07814": {
-      "slug": "2612-07814",
-      "typedId": "paper/2612-07814",
-      "name": "Feynman-0 Flash: First Steps Toward Scalable RL on Science Tasks",
-      "type": "paper",
-      "summary": "Reinforcement learning (RL) is widely used to train coding and terminal agents. In science, however, published RL work mostly trains on single-turn questions, or trains agents on one task domain an...",
+      "summary": "Offline reinforcement learning trains an agent from a fixed record of past experience. When part of that record must later be deleted, the target is the agent that retraining on the remaining data...",
       "tags": [
         "arxiv",
         "cs.LG"
       ]
     },
-    "2612-07822": {
-      "slug": "2612-07822",
-      "typedId": "paper/2612-07822",
-      "name": "A Successor-Measure-Based Framework for Unsupervised RL",
+    "2612-11634": {
+      "slug": "2612-11634",
+      "typedId": "paper/2612-11634",
+      "name": "R-HDLO: Routing Hoses and Tubing Using Learned Predictive Dynamics for Hollow Deformable Linear Objects",
       "type": "paper",
-      "summary": "In many sequential decision-making domains, the same underlying dynamics are used to solve a wide variety of tasks. Unsupervised reinforcement learning (URL) is a promising approach for developing...",
+      "summary": "Routing hoses and tubing requires predicting dynamics for hollow deformable linear objects (HDLOs) that are difficult to capture reliably with any single simulator. We present R-HDLO, a framework f...",
       "tags": [
         "arxiv",
-        "cs.LG"
+        "cs.RO"
       ]
     },
-    "2612-07827": {
-      "slug": "2612-07827",
-      "typedId": "paper/2612-07827",
-      "name": "Misconceptions in CS Students' Mental Models of AI Code Completion Tools",
+    "2612-11636": {
+      "slug": "2612-11636",
+      "typedId": "paper/2612-11636",
+      "name": "Many Benign Errors are Better than A Few Severe Ones: Evaluating Hallucination Severity",
       "type": "paper",
-      "summary": "AI code completion tools, such as GitHub Copilot, are rapidly becoming an industry standard. Computing students are often exposed to these tools by default in modern IDEs. To use such tools effecti...",
-      "tags": [
-        "arxiv",
-        "cs.HC"
-      ]
-    },
-    "2612-07837": {
-      "slug": "2612-07837",
-      "typedId": "paper/2612-07837",
-      "name": "Beyond Pixels: Grounding Video World Models with State-Centric Information",
-      "type": "paper",
-      "summary": "Video world models are trained to predict future video frames from a stream of input actions, with the hope of unlocking fast, interactive and physics-accurate simulation environments from video da...",
-      "tags": [
-        "arxiv",
-        "cs.CV"
-      ]
-    },
-    "2612-07853": {
-      "slug": "2612-07853",
-      "typedId": "paper/2612-07853",
-      "name": "Unifying Reasoning and Planning through Energy Minimization",
-      "type": "paper",
-      "summary": "Neural networks often struggle to solve reasoning and planning problems more complex than those encountered during training. Energy-based models offer a natural approach to this challenge by learni...",
-      "tags": [
-        "arxiv",
-        "cs.LG"
-      ]
-    },
-    "2612-07857": {
-      "slug": "2612-07857",
-      "typedId": "paper/2612-07857",
-      "name": "Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents",
-      "type": "paper",
-      "summary": "Self-evolving LLM agents write procedures and memory notes from their own interactions and reuse them on later requests. Nothing restricts a lesson learned while serving one authorization context t...",
-      "tags": [
-        "arxiv",
-        "cs.CR"
-      ]
-    },
-    "2612-07869": {
-      "slug": "2612-07869",
-      "typedId": "paper/2612-07869",
-      "name": "PathoVERA: Learning and Using Visual Evidence for Generalizable Pathology Reasoning",
-      "type": "paper",
-      "summary": "Pathology vision-language models (VLMs) can answer diagnostic questions accurately while failing to recognize the visual evidence needed to support their predictions. We study this gap through two...",
-      "tags": [
-        "arxiv",
-        "cs.CV"
-      ]
-    },
-    "2612-07874": {
-      "slug": "2612-07874",
-      "typedId": "paper/2612-07874",
-      "name": "General-purpose language models predict variant effects across molecular systems",
-      "type": "paper",
-      "summary": "General-purpose language models are emerging as promising tools for predicting mutational effects. Here, we benchmarked their performance across diverse molecular systems under zero-shot and few-sh...",
-      "tags": [
-        "arxiv",
-        "cs.AI"
-      ]
-    },
-    "2612-07885": {
-      "slug": "2612-07885",
-      "typedId": "paper/2612-07885",
-      "name": "No Silver Bullets for Top-Ranked ARC-AGI-2 &amp; 3 Agents",
-      "type": "paper",
-      "summary": "We present a coding-agent system for the ARC-AGI-2 and ARC-AGI-3 Kaggle tracks of ARC Prize 2026, built on the open-source LLM Qwen3.8-Flash-Next and run without internet access on limited hardware...",
-      "tags": [
-        "arxiv",
-        "cs.AI"
-      ]
-    },
-    "2612-07894": {
-      "slug": "2612-07894",
-      "typedId": "paper/2612-07894",
-      "name": "Context-Aware Generative Imputation for Robust Multimodal Learning in Missing Modality Scenarios",
-      "type": "paper",
-      "summary": "Multimodal models often suffer from missing data modalities due to acquisition costs, privacy constraints, or sensor failures, leading to severe performance degradation. Existing approaches based o...",
-      "tags": [
-        "arxiv",
-        "cs.LG"
-      ]
-    },
-    "2612-07896": {
-      "slug": "2612-07896",
-      "typedId": "paper/2612-07896",
-      "name": "Sparse Autoencoder Features Causally Influence Active-Site Token Predictions",
-      "type": "paper",
-      "summary": "Protein language models (PLMs) encode rich functional information, yet how this information is organized internally and whether specific features causally drive predictions remain unclear. We study...",
-      "tags": [
-        "arxiv",
-        "cs.LG"
-      ]
-    },
-    "2612-07908": {
-      "slug": "2612-07908",
-      "typedId": "paper/2612-07908",
-      "name": "AI Agents Can Self-Govern",
-      "type": "paper",
-      "summary": "AI agent swarms rely on shared infrastructure that enables agents to communicate, coordinate and build on each other's work, but the same infrastructure can also enable collective misbehavior. Agen...",
-      "tags": [
-        "arxiv",
-        "cs.AI"
-      ]
-    },
-    "2612-07921": {
-      "slug": "2612-07921",
-      "typedId": "paper/2612-07921",
-      "name": "Formatting Instructions For Workshop on Neural Network Artifacts as a New Data Modality",
-      "type": "paper",
-      "summary": "Recent work suggests that some language-model representations are especially accessible for verbal report, raising the possibility that models could be trained to faithfully describe their own inte...",
+      "summary": "Prior work on evaluating factuality in summarization has largely treated hallucinations as binary property, where content is either supported by the reference or it is not. However, modern LLMs inc...",
       "tags": [
         "arxiv",
         "cs.CL"
       ]
     },
-    "2612-07926": {
-      "slug": "2612-07926",
-      "typedId": "paper/2612-07926",
-      "name": "UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization",
+    "2612-11641": {
+      "slug": "2612-11641",
+      "typedId": "paper/2612-11641",
+      "name": "The Trace of a Lucky Answer: Measuring Confidence on Chain-Following Tasks",
       "type": "paper",
-      "summary": "We present UnderPar, our entry to the closed-source track of the Lean Refactor Arena. It shortens Lean 4 proofs and reduces their elaboration cost while preserving their statements, under a model b...",
+      "summary": "A confidence gate uses a model's first answer to decide whether to spend more computation. We ask what confidence can know about answers that stay the same when the fact deciding them changes. In p...",
       "tags": [
         "arxiv",
         "cs.AI"
       ]
     },
-    "2612-07941": {
-      "slug": "2612-07941",
-      "typedId": "paper/2612-07941",
-      "name": "Denoising Predictive Coding: End-to-End Generative World Models",
+    "2612-11642": {
+      "slug": "2612-11642",
+      "typedId": "paper/2612-11642",
+      "name": "Towards Standardizing H&amp;E Biomarkers with AI: A Pan-Cancer Validation of Prognostic Value in TCGA with HETA",
       "type": "paper",
-      "summary": "World models predict how an environment evolves from past observations and actions, a basis for policy learning and planning. Real-world observations are partial and bury high-level structure in pe...",
+      "summary": "H&amp;E-stained slides are the basis of histopathological diagnostics and carry valuable prognostic information, yet the predominantly manual assessment of histomorphological biomarkers limits thei...",
       "tags": [
         "arxiv",
         "cs.CV"
       ]
     },
-    "2612-07943": {
-      "slug": "2612-07943",
-      "typedId": "paper/2612-07943",
-      "name": "PANAME: An Open-Source Library for Evaluating the Privacy of AI Models",
+    "2612-11646": {
+      "slug": "2612-11646",
+      "typedId": "paper/2612-11646",
+      "name": "Outcome-Gated Reread Credit: Zero-Hyperparameter Token-Level Credit Assignment for Grounded RLVR",
       "type": "paper",
-      "summary": "We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models. PANAME provides a unified and modular framework based on model wrappers, sup...",
+      "summary": "Group-relative RLVR methods such as GRPO and Dr.GRPO broadcast a single scalar sequence advantage uniformly across every token of a failed rollout. In grounded generation (tool-log reporting, API f...",
       "tags": [
         "arxiv",
-        "cs.CR"
+        "cs.AI"
       ]
     },
-    "2612-07980": {
-      "slug": "2612-07980",
-      "typedId": "paper/2612-07980",
-      "name": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
+    "2612-11651": {
+      "slug": "2612-11651",
+      "typedId": "paper/2612-11651",
+      "name": "SindhiLLM: Continued Pretraining, Supervised Fine-Tuning, and Vocabulary Compatibility in Adapting TinyLlama to Sindhi",
       "type": "paper",
-      "summary": "Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. Consequently, World Action Models (WAMs) trained on these demonstrations suffer f...",
+      "summary": "SindhiLLM adapts TinyLlama-1.1B to Sindhi through continued pretraining, or CPT, on text from 3.91 million rows and supervised fine-tuning, or SFT, on 155,136 instructions. Both used low-rank adapt...",
       "tags": [
         "arxiv",
-        "cs.RO"
+        "cs.CL"
+      ]
+    },
+    "2612-11660": {
+      "slug": "2612-11660",
+      "typedId": "paper/2612-11660",
+      "name": "Customizing Agents from Past Trajectories: An Interaction Design Space and Self-Grounded Probe",
+      "type": "paper",
+      "summary": "Developers increasingly customize their AI coding agents by mining past session trajectories to generate rules in agent context files (e.g., AGENTS.md) and skills. While the technical pipeline for...",
+      "tags": [
+        "arxiv",
+        "cs.SE"
+      ]
+    },
+    "2612-11662": {
+      "slug": "2612-11662",
+      "typedId": "paper/2612-11662",
+      "name": "Absence and Presence of Noise-Robust Quantum Learning Advantage",
+      "type": "paper",
+      "summary": "Quantum memory allows a learner to store copies of an unknown state and measure them jointly, offering exponential sample advantages over single-copy strategies, yet shallow depth and decoherence t...",
+      "tags": [
+        "arxiv",
+        "quant-ph"
+      ]
+    },
+    "2612-11667": {
+      "slug": "2612-11667",
+      "typedId": "paper/2612-11667",
+      "name": "SWELL: Distilling LLM Judgment of Corporate Disclosure into Persistent Equity Characteristics",
+      "type": "paper",
+      "summary": "Quantitative equity research increasingly requires company characteristics defined by complex semantic conditions, for example material adoption of generative AI tied to business strategy. Because...",
+      "tags": [
+        "arxiv",
+        "cs.AI"
+      ]
+    },
+    "2612-11675": {
+      "slug": "2612-11675",
+      "typedId": "paper/2612-11675",
+      "name": "HIVE: Graph-Valued Probabilistic Latent Memory for Cooperative Multi-Agent Language Models",
+      "type": "paper",
+      "summary": "Beyond scaling individual model capacity, we investigate scaling intelligence through learned organization, coordination, and collective adaptation. Multi-agent language model systems typically com...",
+      "tags": [
+        "arxiv",
+        "cs.LG"
+      ]
+    },
+    "2612-11677": {
+      "slug": "2612-11677",
+      "typedId": "paper/2612-11677",
+      "name": "The AI Efficient Market Hypothesis: Ensemble Arbitrage and Model Monoculture",
+      "type": "paper",
+      "summary": "In a competitive market for AI models, should it be possible to substantially outperform the best single model at a given price simply by combining cheaper models already on the market? Motivated b...",
+      "tags": [
+        "arxiv",
+        "cs.AI"
+      ]
+    },
+    "2612-11687": {
+      "slug": "2612-11687",
+      "typedId": "paper/2612-11687",
+      "name": "MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding",
+      "type": "paper",
+      "summary": "Procedure coding turns each operative note into Current Procedural Terminology (CPT) codes that determine reimbursement and compliance, so every code must follow from documented facts and obey inte...",
+      "tags": [
+        "arxiv",
+        "cs.CL"
+      ]
+    },
+    "2612-11688": {
+      "slug": "2612-11688",
+      "typedId": "paper/2612-11688",
+      "name": "Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Text-to-SQL",
+      "type": "paper",
+      "summary": "Retrievers, table budgets and generators for text-to-SQL are compared on public benchmarks by execution match (EX): does the query return the reference rows? We show that public-benchmark EX can ov...",
+      "tags": [
+        "arxiv",
+        "cs.IR"
+      ]
+    },
+    "2612-11691": {
+      "slug": "2612-11691",
+      "typedId": "paper/2612-11691",
+      "name": "Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own",
+      "type": "paper",
+      "summary": "When one model learns from another, what crosses between them? Correct answers cannot say, because an imported answer looks like one the student already knew. A teacher's mistakes can: each is a tr...",
+      "tags": [
+        "arxiv",
+        "cs.LG"
+      ]
+    },
+    "2612-11704": {
+      "slug": "2612-11704",
+      "typedId": "paper/2612-11704",
+      "name": "Data-Aware Inductive Miner (Extended Version)",
+      "type": "paper",
+      "summary": "Modeling and analyzing data-dependent dynamic systems is a fundamental problem in AI, with applications spanning planning, verification, business process management, and process mining. A central t...",
+      "tags": [
+        "arxiv",
+        "cs.AI"
+      ]
+    },
+    "2612-11710": {
+      "slug": "2612-11710",
+      "typedId": "paper/2612-11710",
+      "name": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
+      "type": "paper",
+      "summary": "Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeoffs in accuracy, latency, throughput,...",
+      "tags": [
+        "arxiv",
+        "cs.CV"
+      ]
+    },
+    "2612-11711": {
+      "slug": "2612-11711",
+      "typedId": "paper/2612-11711",
+      "name": "Action Decision Models for Computer Use",
+      "type": "paper",
+      "summary": "Choosing a plausible action does not guarantee progress toward a computer-use task. We introduce Action Decision Models (ADMs), which learn action preferences reusable for both test-time scaling an...",
+      "tags": [
+        "arxiv",
+        "cs.AI"
+      ]
+    },
+    "2612-11716": {
+      "slug": "2612-11716",
+      "typedId": "paper/2612-11716",
+      "name": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders",
+      "type": "paper",
+      "summary": "Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely. Deterministic methods cannot model th...",
+      "tags": [
+        "arxiv",
+        "cs.CV"
+      ]
+    },
+    "2612-11717": {
+      "slug": "2612-11717",
+      "typedId": "paper/2612-11717",
+      "name": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction",
+      "type": "paper",
+      "summary": "On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D representations that render stably from free viewpoints. Existing feed-forward...",
+      "tags": [
+        "arxiv",
+        "cs.CV"
+      ]
+    },
+    "huggingface-blog-https-huggingface-co-blog-ssh-post-quantum": {
+      "slug": "huggingface-blog-https-huggingface-co-blog-ssh-post-quantum",
+      "typedId": "news/huggingface-blog-https-huggingface-co-blog-ssh-post-quantum",
+      "name": "Post-quantum SSH on the Hub",
+      "type": "news",
+      "summary": "Post-quantum SSH on the Hub",
+      "tags": [
+        "news",
+        "huggingface-blog"
+      ]
+    },
+    "google-ai-blog-https-blog-google-innovation-and-ai-technology-developers-tools-kaggle-ai-evaluation-intensive-course-january-2027": {
+      "slug": "google-ai-blog-https-blog-google-innovation-and-ai-technology-developers-tools-kaggle-ai-evaluation-intensive-course-january-2027",
+      "typedId": "news/google-ai-blog-https-blog-google-innovation-and-ai-technology-developers-tools-kaggle-ai-evaluation-intensive-course-january-2027",
+      "name": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "type": "news",
+      "summary": "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Kaggle_Technical-Overlay_Benchm.max-600x600.format-webp.webp\"&gt;Google is launching a new 5-Day AI Evaluation Intensive...",
+      "tags": [
+        "news",
+        "google-ai-blog"
+      ]
+    },
+    "huggingface-blog-https-huggingface-co-blog-harness-adapters-for-all": {
+      "slug": "huggingface-blog-https-huggingface-co-blog-harness-adapters-for-all",
+      "typedId": "news/huggingface-blog-https-huggingface-co-blog-harness-adapters-for-all",
+      "name": "Harness Adapters for All, Now!",
+      "type": "news",
+      "summary": "Harness Adapters for All, Now!",
+      "tags": [
+        "news",
+        "huggingface-blog"
+      ]
+    },
+    "mit-news-ai-https-news-mit-edu-2026-demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207": {
+      "slug": "mit-news-ai-https-news-mit-edu-2026-demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207",
+      "typedId": "news/mit-news-ai-https-news-mit-edu-2026-demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207",
+      "name": "What does it mean to be a scientist in a world with AI?",
+      "type": "news",
+      "summary": "Nobel laureate Demis Hassabis discussed the technology’s potential to transform scientific discovery in a conversation with MIT President Sally Kornbluth.",
+      "tags": [
+        "news",
+        "mit-news-ai"
       ]
     },
     "openai-blog-https-openai-com-index-joint-statement-recent-advances-cryptography": {
