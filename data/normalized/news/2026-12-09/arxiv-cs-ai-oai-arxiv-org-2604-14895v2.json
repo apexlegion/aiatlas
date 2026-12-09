@@ -1,0 +1,30 @@
+{
+  "type": "news",
+  "slug": "arxiv-cs-ai-oai-arxiv-org-2604-14895v2",
+  "name": "Beyond Importance Sampling: Rejection Policy Optimization",
+  "summary": "arXiv:2604.14895v2 Announce Type: replace-cross Abstract: Policy optimizers that reuse each batch of rollouts for several epochs weight every sample by the importance ratio $r_\\theta=\\pi_\\theta/\\pi...",
+  "description": "arXiv:2604.14895v2 Announce Type: replace-cross Abstract: Policy optimizers that reuse each batch of rollouts for several epochs weight every sample by the importance ratio $r_\\theta=\\pi_\\theta/\\pi_\\text{old}$ or by a clipped version of it. We study an alternative, \\textbf{Rejection Policy Optimization (RPO)}, whose surrogate replaces $r_\\theta$ with a bounded, differentiable \\emph{acceptance g...",
+  "tags": [
+    "news",
+    "arxiv-cs-ai"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv cs.AI",
+      "href": "https://arxiv.org/abs/2604.14895"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-09",
+      "type": "milestone",
+      "title": "Published",
+      "description": "Posted by arXiv cs.AI.",
+      "href": "https://arxiv.org/abs/2604.14895"
+    }
+  ],
+  "source": "arXiv cs.AI",
+  "publishedAt": "2026-12-09",
+  "expiryAt": "2027-01-08T00:00:00.000Z",
+  "author": "Ziwu Sun, Zhen Gao, Jiyong Zhang, Jiaheng Li"
+}

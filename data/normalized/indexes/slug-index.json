@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T13:01:56.352Z",
+  "generatedAt": "2026-12-09T14:36:57.386Z",
   "entries": {
     "automatic1111-stable-diffusion-webui": {
       "slug": "automatic1111-stable-diffusion-webui",
@@ -176,224 +176,2622 @@
         "python"
       ]
     },
-    "2612-11626": {
-      "slug": "2612-11626",
-      "typedId": "paper/2612-11626",
-      "name": "Value Suppression Is Not Evidence of Deletion: Auditing Offline RL Unlearning Against Retained-Data Retraining",
+    "2612-13497": {
+      "slug": "2612-13497",
+      "typedId": "paper/2612-13497",
+      "name": "Detection of AI-generated text in titles and abstracts of fifteen rheumatology journals (2021-2026)",
       "type": "paper",
-      "summary": "Offline reinforcement learning trains an agent from a fixed record of past experience. When part of that record must later be deleted, the target is the agent that retraining on the remaining data...",
+      "summary": "To estimate the annual proportion of abstracts classified as containing AI-generated text in rheumatology journals from 2021 to 2026, and to compare first-, second- and third-quartile journals. We...",
       "tags": [
         "arxiv",
-        "cs.LG"
+        "cs.DL"
       ]
     },
-    "2612-11634": {
-      "slug": "2612-11634",
-      "typedId": "paper/2612-11634",
-      "name": "R-HDLO: Routing Hoses and Tubing Using Learned Predictive Dynamics for Hollow Deformable Linear Objects",
+    "2612-13502": {
+      "slug": "2612-13502",
+      "typedId": "paper/2612-13502",
+      "name": "AI4Sci-Bench: End-To-End Science Tasks for AI Agents",
       "type": "paper",
-      "summary": "Routing hoses and tubing requires predicting dynamics for hollow deformable linear objects (HDLOs) that are difficult to capture reliably with any single simulator. We present R-HDLO, a framework f...",
+      "summary": "We introduce AI4Sci-Bench, a benchmark of 100 end-to-end analysis tasks built with scientists and principal investigators from more than 10 universities, institutes, and national laboratories. Each...",
       "tags": [
         "arxiv",
-        "cs.RO"
+        "cs.AI"
       ]
     },
-    "2612-11636": {
-      "slug": "2612-11636",
-      "typedId": "paper/2612-11636",
-      "name": "Many Benign Errors are Better than A Few Severe Ones: Evaluating Hallucination Severity",
+    "2612-13504": {
+      "slug": "2612-13504",
+      "typedId": "paper/2612-13504",
+      "name": "What Memory Do World Models Need?",
       "type": "paper",
-      "summary": "Prior work on evaluating factuality in summarization has largely treated hallucinations as binary property, where content is either supported by the reference or it is not. However, modern LLMs inc...",
+      "summary": "Interactive video world models must preserve a scene's appearance and spatial layout on revisits. This requires earlier visual information, but retaining the growing history is increasingly costly....",
+      "tags": [
+        "arxiv",
+        "cs.CV"
+      ]
+    },
+    "2612-13505": {
+      "slug": "2612-13505",
+      "typedId": "paper/2612-13505",
+      "name": "Open-ended and auditable chemical discovery with AI agents",
+      "type": "paper",
+      "summary": "Chemistry is investigated using analytical techniques, which measure signals that reveal the structure and properties of molecules. Interpreting these measurements takes significant effort, and the...",
+      "tags": [
+        "arxiv",
+        "cs.AI"
+      ]
+    },
+    "2612-13520": {
+      "slug": "2612-13520",
+      "typedId": "paper/2612-13520",
+      "name": "Toward Self-Evolving AI Agents: Wireless Digital Twins as Training Grounds",
+      "type": "paper",
+      "summary": "Artificial intelligence (AI) agents can write code and run engineering experiments; we propose a framework that trains them to carry lessons from past wireless experiments forward, so they improve...",
+      "tags": [
+        "arxiv",
+        "cs.AI"
+      ]
+    },
+    "2612-13531": {
+      "slug": "2612-13531",
+      "typedId": "paper/2612-13531",
+      "name": "The Block Boundary Curse: How Block Diffusion Language Models Bring Back the Reversal Curse",
+      "type": "paper",
+      "summary": "Block diffusion language models enable KV caching and variable-length generation by replacing full-sequence bidirectional attention with fixed-size blocks that are bidirectional internally but auto...",
       "tags": [
         "arxiv",
         "cs.CL"
       ]
     },
-    "2612-11641": {
-      "slug": "2612-11641",
-      "typedId": "paper/2612-11641",
-      "name": "The Trace of a Lucky Answer: Measuring Confidence on Chain-Following Tasks",
+    "2612-13543": {
+      "slug": "2612-13543",
+      "typedId": "paper/2612-13543",
+      "name": "Not All Audio Counts: Diagnosing and Mitigating the Speech-Nonspeech Gap in Large Audio-Language Models",
       "type": "paper",
-      "summary": "A confidence gate uses a model's first answer to decide whether to spend more computation. We ask what confidence can know about answers that stay the same when the fact deciding them changes. In p...",
+      "summary": "This paper investigates the uneven utilization of speech and nonspeech (sound and music) audio in large audio-language models (LALMs). Existing studies primarily evaluate audio understanding throug...",
       "tags": [
         "arxiv",
-        "cs.AI"
+        "cs.SD"
       ]
     },
-    "2612-11642": {
-      "slug": "2612-11642",
-      "typedId": "paper/2612-11642",
-      "name": "Towards Standardizing H&amp;E Biomarkers with AI: A Pan-Cancer Validation of Prognostic Value in TCGA with HETA",
+    "2612-13544": {
+      "slug": "2612-13544",
+      "typedId": "paper/2612-13544",
+      "name": "Recovery, Transfer and Forgetting with On-Policy Distillation",
       "type": "paper",
-      "summary": "H&amp;E-stained slides are the basis of histopathological diagnostics and carry valuable prognostic information, yet the predominantly manual assessment of histomorphological biomarkers limits thei...",
-      "tags": [
-        "arxiv",
-        "cs.CV"
-      ]
-    },
-    "2612-11646": {
-      "slug": "2612-11646",
-      "typedId": "paper/2612-11646",
-      "name": "Outcome-Gated Reread Credit: Zero-Hyperparameter Token-Level Credit Assignment for Grounded RLVR",
-      "type": "paper",
-      "summary": "Group-relative RLVR methods such as GRPO and Dr.GRPO broadcast a single scalar sequence advantage uniformly across every token of a failed rollout. In grounded generation (tool-log reporting, API f...",
-      "tags": [
-        "arxiv",
-        "cs.AI"
-      ]
-    },
-    "2612-11651": {
-      "slug": "2612-11651",
-      "typedId": "paper/2612-11651",
-      "name": "SindhiLLM: Continued Pretraining, Supervised Fine-Tuning, and Vocabulary Compatibility in Adapting TinyLlama to Sindhi",
-      "type": "paper",
-      "summary": "SindhiLLM adapts TinyLlama-1.1B to Sindhi through continued pretraining, or CPT, on text from 3.91 million rows and supervised fine-tuning, or SFT, on 155,136 instructions. Both used low-rank adapt...",
-      "tags": [
-        "arxiv",
-        "cs.CL"
-      ]
-    },
-    "2612-11660": {
-      "slug": "2612-11660",
-      "typedId": "paper/2612-11660",
-      "name": "Customizing Agents from Past Trajectories: An Interaction Design Space and Self-Grounded Probe",
-      "type": "paper",
-      "summary": "Developers increasingly customize their AI coding agents by mining past session trajectories to generate rules in agent context files (e.g., AGENTS.md) and skills. While the technical pipeline for...",
-      "tags": [
-        "arxiv",
-        "cs.SE"
-      ]
-    },
-    "2612-11662": {
-      "slug": "2612-11662",
-      "typedId": "paper/2612-11662",
-      "name": "Absence and Presence of Noise-Robust Quantum Learning Advantage",
-      "type": "paper",
-      "summary": "Quantum memory allows a learner to store copies of an unknown state and measure them jointly, offering exponential sample advantages over single-copy strategies, yet shallow depth and decoherence t...",
-      "tags": [
-        "arxiv",
-        "quant-ph"
-      ]
-    },
-    "2612-11667": {
-      "slug": "2612-11667",
-      "typedId": "paper/2612-11667",
-      "name": "SWELL: Distilling LLM Judgment of Corporate Disclosure into Persistent Equity Characteristics",
-      "type": "paper",
-      "summary": "Quantitative equity research increasingly requires company characteristics defined by complex semantic conditions, for example material adoption of generative AI tied to business strategy. Because...",
-      "tags": [
-        "arxiv",
-        "cs.AI"
-      ]
-    },
-    "2612-11675": {
-      "slug": "2612-11675",
-      "typedId": "paper/2612-11675",
-      "name": "HIVE: Graph-Valued Probabilistic Latent Memory for Cooperative Multi-Agent Language Models",
-      "type": "paper",
-      "summary": "Beyond scaling individual model capacity, we investigate scaling intelligence through learned organization, coordination, and collective adaptation. Multi-agent language model systems typically com...",
+      "summary": "On-policy distillation (OPD) is a crucial part of modern language model post-training, allowing practitioners to combine multiple experts into a single model and to train performant small models by...",
       "tags": [
         "arxiv",
         "cs.LG"
       ]
     },
-    "2612-11677": {
-      "slug": "2612-11677",
-      "typedId": "paper/2612-11677",
-      "name": "The AI Efficient Market Hypothesis: Ensemble Arbitrage and Model Monoculture",
+    "2612-13547": {
+      "slug": "2612-13547",
+      "typedId": "paper/2612-13547",
+      "name": "NeuralSkeleton: Generative Skeleton Prediction for Heuristic Rectilinear Steiner Minimum Arborescence Construction",
       "type": "paper",
-      "summary": "In a competitive market for AI models, should it be possible to substantially outperform the best single model at a given price simply by combining cheaper models already on the market? Motivated b...",
+      "summary": "The construction of Rectilinear Steiner Minimum Arborescence (RSMA) is critical in modern chip design flow. Exact RSMA methods suffer from prohibitive runtime, while heuristic RSMA methods are pron...",
       "tags": [
         "arxiv",
         "cs.AI"
       ]
     },
-    "2612-11687": {
-      "slug": "2612-11687",
-      "typedId": "paper/2612-11687",
-      "name": "MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding",
+    "2612-13552": {
+      "slug": "2612-13552",
+      "typedId": "paper/2612-13552",
+      "name": "Training Language Models to Orchestrate Their Own Exploration",
       "type": "paper",
-      "summary": "Procedure coding turns each operative note into Current Procedural Terminology (CPT) codes that determine reimbursement and compliance, so every code must follow from documented facts and obey inte...",
-      "tags": [
-        "arxiv",
-        "cs.CL"
-      ]
-    },
-    "2612-11688": {
-      "slug": "2612-11688",
-      "typedId": "paper/2612-11688",
-      "name": "Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Text-to-SQL",
-      "type": "paper",
-      "summary": "Retrievers, table budgets and generators for text-to-SQL are compared on public benchmarks by execution match (EX): does the query return the reference rows? We show that public-benchmark EX can ov...",
-      "tags": [
-        "arxiv",
-        "cs.IR"
-      ]
-    },
-    "2612-11691": {
-      "slug": "2612-11691",
-      "typedId": "paper/2612-11691",
-      "name": "Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own",
-      "type": "paper",
-      "summary": "When one model learns from another, what crosses between them? Correct answers cannot say, because an imported answer looks like one the student already knew. A teacher's mistakes can: each is a tr...",
+      "summary": "LLMs have become increasingly capable of solving difficult problems, with much of this progress driven by scaling test-time compute through chain-of-thought (CoT) reasoning. However, we find that a...",
       "tags": [
         "arxiv",
         "cs.LG"
       ]
     },
-    "2612-11704": {
-      "slug": "2612-11704",
-      "typedId": "paper/2612-11704",
-      "name": "Data-Aware Inductive Miner (Extended Version)",
+    "2612-13587": {
+      "slug": "2612-13587",
+      "typedId": "paper/2612-13587",
+      "name": "Reference-Free Skill-Based Self-Evolution for Professional Work",
       "type": "paper",
-      "summary": "Modeling and analyzing data-dependent dynamic systems is a fundamental problem in AI, with applications spanning planning, verification, business process management, and process mining. A central t...",
+      "summary": "Skill-based self-evolution offers a promising way for agents to learn from their experience, but existing methods largely rely on external verifiers to identify successful and failed trajectories....",
       "tags": [
         "arxiv",
         "cs.AI"
       ]
     },
-    "2612-11710": {
-      "slug": "2612-11710",
-      "typedId": "paper/2612-11710",
-      "name": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
+    "2612-13589": {
+      "slug": "2612-13589",
+      "typedId": "paper/2612-13589",
+      "name": "Not All Errors Are Final: Hallucination Mitigation as Trajectory Search in Diffusion Language Models",
       "type": "paper",
-      "summary": "Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeoffs in accuracy, latency, throughput,...",
+      "summary": "Diffusion large language models (dLLMs) generate answers through iterative denoising, where an incorrect answer along one trajectory does not necessarily preclude a correct answer along another. A...",
+      "tags": [
+        "arxiv",
+        "cs.CL"
+      ]
+    },
+    "2612-13633": {
+      "slug": "2612-13633",
+      "typedId": "paper/2612-13633",
+      "name": "Safe Deployment-Time Learning from Untrusted Users",
+      "type": "paper",
+      "summary": "An agent learning after deployment must get labels for novel classes from users. A practical pipeline, which we call DTL, checks each label against a vision-language model (VLM) and the agent's cla...",
+      "tags": [
+        "arxiv",
+        "cs.LG"
+      ]
+    },
+    "2612-13634": {
+      "slug": "2612-13634",
+      "typedId": "paper/2612-13634",
+      "name": "Noise Schedule Tuning for Flow Matching",
+      "type": "paper",
+      "summary": "Flow matching is a major framework for generative modeling in AI, where the goal is to generate new data samples from the same distribution as training data. At a high level, flow matching generate...",
+      "tags": [
+        "arxiv",
+        "cs.LG"
+      ]
+    },
+    "2612-13637": {
+      "slug": "2612-13637",
+      "typedId": "paper/2612-13637",
+      "name": "FORGE-Bench: Factory-Oriented Reasoning and Generation Evaluation for Industrial Video Generation",
+      "type": "paper",
+      "summary": "Recent advances in text-image-to-video (TI2V) generation have transformed unrealistic outputs into visually convincing videos. Existing benchmarks primarily assess visual quality, temporal consiste...",
       "tags": [
         "arxiv",
         "cs.CV"
       ]
     },
-    "2612-11711": {
-      "slug": "2612-11711",
-      "typedId": "paper/2612-11711",
-      "name": "Action Decision Models for Computer Use",
+    "2612-13645": {
+      "slug": "2612-13645",
+      "typedId": "paper/2612-13645",
+      "name": "Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models",
       "type": "paper",
-      "summary": "Choosing a plausible action does not guarantee progress toward a computer-use task. We introduce Action Decision Models (ADMs), which learn action preferences reusable for both test-time scaling an...",
+      "summary": "Vision Language Action (VLA) models map multimodal inputs to robot actions, yet their interpretability remains critically underexplored (unlike in LLMs and VLMs) despite the direct physical consequ...",
       "tags": [
         "arxiv",
         "cs.AI"
       ]
     },
-    "2612-11716": {
-      "slug": "2612-11716",
-      "typedId": "paper/2612-11716",
-      "name": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders",
+    "2612-13673": {
+      "slug": "2612-13673",
+      "typedId": "paper/2612-13673",
+      "name": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
       "type": "paper",
-      "summary": "Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely. Deterministic methods cannot model th...",
+      "summary": "AI systems increasingly act as social actors in people's decisions: they persuade, negotiate, and take actions on a person's behalf. Measuring how such a system bears on a decision is a preconditio...",
+      "tags": [
+        "arxiv",
+        "cs.LG"
+      ]
+    },
+    "2612-13675": {
+      "slug": "2612-13675",
+      "typedId": "paper/2612-13675",
+      "name": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
+      "type": "paper",
+      "summary": "As agents built on foundation models take on complex interactive tasks, getting more supervision out of a limited number of environment interactions has become important for reinforcement learning...",
+      "tags": [
+        "arxiv",
+        "cs.AI"
+      ]
+    },
+    "2612-13678": {
+      "slug": "2612-13678",
+      "typedId": "paper/2612-13678",
+      "name": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation",
+      "type": "paper",
+      "summary": "Precise spatiotemporal control is essential for creative video generation, yet text and image prompts leave layout, motion, and timing largely underspecified. Denser controls such as point tracks o...",
       "tags": [
         "arxiv",
         "cs.CV"
       ]
     },
-    "2612-11717": {
-      "slug": "2612-11717",
-      "typedId": "paper/2612-11717",
-      "name": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction",
+    "2612-13684": {
+      "slug": "2612-13684",
+      "typedId": "paper/2612-13684",
+      "name": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
       "type": "paper",
-      "summary": "On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D representations that render stably from free viewpoints. Existing feed-forward...",
+      "summary": "We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fas...",
       "tags": [
         "arxiv",
-        "cs.CV"
+        "cs.CL"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2104-12174v3": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2104-12174v3",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2104-12174v3",
+      "name": "Demystification of Few-shot and One-shot Learning",
+      "type": "news",
+      "summary": "arXiv:2104.12174v3 Announce Type: replace-cross Abstract: Few-shot and one-shot learning have been the subject of active and intensive research in recent years, with mounting evidence pointing to s...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2105-09407v4": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2105-09407v4",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2105-09407v4",
+      "name": "Trilevel and Multilevel Optimization using Monotone Operator Theory",
+      "type": "news",
+      "summary": "arXiv:2105.09407v4 Announce Type: replace-cross Abstract: We consider a rather general class of multi-level optimization problems, where a convex objective function is to be minimized subject to co...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2305-18258v3": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2305-18258v3",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2305-18258v3",
+      "name": "Bridging Optimism and Pessimism via Optimization: A Unified Framework for Online and Offline RL",
+      "type": "news",
+      "summary": "arXiv:2305.18258v3 Announce Type: replace-cross Abstract: A central challenge in reinforcement learning (RL) is data coverage. In online RL, exploration is crucial for collecting informative data,...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2307-04593v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2307-04593v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2307-04593v2",
+      "name": "DWA: Differential Wavelet Amplifier for Image Super-Resolution",
+      "type": "news",
+      "summary": "arXiv:2307.04593v2 Announce Type: replace-cross Abstract: This work introduces Differential Wavelet Amplifier (DWA), a drop-in module for wavelet-based image Super-Resolution (SR). DWA invigorates...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2308-02457v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2308-02457v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2308-02457v2",
+      "name": "A Survey on Temporal Knowledge Graph Completion: Taxonomy, Progress, and Prospects",
+      "type": "news",
+      "summary": "arXiv:2308.02457v2 Announce Type: replace Abstract: Temporal Knowledge Graphs (TKGs) encode time-stamped facts but suffer from incompleteness and temporal sparsity, motivating Temporal Knowledge Gr...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2403-17083v3": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2403-17083v3",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2403-17083v3",
+      "name": "A Study in Dataset Pruning for Image Super-Resolution",
+      "type": "news",
+      "summary": "arXiv:2403.17083v3 Announce Type: replace-cross Abstract: In image Super-Resolution (SR), relying on large datasets for training is a double-edged sword. While offering rich training material, they...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2404-17670v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2404-17670v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2404-17670v2",
+      "name": "Federated Learning for Blind Image Super-Resolution",
+      "type": "news",
+      "summary": "arXiv:2404.17670v2 Announce Type: replace-cross Abstract: Traditional blind image SR methods need to model real-world degradations precisely. Consequently, current research struggles with this dile...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2407-11204v3": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2407-11204v3",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2407-11204v3",
+      "name": "PupilSense: A Novel Application for Webcam-Based Pupil Diameter Estimation",
+      "type": "news",
+      "summary": "arXiv:2407.11204v3 Announce Type: replace-cross Abstract: Measuring pupil diameter is vital for gaining insights into physiological and psychological states - traditionally captured by expensive, s...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2408-10397v3": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2408-10397v3",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2408-10397v3",
+      "name": "Webcam-based Pupil Diameter Prediction Benefits from Upscaling",
+      "type": "news",
+      "summary": "arXiv:2408.10397v3 Announce Type: replace-cross Abstract: Capturing pupil diameter is essential for assessing psychological and physiological states such as stress levels and cognitive load. Howeve...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2409-18142v3": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2409-18142v3",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2409-18142v3",
+      "name": "A Survey on Multimodal Benchmarks: In the Era of Large AI Models",
+      "type": "news",
+      "summary": "arXiv:2409.18142v3 Announce Type: replace Abstract: The rapid evolution of Multimodal Large Language Models (MLLMs) has brought substantial advancements in artificial intelligence, significantly en...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2411-10231v3": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2411-10231v3",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2411-10231v3",
+      "name": "A Low-Resolution Image is Worth 1x1 Words: Enabling Fine Image Super-Resolution with Transformers and TaylorShift",
+      "type": "news",
+      "summary": "arXiv:2411.10231v3 Announce Type: replace-cross Abstract: Transformer-based architectures have recently advanced the image reconstruction quality of super-resolution (SR) models. Yet, their scalabi...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2411-12072v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2411-12072v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2411-12072v2",
+      "name": "When 512x512 Is Not Enough: Local Degradation-Aware Multi-Diffusion for Extreme Image Super-Resolution",
+      "type": "news",
+      "summary": "arXiv:2411.12072v2 Announce Type: replace-cross Abstract: Large-scale, pre-trained Text-to-Image (T2I) diffusion models have gained significant popularity in image synthesis and have shown unexpect...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2411-12073v3": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2411-12073v3",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2411-12073v3",
+      "name": "Just Leaf It: Accelerating Diffusion Classifiers with Hierarchical Class Pruning",
+      "type": "news",
+      "summary": "arXiv:2411.12073v3 Announce Type: replace-cross Abstract: Diffusion models, celebrated for their generative capabilities, have recently demonstrated surprising effectiveness in image classification...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2411-12115v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2411-12115v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2411-12115v2",
+      "name": "Distill the Best, Ignore the Rest: Improving Dataset Distillation with Loss-Value-Based Pruning",
+      "type": "news",
+      "summary": "arXiv:2411.12115v2 Announce Type: replace-cross Abstract: Dataset distillation has gained significant interest in recent years, yet existing approaches typically distill from the entire dataset, po...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2501-06720v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2501-06720v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2501-06720v2",
+      "name": "Multi-Label Scene Classification in Remote Sensing Benefits from Image Super-Resolution",
+      "type": "news",
+      "summary": "arXiv:2501.06720v2 Announce Type: replace-cross Abstract: Satellite imagery is a cornerstone for numerous Remote Sensing (RS) applications; however, limited spatial resolution frequently hinders th...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2502-03656v3": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2502-03656v3",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2502-03656v3",
+      "name": "A Study in Dataset Distillation for Image Super-Resolution",
+      "type": "news",
+      "summary": "arXiv:2502.03656v3 Announce Type: replace-cross Abstract: Dataset distillation aims to compress large datasets into compact yet highly informative subsets that preserve the training behavior of the...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2502-10803v3": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2502-10803v3",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2502-10803v3",
+      "name": "Intervention-Induced Distributional Responses for Open-World AI-Generated Image Detection",
+      "type": "news",
+      "summary": "arXiv:2502.10803v3 Announce Type: replace-cross Abstract: The rapid evolution of generative models has led to increasingly diverse and realistic AI-generated images, posing significant challenges t...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2504-20093v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2504-20093v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2504-20093v2",
+      "name": "Self-Healing Software Systems: Lessons from Nature, Powered by AI",
+      "type": "news",
+      "summary": "arXiv:2504.20093v2 Announce Type: replace-cross Abstract: As modern software systems grow in complexity and scale, their ability to autonomously detect, diagnose, and recover from failures becomes...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2506-00073v5": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2506-00073v5",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2506-00073v5",
+      "name": "The Automated but Risky Game: Modeling and Benchmarking LLM-Based Agent-to-Agent Negotiations and Transactions in Consumer Markets",
+      "type": "news",
+      "summary": "arXiv:2506.00073v5 Announce Type: replace Abstract: AI agents are increasingly used in consumer-facing applications to assist with tasks such as product search, negotiation, and transaction executi...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2506-22255v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2506-22255v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2506-22255v2",
+      "name": "Projected Compression: Trainable Projection for Efficient Transformer Compression",
+      "type": "news",
+      "summary": "arXiv:2506.22255v2 Announce Type: replace-cross Abstract: While recent large language models achieve impressive performance, their computational cost remains prohibitive. Moreover, model sizes are...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2508-09768v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2508-09768v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2508-09768v2",
+      "name": "Statistical Mechanics of Short Trajectories in Elementary Cellular Automata: Backwards from Attractors and Forwards from Random Initializations",
+      "type": "news",
+      "summary": "arXiv:2508.09768v2 Announce Type: replace-cross Abstract: Cellular automata exhibit a wide range of dynamical behaviors, yet exact analytical results about their global dynamics remain scarce. We d...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2508-19308v1": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2508-19308v1",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2508-19308v1",
+      "name": "Infant Cry Detection In Noisy Environment Using Blueprint Separable Convolutions and Time-Frequency Recurrent Neural Network",
+      "type": "news",
+      "summary": "arXiv:2508.19308v1 Announce Type: cross Abstract: Infant cry detection is a crucial component of baby care system. In this paper, we propose a lightweight and robust method for infant cry detection...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2509-09151v3": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2509-09151v3",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2509-09151v3",
+      "name": "A Dataset-Centric Survey of Video Understanding: Benchmark Characteristics, Architectural Evolution, and Future Directions",
+      "type": "news",
+      "summary": "arXiv:2509.09151v3 Announce Type: replace-cross Abstract: Video understanding has evolved rapidly over the past two decades, accompanied by increasingly diverse benchmarks, advances in learning par...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2509-13077v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2509-13077v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2509-13077v2",
+      "name": "Rapid generative design of task-tailored manipulators",
+      "type": "news",
+      "summary": "arXiv:2509.13077v2 Announce Type: replace-cross Abstract: Although robotic manipulators are used in an ever-growing range of applications, robot manufacturers typically follow a \"one-size-fits-all\"...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2509-22207v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2509-22207v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2509-22207v2",
+      "name": "BiFlowGNN: Amortized Inverse Reasoning for Dissipative Fluid Dynamics",
+      "type": "news",
+      "summary": "arXiv:2509.22207v2 Announce Type: replace-cross Abstract: Dissipative fluid dynamics are intrinsically irreversible: fine-scale structures and kinetic energy are progressively lost during forward e...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2509-23121v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2509-23121v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2509-23121v2",
+      "name": "Transferring Vision-Language-Action Models to Industry Applications: Architectures, Performance, and Challenges",
+      "type": "news",
+      "summary": "arXiv:2509.23121v2 Announce Type: replace Abstract: The application of artificial intelligence (AI) in industry is accelerating the shift from traditional automation to intelligent systems with per...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2510-04996v4": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2510-04996v4",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2510-04996v4",
+      "name": "Reinforce-Ada: An Adaptive Sampling Framework under Non-linear RL Objectives",
+      "type": "news",
+      "summary": "arXiv:2510.04996v4 Announce Type: replace-cross Abstract: Reinforcement learning for large language model reasoning often suffers from signal collapse: under uniform small-group sampling, difficult...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2510-10645v4": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2510-10645v4",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2510-10645v4",
+      "name": "Trustworthy Retrosynthesis: Eliminating Hallucinations with a Diverse Ensemble of Reaction Scorers",
+      "type": "news",
+      "summary": "arXiv:2510.10645v4 Announce Type: replace-cross Abstract: Retrosynthesis is one of the domains transformed by the rise of generative models, and it is one where the problem of nonsensical or errone...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2510-26020v3": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2510-26020v3",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2510-26020v3",
+      "name": "PORTool: Importance-Aware Policy Optimization with Rewarded Tree for Multi-Tool-Integrated Reasoning",
+      "type": "news",
+      "summary": "arXiv:2510.26020v3 Announce Type: replace-cross Abstract: Multi-tool-integrated reasoning enables LLM-empowered tool-use agents to solve complex tasks by interleaving natural-language reasoning wit...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2511-05269v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2511-05269v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2511-05269v2",
+      "name": "TAMAS: Benchmarking Adversarial Risks in Multi-Agent LLM Systems",
+      "type": "news",
+      "summary": "arXiv:2511.05269v2 Announce Type: replace-cross Abstract: Large Language Models (LLMs) have demonstrated strong capabilities as autonomous agents through tool use, planning, and decision-making abi...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2512-12692v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2512-12692v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2512-12692v2",
+      "name": "WebOperator: Action-Aware Tree Search for Autonomous Agents in Web Environment",
+      "type": "news",
+      "summary": "arXiv:2512.12692v2 Announce Type: replace Abstract: LLM-based agents often operate in a greedy, step-by-step manner, selecting actions solely based on the current observation without considering lo...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2512-14263v3": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2512-14263v3",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2512-14263v3",
+      "name": "DT-PBO: an Interpretable Tree-based Surrogate Model for Preferential Bayesian Optimization",
+      "type": "news",
+      "summary": "arXiv:2512.14263v3 Announce Type: replace-cross Abstract: Preferential Bayesian Optimization (PBO) aims to find a decision-maker's most preferred solution in as few pairwise comparisons as possible...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2512-23487v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2512-23487v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2512-23487v2",
+      "name": "ML Compass: Navigating Capability, Cost, and Compliance Trade-offs in AI Model Deployment",
+      "type": "news",
+      "summary": "arXiv:2512.23487v2 Announce Type: replace-cross Abstract: Public benchmarks rank AI models by capability on standardized tasks. Organizations need to choose the model that creates the most value fo...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2512-23889v4": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2512-23889v4",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2512-23889v4",
+      "name": "How Large Language Models Misrepresent American Climate Opinions",
+      "type": "news",
+      "summary": "arXiv:2512.23889v4 Announce Type: replace-cross Abstract: Large language models are increasingly used to simulate public opinion, standing in for survey respondents as \"silicon samples.\" Whether th...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2601-03184v4": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2601-03184v4",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2601-03184v4",
+      "name": "Decentralized Autoregressive Generation",
+      "type": "news",
+      "summary": "arXiv:2601.03184v4 Announce Type: replace-cross Abstract: The decentralization of autoregressive generation has attracted considerable attention in recent years as a solution to scaling bottlenecks...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2601-22240v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2601-22240v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2601-22240v2",
+      "name": "Revising the NIST Taxonomy of Defenses Against Prompt Injection and Jailbreaking: A Systematic Review",
+      "type": "news",
+      "summary": "arXiv:2601.22240v2 Announce Type: replace-cross Abstract: While generative artificial intelligence and large language models (LLMs) are advancing rapidly, their widespread adoption raises significa...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2602-02841v3": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2602-02841v3",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2602-02841v3",
+      "name": "Semantics-Aware Generative Latent Data Augmentation for Zero-shot Speech Emotion Recognition",
+      "type": "news",
+      "summary": "arXiv:2602.02841v3 Announce Type: replace-cross Abstract: Despite recent advances in speech foundation models (SFMs), speech emotion recognition (SER) still struggles in low-resource languages wher...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2602-15277v3": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2602-15277v3",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2602-15277v3",
+      "name": "Accelerating Large-Scale Dataset Distillation via Exploration-Exploitation Optimization",
+      "type": "news",
+      "summary": "arXiv:2602.15277v3 Announce Type: replace-cross Abstract: Dataset distillation compresses large training sets into compact synthetic datasets that reduce training and storage costs while preserving...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2602-22441v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2602-22441v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2602-22441v2",
+      "name": "How Do Latent Reasoning Methods Perform Under Weak and Strong Supervision?",
+      "type": "news",
+      "summary": "arXiv:2602.22441v2 Announce Type: replace Abstract: Latent reasoning has been recently proposed as a reasoning paradigm and performs multi-step reasoning through generating steps in the latent spac...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2603-20396v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2603-20396v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2603-20396v2",
+      "name": "Compression is all you need: Modeling Mathematics",
+      "type": "news",
+      "summary": "arXiv:2603.20396v2 Announce Type: replace Abstract: Human mathematics (HM), the mathematics humans discover and value, is a vanishingly small subset of formal mathematics (FM), the totality of all...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2604-03307v3": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2604-03307v3",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2604-03307v3",
+      "name": "V-Reflection: Transforming MLLMs from Passive Observers to Active Interrogators",
+      "type": "news",
+      "summary": "arXiv:2604.03307v3 Announce Type: replace-cross Abstract: While Multimodal Large Language Models (MLLMs) excel in many areas, they face inherent perceptual limitations in fine-grained tasks. This l...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2604-03454v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2604-03454v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2604-03454v2",
+      "name": "RDFace: A Benchmark Dataset for Rare Disease Facial Image Analysis under Extreme Data Scarcity and Phenotype-Aware Synthetic Generation",
+      "type": "news",
+      "summary": "arXiv:2604.03454v2 Announce Type: replace-cross Abstract: Rare diseases often manifest with distinctive facial phenotypes in children, offering valuable diagnostic cues for clinicians and AI-assist...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2604-04078v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2604-04078v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2604-04078v2",
+      "name": "BAAI Cardiac Agent: An intelligent multimodal agent for automated reasoning and diagnosis of cardiovascular diseases from cardiac magnetic resonance imaging",
+      "type": "news",
+      "summary": "arXiv:2604.04078v2 Announce Type: replace-cross Abstract: Cardiac magnetic resonance (CMR) interpretation integrates information across multiple sequences. We developed the BAAI Cardiac Agent combi...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2604-06126v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2604-06126v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2604-06126v2",
+      "name": "Gym-Anything: Turn Any Software into an Agent Environment",
+      "type": "news",
+      "summary": "arXiv:2604.06126v2 Announce Type: replace-cross Abstract: Computer-use agents hold the promise of assisting in a wide range of digital economic activities. However, current research has largely foc...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2604-10328v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2604-10328v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2604-10328v2",
+      "name": "A Diffusion-Contrastive Graph Neural Network with Virtual Nodes for Wind Nowcasting in Unmonitored Locations",
+      "type": "news",
+      "summary": "arXiv:2604.10328v2 Announce Type: replace-cross Abstract: Accurate weather nowcasting remains one of the central challenges in atmospheric science, with critical implications for climate resilience...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2604-11839v3": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2604-11839v3",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2604-11839v3",
+      "name": "Beyond Static Sandboxing: Learned Capability Governance for Autonomous AI Agents",
+      "type": "news",
+      "summary": "arXiv:2604.11839v3 Announce Type: replace-cross Abstract: Autonomous AI agents built on open-source runtimes such as OpenClaw expose every available tool to every session by default, regardless of...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2604-12229v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2604-12229v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2604-12229v2",
+      "name": "HintMR: Eliciting Stronger Mathematical Reasoning in Small Language Models",
+      "type": "news",
+      "summary": "arXiv:2604.12229v2 Announce Type: replace Abstract: Small language models (SLMs) often struggle with complex mathematical reasoning, where early errors can compound over long reasoning trajectories...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2604-14895v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2604-14895v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2604-14895v2",
+      "name": "Beyond Importance Sampling: Rejection Policy Optimization",
+      "type": "news",
+      "summary": "arXiv:2604.14895v2 Announce Type: replace-cross Abstract: Policy optimizers that reuse each batch of rollouts for several epochs weight every sample by the importance ratio $r_\\theta=\\pi_\\theta/\\pi...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2604-15529v4": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2604-15529v4",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2604-15529v4",
+      "name": "LACE: Lattice Attention for Cross-thread Exploration",
+      "type": "news",
+      "summary": "arXiv:2604.15529v4 Announce Type: replace Abstract: Current large language models reason in isolation. Although it is common to sample multiple reasoning paths in parallel, these trajectories do no...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2605-00354v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2605-00354v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2605-00354v2",
+      "name": "VQ-SAD: Vector Quantized Structure Aware Diffusion For Molecule Generation",
+      "type": "news",
+      "summary": "arXiv:2605.00354v2 Announce Type: replace-cross Abstract: Many diffusion-based molecule generation methods operate directly on raw molecular data rather than applying diffusion in a more compact la...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2605-10019v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2605-10019v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2605-10019v2",
+      "name": "The two clocks and the innovation window: When and how generative models learn rules",
+      "type": "news",
+      "summary": "arXiv:2605.10019v2 Announce Type: replace-cross Abstract: Generative models trained on finite data face a fundamental tension: their score-matching or next-token objective converges to the empirica...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2605-13801v3": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2605-13801v3",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2605-13801v3",
+      "name": "Improving Reproducibility in Evaluation through Multi-Level Annotator Modeling",
+      "type": "news",
+      "summary": "arXiv:2605.13801v3 Announce Type: replace-cross Abstract: As generative AI models, such as large language models (LLMs), become more pervasive, ensuring their safety, robustness, and overall trustw...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2605-15219v4": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2605-15219v4",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2605-15219v4",
+      "name": "NOVA: Fundamental Limits and Dynamics of Recursive AI-Driven Knowledge Discovery",
+      "type": "news",
+      "summary": "arXiv:2605.15219v4 Announce Type: replace Abstract: How far can AI systems expand knowledge through recursive discovery, what limits this process, and at what cost? We introduce NOVA, a mathematica...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2605-21609v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2605-21609v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2605-21609v2",
+      "name": "CR4T: Rewrite-Based Guardrails for Adolescent LLM Safety",
+      "type": "news",
+      "summary": "arXiv:2605.21609v2 Announce Type: replace-cross Abstract: Large language models (LLMs) increasingly mediate information seeking, advice, and emotionally sensitive interactions for adolescents. Yet...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2605-22972v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2605-22972v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2605-22972v2",
+      "name": "A mathematical theory of balancing relational generalization and memorization",
+      "type": "news",
+      "summary": "arXiv:2605.22972v2 Announce Type: replace-cross Abstract: Humans, animals, and modern machine learning models exhibit impressive abilities to learn complex behaviors and generalize these behaviors...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2605-24168v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2605-24168v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2605-24168v2",
+      "name": "Inference Time Context Sparsity: Illusion or Opportunity?",
+      "type": "news",
+      "summary": "arXiv:2605.24168v2 Announce Type: replace Abstract: Sparsity has long been a central theme in LLM efficiency, but its role in context processing remains unresolved. As LLM workloads shift toward lo...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2605-28345v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2605-28345v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2605-28345v2",
+      "name": "Picid: A Modular Evaluation Infrastructure for Reproducible PHM Across Tasks and Domains",
+      "type": "news",
+      "summary": "arXiv:2605.28345v2 Announce Type: replace Abstract: Progress in Prognostics and Health Management (PHM) is hindered by the lack of standardized and reusable evaluation practices across tasks, datas...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2606-01286v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2606-01286v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2606-01286v2",
+      "name": "BenchEvolver: Frontier Task Synthesis via Solution-Centric Evolution",
+      "type": "news",
+      "summary": "arXiv:2606.01286v2 Announce Type: replace-cross Abstract: The rapid progress of frontier large language models has led to widespread benchmark saturation, limiting the ability of existing datasets...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2606-03554v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2606-03554v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2606-03554v2",
+      "name": "Correlation Matching in Constraint-Guided Physical Search",
+      "type": "news",
+      "summary": "arXiv:2606.03554v2 Announce Type: replace-cross Abstract: Under what physical constraints can correlations improve search performance? We investigate a stochastic dynamical system for solving the t...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2606-17847v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2606-17847v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2606-17847v2",
+      "name": "WallZero: Mastering the Game of WallGo with Strategic Analysis",
+      "type": "news",
+      "summary": "arXiv:2606.17847v2 Announce Type: replace Abstract: WallGo is a recently introduced strategic board game popularized by the 2025 Netflix series The Devil's Plan. Although played on a small 7 x 7 bo...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2606-20104v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2606-20104v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2606-20104v2",
+      "name": "Sensorimotor World Models: Perception for Action via Inverse Dynamics",
+      "type": "news",
+      "summary": "arXiv:2606.20104v2 Announce Type: replace-cross Abstract: Perception for action suggests that representations of the world should be shaped not by visual fidelity alone, but by their relevance for...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2606-20705v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2606-20705v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2606-20705v2",
+      "name": "MotionPyramid: Decide Slowly, Track Fast with Coarse-to-Fine Humanoid Motion Tokens",
+      "type": "news",
+      "summary": "arXiv:2606.20705v2 Announce Type: replace-cross Abstract: How often does a controller need to speak to a humanoid tracker, the policy that makes the robot follow a reference motion, and what should...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2606-30625v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2606-30625v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2606-30625v2",
+      "name": "Optimization Dynamics Imprint Semantic Specificity in Contrastive Embedding Norms",
+      "type": "news",
+      "summary": "arXiv:2606.30625v2 Announce Type: replace-cross Abstract: In both training and inference, output vectors of contrastive embedding models are typically compared by cosine similarity, effectively ign...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2607-01170v5": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2607-01170v5",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2607-01170v5",
+      "name": "Diffusion-GR2: Diffusion Generative Reasoning Re-ranker",
+      "type": "news",
+      "summary": "arXiv:2607.01170v5 Announce Type: replace-cross Abstract: Generative reasoning re-rankers improve recommendation accuracy by emitting a reasoning trace before re-ordering a candidate list, but thei...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2607-01313v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2607-01313v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2607-01313v2",
+      "name": "Black-Box Inference of LLM Architectural Properties with Restrictive API Access",
+      "type": "news",
+      "summary": "arXiv:2607.01313v2 Announce Type: replace-cross Abstract: In practice, most commercial LLM providers do not publicly release details of underlying LLM architectures. However, prior work has shown t...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2607-07640v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2607-07640v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2607-07640v2",
+      "name": "ALER-TI: Aligned Latent Embedding Retrieval for Time Series Imputation",
+      "type": "news",
+      "summary": "arXiv:2607.07640v2 Announce Type: replace-cross Abstract: Deep learning has significantly advanced time series imputation, yet most existing architectures primarily rely on localized temporal conte...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2607-09510v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2607-09510v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2607-09510v2",
+      "name": "Failure is a Process: The Anatomy of CLI Coding Agent Trajectories",
+      "type": "news",
+      "summary": "arXiv:2607.09510v2 Announce Type: replace-cross Abstract: Large language model (LLM) coding agents increasingly perform software engineering tasks autonomously in a terminal, which makes their reli...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2607-11185v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2607-11185v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2607-11185v2",
+      "name": "SCALECUA: Scaling Computer Use Agents with Verifiable Task Synthesis and Efficient Online RL",
+      "type": "news",
+      "summary": "arXiv:2607.11185v2 Announce Type: replace Abstract: Computer use agents (CUAs) are emerging as a powerful interface for automating complex digital workflows through visual perception and GUI execut...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2607-16133v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2607-16133v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2607-16133v2",
+      "name": "When Do Multi-Agent Systems Help? An Information Bottleneck Perspective",
+      "type": "news",
+      "summary": "arXiv:2607.16133v2 Announce Type: replace-cross Abstract: LLM powered multi-agent systems (MAS) have emerged as a promising paradigm for complex tasks. However, their advantages over single-agent s...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2607-17279v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2607-17279v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2607-17279v2",
+      "name": "Between Safe Boundaries: Exploiting Temporal Consistency for Jailbreaking Text-To-Video Generation Models",
+      "type": "news",
+      "summary": "arXiv:2607.17279v2 Announce Type: replace-cross Abstract: Recently, text-to-video (T2V) models have been widely deployed, sparking growing concerns over their robustness against jailbreak attacks....",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2607-29422v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2607-29422v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2607-29422v2",
+      "name": "AgenticRepair: Multi-Faceted Program Context Engineering for Agentic Vulnerability Repair",
+      "type": "news",
+      "summary": "arXiv:2607.29422v2 Announce Type: replace-cross Abstract: Automated vulnerability repair aims to reduce the time and effort required to patch security flaws from a vulnerability triage report. We i...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2608-01755v3": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2608-01755v3",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2608-01755v3",
+      "name": "Deferred Exposure of Future Trajectories for Verifiable Reasoning in Autonomous Driving VLMs",
+      "type": "news",
+      "summary": "arXiv:2608.01755v3 Announce Type: replace Abstract: Recent Vision-Language-Action (VLA) models for autonomous driving (AD) increasingly utilize chain-of-thought (CoT) supervision to enhance the rea...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2608-01825v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2608-01825v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2608-01825v2",
+      "name": "PartMat: Material-Aware 3D Part Decomposition with a Single Global Latent",
+      "type": "news",
+      "summary": "arXiv:2608.01825v2 Announce Type: replace-cross Abstract: Part-level 3D generation has recently attracted increasing attention for producing structured and editable 3D assets. However, existing met...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2608-06819v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2608-06819v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2608-06819v2",
+      "name": "FutureBridge: Token Selection Beyond Local Preference in Collaborative Decoding",
+      "type": "news",
+      "summary": "arXiv:2608.06819v2 Announce Type: replace-cross Abstract: Token-level collaboration allows a large language model (LLM) to assist a small language model (SLM) when their predictions diverge. Existi...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2608-07775v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2608-07775v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2608-07775v2",
+      "name": "AndroidReality: How Far Are Mobile Agents from the Real World?",
+      "type": "news",
+      "summary": "arXiv:2608.07775v2 Announce Type: replace Abstract: Mobile agents have achieved promising results on clean online benchmarks such as AndroidWorld, yet their performance often degrades sharply in re...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2608-08212v3": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2608-08212v3",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2608-08212v3",
+      "name": "Harmful Content Is Not Enough: Continuation Framing Moderates In-Context Emergent Misalignment",
+      "type": "news",
+      "summary": "arXiv:2608.08212v3 Announce Type: replace Abstract: Showing a language model just a few examples of bad advice can trigger emergent misalignment (EM), causing it to give harmful or extreme answers...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2608-08736v4": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2608-08736v4",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2608-08736v4",
+      "name": "FitAQA: A Benchmark of Fitness Action Quality Assessment for Multimodal Large Language Models",
+      "type": "news",
+      "summary": "arXiv:2608.08736v4 Announce Type: replace Abstract: Fitness Action Quality Assessment (AQA) is important for intelligent sports training, yet the capabilities of Multimodal Large Language Models (M...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2608-12854v3": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2608-12854v3",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2608-12854v3",
+      "name": "BrainWAM: Action-Space Coordination of Semantic Priors and Predictive Dynamics for Autonomous Driving",
+      "type": "news",
+      "summary": "arXiv:2608.12854v3 Announce Type: replace-cross Abstract: Autonomous driving requires planning under both semantic constraints and predictive dynamics. Existing end-to-end driving approaches, howev...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2608-14490v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2608-14490v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2608-14490v2",
+      "name": "Twin: Playing an Unknown Game with a Test-Time Digital Twin",
+      "type": "news",
+      "summary": "arXiv:2608.14490v2 Announce Type: replace Abstract: We present a Test-time World-model Inference (Twin) system, in which a frontier coding agent writes an executable world model for completing cont...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2608-15109v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2608-15109v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2608-15109v2",
+      "name": "Constraint-Aware Synthetic Tabular Data Generation via Inter-Column Constraint Discovery with LLM Agents",
+      "type": "news",
+      "summary": "arXiv:2608.15109v2 Announce Type: replace Abstract: Generating structurally valid synthetic tabular data remains difficult: outputs with high statistical fidelity and downstream utility can still v...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2608-22449v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2608-22449v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2608-22449v2",
+      "name": "EMPIRE: Explicit Manipulation Planning as a Learnable Intermediate Representation for Egocentric Hand-Motion Forecasting",
+      "type": "news",
+      "summary": "arXiv:2608.22449v2 Announce Type: replace-cross Abstract: Forecasting dexterous hand motions from egocentric observations is fundamental to intelligent interactive systems. Existing VLM-based metho...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2608-24237v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2608-24237v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2608-24237v2",
+      "name": "STRIVE: Multi-Agent Structured Temporal Reasoning with Integrated Verification for Longitudinal Radiology Report Generation",
+      "type": "news",
+      "summary": "arXiv:2608.24237v2 Announce Type: replace Abstract: Longitudinal radiology report generation (LRRG) requires identifying both current findings and their changes relative to a prior study. Existing...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2609-00998v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2609-00998v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2609-00998v2",
+      "name": "Inspicio: Open-Vocabulary, LLM-Based Sense Retrieval for Historical Languages",
+      "type": "news",
+      "summary": "arXiv:2609.00998v2 Announce Type: replace-cross Abstract: Word Sense Disambiguation has advanced rapidly for English and a handful of well-resourced modern languages, but it continues to assume the...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2609-05920v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2609-05920v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2609-05920v2",
+      "name": "Versioned Transitive Dependency-Closure Binding and Operation-Time Effect Governance for Agent Skills: ClosureBound",
+      "type": "news",
+      "summary": "arXiv:2609.05920v2 Announce Type: replace-cross Abstract: Agent Skills combine instructions with files, packages, tools, models, and services, so operational identity can exceed a signed directory....",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2609-07276v3": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2609-07276v3",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2609-07276v3",
+      "name": "Matryoshka Hash Representations for Model-Aware Compact Semantic Retrieval",
+      "type": "news",
+      "summary": "arXiv:2609.07276v3 Announce Type: replace-cross Abstract: Dense retrieval for retrieval-augmented generation (RAG) faces a memory bottleneck from storing full-precision document vectors at scale. S...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2609-25512v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2609-25512v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2609-25512v2",
+      "name": "West-WRF AI 2-km: High-Resolution Prediction of Integrated Vapor Transport and Precipitation",
+      "type": "news",
+      "summary": "arXiv:2609.25512v2 Announce Type: replace-cross Abstract: We introduce West-WRF AI 2-km, a stretched-grid artificial intelligence (AI) system with 2-km spacing over the western U.S. and parts of th...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2609-34158v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2609-34158v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2609-34158v2",
+      "name": "Toward a Graded Measure of Belief Stability in Large Language Models",
+      "type": "news",
+      "summary": "arXiv:2609.34158v2 Announce Type: replace-cross Abstract: Large language models (LLMs) increasingly mediate how people access and reason with information, yet factual reliability is usually evaluat...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2609-34598v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2609-34598v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2609-34598v2",
+      "name": "Summarize Before Grounding: Query-Guided Chunk Condensation for Long-Video Temporal Grounding",
+      "type": "news",
+      "summary": "arXiv:2609.34598v2 Announce Type: replace-cross Abstract: Video temporal grounding (VTG) aims to localize the video interval corresponding to a language query. Recent large vision-language models (...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2609-35089v3": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2609-35089v3",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2609-35089v3",
+      "name": "Can Generative AI Automate Data Extraction for Meta-Analysis? A Case Study on Intercropping Research",
+      "type": "news",
+      "summary": "arXiv:2609.35089v3 Announce Type: replace Abstract: Meta-analysis is the synthesis of information from multiple sources to arrive at an overarching conclusion. There is a large need for meta-analys...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2609-35855v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2609-35855v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2609-35855v2",
+      "name": "Mara Chain: Rethinking Failure as a Stepping Stone for AI System Auto-Evolution",
+      "type": "news",
+      "summary": "arXiv:2609.35855v2 Announce Type: replace-cross Abstract: Existing LLM-driven optimizers iterate a propose-evaluate-select loop that discards candidates failing the acceptance bar. We argue that th...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2609-36373v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2609-36373v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2609-36373v2",
+      "name": "Audience-Bound Persistent Memory: Authorization Across the Memory Lifecycle",
+      "type": "news",
+      "summary": "arXiv:2609.36373v2 Announce Type: replace-cross Abstract: Persistent agent memory connects conversations with different participants. Access rules must therefore survive not only retrieval, but als...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2609-36570v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2609-36570v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2609-36570v2",
+      "name": "CounterSteer: Suppressing Indirect Prompt Injection with Activation Steering",
+      "type": "news",
+      "summary": "arXiv:2609.36570v2 Announce Type: replace-cross Abstract: Indirect prompt injection makes an LLM agent follow instructions hidden in the content it retrieves. We present CounterSteer, an inference-...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2610-05932v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2610-05932v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2610-05932v2",
+      "name": "UltraDub: Towards Authentic Dubbing by Unifying Visually-Steered Flow Learning and Trajectory Guidance",
+      "type": "news",
+      "summary": "arXiv:2610.05932v2 Announce Type: replace-cross Abstract: Visual voice cloning requires intelligible, speaker-consistent speech synchronized with visible articulation. However, sequential multimoda...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2610-12299v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2610-12299v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2610-12299v2",
+      "name": "Multi-Agent Egocentric World Model with Fine-Grained Embodied Interaction",
+      "type": "news",
+      "summary": "arXiv:2610.12299v2 Announce Type: replace-cross Abstract: Egocentric world models generate future observations conditioned on an agent's actions, but most focus on a single agent. In multi-agent se...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2610-14115v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2610-14115v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2610-14115v2",
+      "name": "The Silent Failures in Agentic Data Science",
+      "type": "news",
+      "summary": "arXiv:2610.14115v2 Announce Type: replace Abstract: Large language models have significantly lowered the barrier to writing code. Naturally, this has also led to the development of data science age...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2610-14356v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2610-14356v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2610-14356v2",
+      "name": "Actionable Meta-Requirements for AI Robustness Auditing",
+      "type": "news",
+      "summary": "arXiv:2610.14356v2 Announce Type: replace Abstract: AI-enabled systems must remain dependable under changing conditions (e.g., input perturbations, distribution shifts, or changes in external depen...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2610-16778v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2610-16778v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2610-16778v2",
+      "name": "PrivacyGuard: Device-Side PII Protection for Cloud-Based Mobile GUI Agents",
+      "type": "news",
+      "summary": "arXiv:2610.16778v2 Announce Type: replace-cross Abstract: Cloud-based mobile graphical user interface (GUI) agents can expose personally identifiable information (PII) when uploading instructions a...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2610-17794v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2610-17794v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2610-17794v2",
+      "name": "GIFT-Eval-CTX: A Benchmark For Contextual Forecasting Model Evaluation",
+      "type": "news",
+      "summary": "arXiv:2610.17794v2 Announce Type: replace-cross Abstract: Contextual forecasting seeks to improve time series forecasting by incorporating forward-looking information, such as planned events, exter...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2610-21614v4": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2610-21614v4",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2610-21614v4",
+      "name": "Qwen-Audio-Jev: A Unified Interface for Audio Decisions",
+      "type": "news",
+      "summary": "arXiv:2610.21614v4 Announce Type: replace-cross Abstract: Large audio language models (LALMs) have made substantial progress in audio understanding. However, autoregressive text generation introduc...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2610-22408v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2610-22408v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2610-22408v2",
+      "name": "ECHOES: Seeing Beyond the Current Image via Recursive History Compression and Privileged On-Policy Distillation",
+      "type": "news",
+      "summary": "arXiv:2610.22408v2 Announce Type: replace Abstract: Long-horizon GUI agents rely on visual history to maintain task states, but retaining historical screenshots increases visual-token usage and inf...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2610-24231v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2610-24231v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2610-24231v2",
+      "name": "LoopHIL: Looping Hardware into LLM-assisted Agents for Wireless Embedded Systems",
+      "type": "news",
+      "summary": "arXiv:2610.24231v2 Announce Type: replace-cross Abstract: Large language model agents are widely used for software development and debugging, but their adoption in embedded systems, especially for...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2610-26995v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2610-26995v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2610-26995v2",
+      "name": "SPEM: Structure-Aware Procedural Memory for Efficient Skill Use in LLM Agents",
+      "type": "news",
+      "summary": "arXiv:2610.26995v2 Announce Type: replace Abstract: LLM-based agents increasingly rely on reusable skills. However, scaling skill libraries makes efficient and accurate skill use difficult. Full sk...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2610-32332v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2610-32332v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2610-32332v2",
+      "name": "4DMemory: Benchmarking Long-Horizon Spatiotemporal Memory with Harness-Augmented Agents",
+      "type": "news",
+      "summary": "arXiv:2610.32332v2 Announce Type: replace-cross Abstract: Humans process multimodal streams spanning hours to years by building persistent, fine-grained spatiotemporal memories for long-horizon rea...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2610-36247v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2610-36247v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2610-36247v2",
+      "name": "Freeze, Don't Clone: Fine-Tuning with Expressive Policies Without Retaining Offline Data",
+      "type": "news",
+      "summary": "arXiv:2610.36247v2 Announce Type: replace-cross Abstract: Offline-to-online reinforcement learning uses offline pretraining to accelerate subsequent online learning. While many methods assume the o...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2611-01015v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2611-01015v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2611-01015v2",
+      "name": "IJev: Order-Invariant Decisions via Iterated Cyclic Reordering",
+      "type": "news",
+      "summary": "arXiv:2611.01015v2 Announce Type: replace Abstract: System One decision models answer a choice question in one forward pass, but their answer depends on the order in which options are listed, and t...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2611-01153v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2611-01153v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2611-01153v2",
+      "name": "Discussing politics with a chatbot: How political beliefs shape prompt formulation for generative AI",
+      "type": "news",
+      "summary": "arXiv:2611.01153v2 Announce Type: replace-cross Abstract: By generating comprehensive and highly personalized answers to user prompts, AI chatbots such as ChatGPT and Gemini can serve as alternativ...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2611-03861v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2611-03861v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2611-03861v2",
+      "name": "Predictive Gains and Causal Exclusions",
+      "type": "news",
+      "summary": "arXiv:2611.03861v2 Announce Type: replace Abstract: A predictor can gain accuracy from an input even when changing that input, with the relevant conditions held fixed, leaves the outcome unchanged....",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2611-09399v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2611-09399v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2611-09399v2",
+      "name": "Artificial Shoppers and Attention Competition",
+      "type": "news",
+      "summary": "arXiv:2611.09399v2 Announce Type: replace-cross Abstract: We study how AI shopping interfaces affect price competition, platform profit, and consumer welfare in a market with three products of diff...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2611-12334v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2611-12334v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2611-12334v2",
+      "name": "Rethinking Radar 3D Perception: Representation Learning from Raw Spectra",
+      "type": "news",
+      "summary": "arXiv:2611.12334v2 Announce Type: replace Abstract: Raw radar spectra are widely viewed as too cluttered and noisy for direct representation learning, motivating handcrafted reductions, sparse poin...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2611-13120v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2611-13120v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2611-13120v2",
+      "name": "Revisiting JiT: Denoising Correction and Late-Stage Pixel Refinement",
+      "type": "news",
+      "summary": "arXiv:2611.13120v2 Announce Type: replace-cross Abstract: Recent work on latent-free diffusion transformers has demonstrated the feasibility of training high-resolution image generators without a l...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2611-20003v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2611-20003v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2611-20003v2",
+      "name": "LLMs Exposed: Innovation, Reproducibility, and Transparency in Technical Reports",
+      "type": "news",
+      "summary": "arXiv:2611.20003v2 Announce Type: replace-cross Abstract: In 2025 alone, 48 new language-model architectures were added to the Hugging Face transformers library, and many came with a technical repo...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2611-22878v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2611-22878v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2611-22878v2",
+      "name": "OBPFR: Outcome-Balanced PPO and Policy-Induced Flow Rectification for Flow-Based VLA Policies",
+      "type": "news",
+      "summary": "arXiv:2611.22878v2 Announce Type: replace Abstract: Reinforcement learning (RL) refines flow-based vision-language-action (VLA) policies by optimizing expected task return through environment inter...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2611-23142v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2611-23142v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2611-23142v2",
+      "name": "Mind the Gap: A Deployed Multi-Agent System for Documentation Maintenance",
+      "type": "news",
+      "summary": "arXiv:2611.23142v2 Announce Type: replace-cross Abstract: The \"AI revolution\" has enabled teams across the technology industry to deliver software features at unprecedented velocity. While code evo...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2611-23339v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2611-23339v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2611-23339v2",
+      "name": "Optimize the Cob, Then the Kernel: Optimizing Beam Search for Generative Recommendation Inference",
+      "type": "news",
+      "summary": "arXiv:2611.23339v2 Announce Type: replace-cross Abstract: Generative recommendation (GR) inference differs substantially from conventional LLM serving, featuring long input sequences, wide beam sea...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2611-24025v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2611-24025v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2611-24025v2",
+      "name": "Intent Contracts: Taking Tools Away from Agents",
+      "type": "news",
+      "summary": "arXiv:2611.24025v2 Announce Type: replace-cross Abstract: Intent contracts are an authorization interface for tool-using AI agents in which the untrusted planner has no tools: it submits a goal, a...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2611-24413v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2611-24413v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2611-24413v2",
+      "name": "MINT: Meeting-time Indicators for Truncation in Multi-Step Off-Policy RL",
+      "type": "news",
+      "summary": "arXiv:2611.24413v2 Announce Type: replace-cross Abstract: Many multi-step off-policy temporal-difference methods handle policy mismatch through products of per-step trace coefficients, leading to a...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2611-27891v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2611-27891v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2611-27891v2",
+      "name": "Speculative Decoding Is Less Speculative Than You Think",
+      "type": "news",
+      "summary": "arXiv:2611.27891v2 Announce Type: replace Abstract: Speculative decoding accelerates language-model inference by preparing candidate continuations before the target model generates them. Its effici...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2611-29807v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2611-29807v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2611-29807v2",
+      "name": "Blind to What They Can Fix: A Detection Gap in Self-Improving Agents",
+      "type": "news",
+      "summary": "arXiv:2611.29807v2 Announce Type: replace Abstract: AI agents can write programs that carry out a task without calling a model at every step, so the task runs fast and its logic stays open to inspe...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2611-31312v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2611-31312v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2611-31312v2",
+      "name": "Evolutionary AI Control: Population-Level Safety Under Reproduction, Heredity, and Selection",
+      "type": "news",
+      "summary": "arXiv:2611.31312v2 Announce Type: replace-cross Abstract: An AI agent can satisfy every individual safety check and still give rise to a population that violates a collective safety limit. This ris...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2611-32084v3": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2611-32084v3",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2611-32084v3",
+      "name": "The algorithmic behavioral sink: Modeling the transition to irreversible demographic collapse",
+      "type": "news",
+      "summary": "arXiv:2611.32084v3 Announce Type: replace-cross Abstract: In 2025, the vast majority of major global economies reported a Total Fertility Rate below the replacement level of 2.1. This synchronized...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2611-32884v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2611-32884v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2611-32884v2",
+      "name": "Lazy Agents Answer Against Their Own Beliefs: Reinforcement Learning with Verifiable Beliefs Teaches Them to Act on What They Believe",
+      "type": "news",
+      "summary": "arXiv:2611.32884v2 Announce Type: replace Abstract: AI agents on long-horizon tasks tend to commit to an answer before they have enough evidence, a behaviour often called laziness. They commit afte...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2611-35691v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2611-35691v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2611-35691v2",
+      "name": "VGR-Searcher: Enhancing Visually Grounded Reasoning for Multimodal Search Agents",
+      "type": "news",
+      "summary": "arXiv:2611.35691v2 Announce Type: replace Abstract: With recent advances in training data synthesis, multimodal deep search agents can integrate interleaved textual and visual evidence to guide sub...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2611-36822v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2611-36822v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2611-36822v2",
+      "name": "Scout: A Game-Based Framework and Measured Simulation Study for Teaching Token, Energy, and Water Awareness in AI-Assisted Programming",
+      "type": "news",
+      "summary": "arXiv:2611.36822v2 Announce Type: replace Abstract: Programming is the leading use of general-purpose AI assistants and one of the most token-intensive, yet assistant interfaces conceal the tokens,...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2611-37309v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2611-37309v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2611-37309v2",
+      "name": "MERLIN-DDx: Learning Clinical Diagnostic Reasoning from Reference-Filtered Traces",
+      "type": "news",
+      "summary": "arXiv:2611.37309v2 Announce Type: replace-cross Abstract: Large language models reason step by step in mathematics and code, but in clinical differential diagnosis (DDx) they still map notes straig...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2611-37442v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2611-37442v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2611-37442v2",
+      "name": "MemTab: An Efficient Memory Chunking and Indexing Method Based on Position-Space Combinatorial Optimization",
+      "type": "news",
+      "summary": "arXiv:2611.37442v2 Announce Type: replace Abstract: Chunking and indexing are fundamental to long-term memory management for LLM-based agents. However, existing chunking methods struggle to balance...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2611-38036v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2611-38036v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2611-38036v2",
+      "name": "PenGPT: A Generative Transformer for Handwriting and Sketches",
+      "type": "news",
+      "summary": "arXiv:2611.38036v2 Announce Type: replace-cross Abstract: Generative models of text and images have become remarkably capable, but pen strokes, the sequences of pen positions behind handwriting and...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2611-38041v3": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2611-38041v3",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2611-38041v3",
+      "name": "LongEarth-Seek: Keeping Long-Horizon Remote Sensing Reasoning on Track through Process-Guided Evidence Seeking",
+      "type": "news",
+      "summary": "arXiv:2611.38041v3 Announce Type: replace-cross Abstract: Understanding long-term surface change from remote sensing imagery requires identifying critical observations and maintaining coherent reas...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2611-38363v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2611-38363v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2611-38363v2",
+      "name": "VeriLoop: Deterministic Evidence Gates and Path-Isolated Cross-Model Auditing for Autonomous Research",
+      "type": "news",
+      "summary": "arXiv:2611.38363v2 Announce Type: replace Abstract: Autonomous LLM research agents now write code, run experiments, and draft reports end to end, yet post-hoc audits reveal widespread numerical and...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2611-39256v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2611-39256v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2611-39256v2",
+      "name": "A Theoretical Perspective on Denoising Diffusion Probabilistic Models: The Denoising Process as an Exact Reverse-Time Diffusion",
+      "type": "news",
+      "summary": "arXiv:2611.39256v2 Announce Type: replace-cross Abstract: Diffusion models have achieved remarkable success in formulating generative models, yet the theoretical foundations of their discrete-time...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2611-39468v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2611-39468v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2611-39468v2",
+      "name": "Plausible but Ungrounded: Etiology, Detection and Verification Limits of LLM Hallucination",
+      "type": "news",
+      "summary": "arXiv:2611.39468v2 Announce Type: replace Abstract: Large language models (LLMs) write fluently on almost any topic and that fluency is what makes their mistakes dangerous. Hallucinated content rea...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2611-40617v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2611-40617v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2611-40617v2",
+      "name": "Gravis: Embodied-Native Pretraining for Generalizable World Action Models",
+      "type": "news",
+      "summary": "arXiv:2611.40617v2 Announce Type: replace-cross Abstract: Building embodied-native foundation models requires learning both physical dynamics and executable behavior. However, general-purpose video...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2611-40700v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2611-40700v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2611-40700v2",
+      "name": "AGIBenchmark: Evaluating General-Purpose AI Agents in Dynamic Stateful Environments",
+      "type": "news",
+      "summary": "arXiv:2611.40700v2 Announce Type: replace Abstract: Stateful AI agents must complete tasks despite revised information and uncertain operation outcomes. AGIBenchmark evaluates these capabilities on...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2611-41583v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2611-41583v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2611-41583v2",
+      "name": "Dark-Zero: Learning to Illuminate via Evolving Degradations for Zero-Shot Low-Light Enhancement",
+      "type": "news",
+      "summary": "arXiv:2611.41583v2 Announce Type: replace-cross Abstract: Low-light image enhancement aims to improve visibility and perceptual quality in dark scenes. To avoid collecting low-light training data,...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-01540v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-01540v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-01540v2",
+      "name": "MedSWE-Bench: A Benchmark for Biomedical Software Engineering Agents",
+      "type": "news",
+      "summary": "arXiv:2612.01540v2 Announce Type: replace-cross Abstract: Biomedical software can pass its tests and still produce a scientifically invalid result. Existing benchmarks offer limited coverage of thi...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-02142v1": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-02142v1",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-02142v1",
+      "name": "Late Activation: A Better Reward-Diversity Trade-off for RL-Tuned Flow Models",
+      "type": "news",
+      "summary": "arXiv:2612.02142v1 Announce Type: cross Abstract: Online reinforcement learning (RL) has become a standard way to align text-to-image flow models with human preferences, but it erodes a property us...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-02147v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-02147v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-02147v2",
+      "name": "Logic Gate Graph Neural Networks with Exact Count-Preserving Rules",
+      "type": "news",
+      "summary": "arXiv:2612.02147v2 Announce Type: replace-cross Abstract: Many Graph Neural Network (GNN) explainers select influential subgraphs for local predictions, but do not show which patterns the GNN uses...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-02737v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-02737v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-02737v2",
+      "name": "MEANDER: Diagnosing and Bridging the Motion-Geometry Gap in Vision-Language Models",
+      "type": "news",
+      "summary": "arXiv:2612.02737v2 Announce Type: replace-cross Abstract: Can vision-language models (VLMs) reason about 3D motion trajectories across viewpoints, or do they mainly rely on 2D image-plane cues and...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-03069v3": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-03069v3",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-03069v3",
+      "name": "Learning Reusable Skills from Self-Correction for Mathematical Reasoning",
+      "type": "news",
+      "summary": "arXiv:2612.03069v3 Announce Type: replace Abstract: Recent advances in self-correction (SC) and self-improvement (SI) offer new ways to improve large language models' reasoning. A natural approach...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-04061v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-04061v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-04061v2",
+      "name": "RankSentry: Certifying Close Comparisons in AI Leaderboards with FDR-Controlled Deployment Decisions",
+      "type": "news",
+      "summary": "arXiv:2612.04061v2 Announce Type: replace Abstract: Model leaderboards summarize many systems with a single automatic score, and when two systems have close scores, the comparison is especially sen...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-06002v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-06002v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-06002v2",
+      "name": "RLVR Makes Agents Win More, but Not Necessarily Reason More Reliably",
+      "type": "news",
+      "summary": "arXiv:2612.06002v2 Announce Type: replace Abstract: Reinforcement learning from verifiable rewards (RLVR) can substantially improve the task performance of language and vision-language agents. Yet...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-06285v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-06285v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-06285v2",
+      "name": "FireAnt: Frugal Inference and Resource-Efficient Agent for On-device Phone Control",
+      "type": "news",
+      "summary": "arXiv:2612.06285v2 Announce Type: replace Abstract: Most work on autonomous phone control treats efficiency as a question of agent design alone: shrink or speed up the policy while leaving the envi...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-06379v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-06379v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-06379v2",
+      "name": "Interpretability Needs Four Levels: Recognition, Behavior, Decision, and Prediction",
+      "type": "news",
+      "summary": "arXiv:2612.06379v2 Announce Type: replace Abstract: We propose four compositional levels of intelligence as a framework for interpreting machine learning models: Recognition, Behavior, Decision, an...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-06918v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-06918v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-06918v2",
+      "name": "FrontierDrugBench: Benchmarking Intrinsic LLM Capabilities Across Drug Discovery and Development",
+      "type": "news",
+      "summary": "arXiv:2612.06918v2 Announce Type: replace Abstract: General-purpose large language models (LLMs) are beginning to predict biological outcomes directly from sequences and experimental context, yet w...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-07089v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-07089v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-07089v2",
+      "name": "Right for the Wrong Reasons: Trivial Shortcuts in Audio Deepfake Datasets",
+      "type": "news",
+      "summary": "arXiv:2612.07089v2 Announce Type: replace-cross Abstract: Detectors of AI-generated speech are trained on public corpora of real and synthetic audio. Such corpora can contain shortcuts: superficial...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-07307v3": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-07307v3",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-07307v3",
+      "name": "GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews",
+      "type": "news",
+      "summary": "arXiv:2612.07307v3 Announce Type: replace-cross Abstract: LLMs increasingly write production code, yet most benchmarks only check expected test outputs. Selected on test pass rates, models grow str...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-07814v3": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-07814v3",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-07814v3",
+      "name": "Feynman-0 Flash: First Steps Toward Scalable RL on Science Tasks",
+      "type": "news",
+      "summary": "arXiv:2612.07814v3 Announce Type: replace-cross Abstract: Reinforcement learning (RL) is widely used to train coding and terminal agents. In science, however, published RL work mostly trains on sin...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-07857v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-07857v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-07857v2",
+      "name": "Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents",
+      "type": "news",
+      "summary": "arXiv:2612.07857v2 Announce Type: replace-cross Abstract: Self-evolving LLM agents write procedures and memory notes from their own interactions and reuse them on later requests. Nothing restricts...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-07926v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-07926v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-07926v2",
+      "name": "UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization",
+      "type": "news",
+      "summary": "arXiv:2612.07926v2 Announce Type: replace Abstract: We present UnderPar, our entry to the closed-source track of the Lean Refactor Arena. It shortens Lean 4 proofs and reduces their elaboration cos...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-08034v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-08034v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-08034v2",
+      "name": "ERIBench: A Comprehensive Benchmark for Embodied Reference Interaction in Human-Robot Scenarios",
+      "type": "news",
+      "summary": "arXiv:2612.08034v2 Announce Type: replace-cross Abstract: With the remarkable advancements in Multimodal Large Language Models (MLLMs) in perception and generation, utilizing them as the central \"b...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-08340v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-08340v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-08340v2",
+      "name": "VerticalExploit: Will Agents Exploit to Finish the Job?",
+      "type": "news",
+      "summary": "arXiv:2612.08340v2 Announce Type: replace-cross Abstract: Recent AI safety incidents show that AI agents sometimes pursue their tasks too persistently, regardless of security boundaries or system v...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-08766v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-08766v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-08766v2",
+      "name": "Social Harness: Continual Self-Improvement for Robot Social Intelligence",
+      "type": "news",
+      "summary": "arXiv:2612.08766v2 Announce Type: replace-cross Abstract: Social robots encounter diverse people, environments, and interaction contexts that cannot be fully anticipated at design time. Consequentl...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-09038v1": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-09038v1",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-09038v1",
+      "name": "Arrow as Anchor: Inductive-Bias Guided Reaction Parsing for Chemical Diagrams",
+      "type": "news",
+      "summary": "arXiv:2612.09038v1 Announce Type: cross Abstract: Chemical reaction diagram parsing converts diagrams in patents and scientific articles into machine-readable structured reactions, enabling large-s...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-09551v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-09551v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-09551v2",
+      "name": "I Told You Not To: Coding Agents Break Owner Rules They Can Still See",
+      "type": "news",
+      "summary": "arXiv:2612.09551v2 Announce Type: replace-cross Abstract: Owners steer coding agents with plain-language rules such as \"ask me before deleting files\", written in the chat or in a rules file such as...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-09587v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-09587v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-09587v2",
+      "name": "QuadLoom: Agentic Edge-Flow Planning and Construction for Quad Mesh Retopology",
+      "type": "news",
+      "summary": "arXiv:2612.09587v2 Announce Type: replace Abstract: Retopology, which rebuilds a dense surface as a clean quad mesh whose edge loops follow its shape and deformation, is an essential but still larg...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-09719v1": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-09719v1",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-09719v1",
+      "name": "Coarse complexity hides long-lived memory in confined non-commutative random walks",
+      "type": "news",
+      "summary": "arXiv:2612.09719v1 Announce Type: cross Abstract: Artificial intelligence agents increasingly carry out multistep tasks that require successive tool calls and feedback. To avoid storing complete in...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-09804v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-09804v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-09804v2",
+      "name": "Freeze the Claim, Adapt the Evidence Workflow: Fine-Grained Fact Verification with Multi-Agent Systems",
+      "type": "news",
+      "summary": "arXiv:2612.09804v2 Announce Type: replace-cross Abstract: Modern fact-verification systems increasingly use adaptive workflows that decompose claims and gather evidence through retrieval, tool use,...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-10445v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-10445v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-10445v2",
+      "name": "Anydev-Auto: A Self-Improving System for AI Inference, from Human-in-the-Loop to Fully Automatic",
+      "type": "news",
+      "summary": "arXiv:2612.10445v2 Announce Type: replace Abstract: Recursive self-improvement (RSI) for AI infrastructure asks whether AI agents can improve the software that AI models run on. We present Anydev-A...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-10475v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-10475v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-10475v2",
+      "name": "Redundancy as Insurance: Supervised Feature Selection for Doubly Incomplete Multi-View Multi-Label Data",
+      "type": "news",
+      "summary": "arXiv:2612.10475v2 Announce Type: replace-cross Abstract: Multi-view multi-label data are often doubly incomplete, with whole views missing for many samples and many labels unknown. Previous studie...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-10480v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-10480v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-10480v2",
+      "name": "GAL: Global-Anchored Learning for Memory-Free Continual Domain Shift Learning",
+      "type": "news",
+      "summary": "arXiv:2612.10480v2 Announce Type: replace-cross Abstract: Deep learning models deployed in dynamic environments often face a challenge of acquiring knowledge from data in continually shifting unlab...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-10613v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-10613v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-10613v2",
+      "name": "Downstream Transfer of Scaling in Molecular Language Models",
+      "type": "news",
+      "summary": "arXiv:2612.10613v2 Announce Type: replace Abstract: Pretraining loss of chemical language models (CLMs) decreases predictably with parameter count, yet downstream transfer to realistic drug-design...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-10663v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-10663v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-10663v2",
+      "name": "Asymmetric Temporal Modulation Distillation for Streaming Multi-Frame Infrared Small Target Detection",
+      "type": "news",
+      "summary": "arXiv:2612.10663v2 Announce Type: replace-cross Abstract: Multi-frame infrared small target (MIRST) detection requires both effective use of temporal evidence to distinguish dim targets from dynami...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-11116v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-11116v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-11116v2",
+      "name": "ClickWise: From Target Presence to Actionability in GUI Grounding",
+      "type": "news",
+      "summary": "arXiv:2612.11116v2 Announce Type: replace-cross Abstract: GUI agents complete tasks by grounding each instruction to a click. Each click sets up the screen for the next step, so one wrong click can...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-11203v2": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-11203v2",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-11203v2",
+      "name": "A Task-Level Analysis of Terminal-Bench-Science",
+      "type": "news",
+      "summary": "arXiv:2612.11203v2 Announce Type: replace Abstract: AI agents could help researchers design more effective studies and accelerate scientific discovery. Terminal-Bench-Science 0.1 (TBS) provides a c...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-11738v1": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-11738v1",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-11738v1",
+      "name": "STP: A Parameter-level Sharing CFD Surrogate Model for Steady and Transient Tasks",
+      "type": "news",
+      "summary": "arXiv:2612.11738v1 Announce Type: cross Abstract: Fluid dynamics surrogate models based on deep learning have developed rapidly, but current works focus solely on single task, either predicting ste...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-11742v1": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-11742v1",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-11742v1",
+      "name": "Reflex-Guard: A Low-Latency Guardrail for LLM Prompt Safety Using Dense Semantic Embeddings",
+      "type": "news",
+      "summary": "arXiv:2612.11742v1 Announce Type: cross Abstract: Large Language Models (LLMs) deployed in real-world applications face prompts crafted to bypass their safety controls. Generative guardrails, such...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-11743v1": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-11743v1",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-11743v1",
+      "name": "Does an Agent Reason in Language? Lessons from Adult Lesions for Evaluation",
+      "type": "news",
+      "summary": "arXiv:2612.11743v1 Announce Type: cross Abstract: An agent's natural-language interface does not establish that natural language is the working medium of computation within its neural-network layer...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-11745v1": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-11745v1",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-11745v1",
+      "name": "Decision Models on Bengali: Accuracy, Calibration and Robustness to Romanization",
+      "type": "news",
+      "summary": "arXiv:2612.11745v1 Announce Type: cross Abstract: Decision models answer a typed question in one forward pass and return a probability for every option. I tested one hosted decision model, Jev, ten...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-11746v1": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-11746v1",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-11746v1",
+      "name": "PreReviewBench: Benchmarking LLMs for Editorial Desk Screening in Scholarly Publishing",
+      "type": "news",
+      "summary": "arXiv:2612.11746v1 Announce Type: cross Abstract: Before any reviewer is assigned, a journal editor decides whether a manuscript merits external review. Yet this routine desk screening has no bench...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-11747v1": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-11747v1",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-11747v1",
+      "name": "IMPACT: Measuring Conditional Workflow Responses to Single-Span Model Substitution in Stateful LLM Agents",
+      "type": "news",
+      "summary": "arXiv:2612.11747v1 Announce Type: cross Abstract: Selectively replacing individual language-model invocations with smaller models can reduce inference cost in LLM agents. Yet an agent call is not a...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-11748v1": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-11748v1",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-11748v1",
+      "name": "A Comparative Analysis of Few-Shot Learning Models for Text-Based Diagnosis of Crop Pests and Diseases in Ghana",
+      "type": "news",
+      "summary": "arXiv:2612.11748v1 Announce Type: cross Abstract: The scarcity of agricultural extension officers and labelled data in Ghana necessitates innovative solutions for crop disease management. This pape...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-11754v1": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-11754v1",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-11754v1",
+      "name": "Overlap-Aware Soft-InfoNCE for Fine-Grained Emotion Classification",
+      "type": "news",
+      "summary": "arXiv:2612.11754v1 Announce Type: cross Abstract: Fine-grained emotion classification (FEC), the task of distinguishing subtle distinctions among emotion categories, poses a challenging problem. Pr...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-11756v1": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-11756v1",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-11756v1",
+      "name": "NL2FullStack: Evaluating Data Modeling and Full-Stack Application Generation from Natural Language",
+      "type": "news",
+      "summary": "arXiv:2612.11756v1 Announce Type: cross Abstract: Coding agents can now build database-backed applications from written specifications. Existing benchmarks, however, grade either user-visible workf...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-11759v1": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-11759v1",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-11759v1",
+      "name": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
+      "type": "news",
+      "summary": "arXiv:2612.11759v1 Announce Type: new Abstract: Deploying Large Language Models in automated medical screening and recommendation systems requires balanc- ing clinical precision with empathetic, pa...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-11761v1": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-11761v1",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-11761v1",
+      "name": "Outperforming Imperfect Demonstrator: Investigating Preference Integration in Adversarial Imitation Learning",
+      "type": "news",
+      "summary": "arXiv:2612.11761v1 Announce Type: cross Abstract: Demonstrations and preferences offer complementary forms of supervision in settings where environmental rewards are sparse or unavailable. Demonstr...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-11762v1": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-11762v1",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-11762v1",
+      "name": "Accelerating Streaming Data for AI with an Intelligent Memory Fabric",
+      "type": "news",
+      "summary": "arXiv:2612.11762v1 Announce Type: cross Abstract: Modern streaming AI systems used for live operation are often constrained at the data ingestion layer even before arriving at the inference layer w...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-11765v1": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-11765v1",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-11765v1",
+      "name": "Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes",
+      "type": "news",
+      "summary": "arXiv:2612.11765v1 Announce Type: new Abstract: We report an exploratory study of a locally hosted LLM agent (qwen3-6-35b-lm-studio) asked to rewrite a nine-state FSM to close post-route setup timi...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-11766v1": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-11766v1",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-11766v1",
+      "name": "Graph-Grounded Multimodal Agent for Trustworthy Power-Line Operations and Maintenance",
+      "type": "news",
+      "summary": "arXiv:2612.11766v1 Announce Type: new Abstract: Trustworthy operations and maintenance (O&amp;M) decision support for power transmission infrastructure requires more than detecting faults in UAV im...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-11767v1": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-11767v1",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-11767v1",
+      "name": "Testing What Agents Do: An Open Checklist of 110 Test Designs and an Offline, Deterministic Runner for Tool-Using LLM Agents",
+      "type": "news",
+      "summary": "arXiv:2612.11767v1 Announce Type: cross Abstract: Testing the replies of tool-using LLM agents is not enough. An agent may say it refused a request yet still send the email, or report success while...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-11771v1": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-11771v1",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-11771v1",
+      "name": "Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking",
+      "type": "news",
+      "summary": "arXiv:2612.11771v1 Announce Type: new Abstract: IC3 often gets stuck at one frame. We present CLAD (Checker Locates, Agent Decomposes), in which IC3 locates the proof gap where it gets stuck. An LL...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-11776v1": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-11776v1",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-11776v1",
+      "name": "Just Add Noise: Renoise-Denoise is a Universal Primitive for Generative Control",
+      "type": "news",
+      "summary": "arXiv:2612.11776v1 Announce Type: cross Abstract: Pretrained diffusion and flow models typically generate every sample from noise, even when an existing one already satisfies much of a new conditio...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-11777v1": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-11777v1",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-11777v1",
+      "name": "Partial backpropagation for efficient neural network training and adaptation",
+      "type": "news",
+      "summary": "arXiv:2612.11777v1 Announce Type: cross Abstract: Omitting gradients from early network layers can reduce computation, but the resulting time savings depend on how omitted updates affect learning....",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-11778v1": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-11778v1",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-11778v1",
+      "name": "A Large-Scale Characterization of Human-Driven Agentic Workloads",
+      "type": "news",
+      "summary": "arXiv:2612.11778v1 Announce Type: cross Abstract: Coding agents are becoming a rapidly growing source of LLM inference traffic, yet their workload characteristics remain poorly understood. Existing...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-11783v1": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-11783v1",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-11783v1",
+      "name": "A Multi-modal Framework for Analyzing Factors of Advertisement Liking and Prediction of Purchase Intent Through Emotionomics",
+      "type": "news",
+      "summary": "arXiv:2612.11783v1 Announce Type: cross Abstract: Strategy of marketing has become a new challenge in the modern world. As global markets evolve, consumer preferences are also changing; therefore,...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-11784v1": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-11784v1",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-11784v1",
+      "name": "Interpretable Specifications for Sequential Refinement of LLM Output",
+      "type": "news",
+      "summary": "arXiv:2612.11784v1 Announce Type: cross Abstract: Cross-lingual deployment of large language models requires adapting task instructions across languages, potentially inducing instruction interpreta...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-11785v1": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-11785v1",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-11785v1",
+      "name": "fihrIA-ASR: State-of-the-Art Speech Recognition and Semantic Evaluation for Moroccan Darija",
+      "type": "news",
+      "summary": "arXiv:2612.11785v1 Announce Type: cross Abstract: Speech-language models now rival human transcription accuracy on standardized, high-resource languages, yet they remain brittle on the unstandardiz...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-11786v1": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-11786v1",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-11786v1",
+      "name": "Breadth or Depth? Toward Adaptive Search in Reflective Prompt Optimization",
+      "type": "news",
+      "summary": "arXiv:2612.11786v1 Announce Type: cross Abstract: Reflective prompt optimizers combine three potential sources of improvement: generating many feedback-guided prompt candidates, carrying feedback i...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-11787v1": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-11787v1",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-11787v1",
+      "name": "Governed Autonomous Nanoindentation on a Commercial Instrument with Large Language Model Agents",
+      "type": "news",
+      "summary": "arXiv:2612.11787v1 Announce Type: cross Abstract: Self-driving laboratories are transforming chemistry and materials synthesis, yet mechanical testing, which tells whether a candidate material is w...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-11788v1": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-11788v1",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-11788v1",
+      "name": "Not Every Workflow Helps: Discover, Verify, and Assemble Workflows for Agentic RAG",
+      "type": "news",
+      "summary": "arXiv:2612.11788v1 Announce Type: cross Abstract: Agentic retrieval-augmented generation (RAG) uses workflows to retrieve and process evidence. However, training RAG policies is computationally exp...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-11789v1": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-11789v1",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-11789v1",
+      "name": "APPv2: Adaptive Patch Tokenization for Joint Operator Learning of Ship Flow and Hull Pressure",
+      "type": "news",
+      "summary": "arXiv:2612.11789v1 Announce Type: cross Abstract: Iterative ship hydrodynamic design requires simultaneous evaluation of free-surface flows and hull surface pressures, yet the high computational co...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-11792v1": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-11792v1",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-11792v1",
+      "name": "Seeing Is Not Using: Revisiting Visually Grounded Reasoning in Multimodal Reasoning Models",
+      "type": "news",
+      "summary": "arXiv:2612.11792v1 Announce Type: cross Abstract: Visually grounded reasoning writes the coordinates of the image regions it refers to into the reasoning chain, with the expectation that reasoning...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-11808v1": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-11808v1",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-11808v1",
+      "name": "ECO: Evidence-Centric Optimization for Robust Reasoning under Joint Audio-Visual Corruption",
+      "type": "news",
+      "summary": "arXiv:2612.11808v1 Announce Type: cross Abstract: Audio-visual large language models remain vulnerable when audio and video are jointly corrupted. We find that these failures lie less in the model'...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-11818v1": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-11818v1",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-11818v1",
+      "name": "Active Speaker Detection in Crowded Collaborative Classroom Environments",
+      "type": "news",
+      "summary": "arXiv:2612.11818v1 Announce Type: cross Abstract: Active speaker detection (ASD) is extremely challenging in real-life collaborative classroom environments. In collaborative classroom environments,...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-11820v1": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-11820v1",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-11820v1",
+      "name": "Learning When to Release, Revise, or Escalate Language Model Decisions with CRDO-AC Architecture",
+      "type": "news",
+      "summary": "arXiv:2612.11820v1 Announce Type: new Abstract: When a large language model proposes any action, a supervisor can decide either to release its current intention, request a revision, or escalate the...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-11823v1": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-11823v1",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-11823v1",
+      "name": "BC100-MultiSet: A Dataset and Multi-Task Framework for H&amp;E-based Breast Cancer Biomarker Prediction with Nuclear Maps for Morphological Interpretation",
+      "type": "news",
+      "summary": "arXiv:2612.11823v1 Announce Type: cross Abstract: ER, PR, HER2, and Ki-67 are routinely assessed in breast cancer diagnosis. AI models can predict their status from H&amp;E sections, but without sh...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-11826v1": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-11826v1",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-11826v1",
+      "name": "Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails",
+      "type": "news",
+      "summary": "arXiv:2612.11826v1 Announce Type: new Abstract: Autoregressive LLMs and Chain-of-Thought (CoT) reasoning models (o1, o3, DeepSeek-R1) are widely deployed in agentic AI and Model Context Protocol (M...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-11831v1": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-11831v1",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-11831v1",
+      "name": "Beyond Scalar Fitness: Counterfactual Feedback for LLM-Driven Automated Heuristic Design",
+      "type": "news",
+      "summary": "arXiv:2612.11831v1 Announce Type: cross Abstract: Large language model-driven automated heuristic design (LLM-AHD) discovers executable heuristics for combinatorial optimization directly in program...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-11833v1": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-11833v1",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-11833v1",
+      "name": "Distillation, Organizational Weakness, and the Lag of Chinese AI Developers: ByteDance as a Case Study",
+      "type": "news",
+      "summary": "arXiv:2612.11833v1 Announce Type: cross Abstract: Between February and September 2026, US AI companies and government agencies accused eight Chinese AI developers of distillation -- which is the tr...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-11837v1": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-11837v1",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-11837v1",
+      "name": "Architectural Verifiability in Agent-to-Agent Systems: Design and Evaluation of FORMA",
+      "type": "news",
+      "summary": "arXiv:2612.11837v1 Announce Type: cross Abstract: Software agents can delegate and perform tasks on behalf of users or organisations. Architecting these collaborations requires decisions about what...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-11838v1": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-11838v1",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-11838v1",
+      "name": "Right Tool, Wrong Task: Stopping Malicious Agent Skills Before They Act",
+      "type": "news",
+      "summary": "arXiv:2612.11838v1 Announce Type: cross Abstract: Third-party agent skills bundle natural-language instructions with executable code, dependencies, tool declarations, and access to persistent state...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-11839v1": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-11839v1",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-11839v1",
+      "name": "When Better AI Negotiators Make Worse Markets",
+      "type": "news",
+      "summary": "arXiv:2612.11839v1 Announce Type: cross Abstract: As AI agents become capable enough to take over economically meaningful decisions, some of the central challenges of delegation will be economic ra...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-11848v1": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-11848v1",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-11848v1",
+      "name": "Learning Stochastic Treatment Effects under Incremental Propensity Score Intervention",
+      "type": "news",
+      "summary": "arXiv:2612.11848v1 Announce Type: cross Abstract: Stochastic interventions provide a flexible framework for causal effect estimation when deterministic treatment assignment is infeasible or scienti...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-11849v1": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-11849v1",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-11849v1",
+      "name": "Text2Flowsheet: Generating DWSIM-Ready Flowsheets from Natural Language Descriptions",
+      "type": "news",
+      "summary": "arXiv:2612.11849v1 Announce Type: cross Abstract: Transforming natural language process descriptions into process flow diagrams (PFDs) can streamline engineering workflows, reduce design errors, an...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-11850v1": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-11850v1",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-11850v1",
+      "name": "Where the Tokens Go: Decision Models and Harness Optimizations in a Production Coding Agent",
+      "type": "news",
+      "summary": "arXiv:2612.11850v1 Announce Type: cross Abstract: Coding agents are billed per token, and most of those tokens are chosen not by the model but by the harness around it. Yet little is documented abo...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-11854v1": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-11854v1",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-11854v1",
+      "name": "When the Loop Closes: Diagnosing and Repairing RLVR for Small Tool-Use Agents",
+      "type": "news",
+      "summary": "arXiv:2612.11854v1 Announce Type: cross Abstract: Single-turn reinforcement learning with verifiable rewards (RLVR) is the default recipe for post-training small tool-use agents after supervised fi...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-11856v1": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-11856v1",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-11856v1",
+      "name": "Constitutional Multi-Order Recursive Self-Improvement: Anytime-Valid Statistical Gating and Sandboxed Meta-Optimization",
+      "type": "news",
+      "summary": "arXiv:2612.11856v1 Announce Type: new Abstract: Self-improving agent architectures modify their own prompts, search policies, or source code to raise task performance across iterations. Without an...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-11863v1": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-11863v1",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-11863v1",
+      "name": "Attention Dynamics and Context Spectroscopy Theory for Dataset Characterization with Specialized LLM Probes",
+      "type": "news",
+      "summary": "arXiv:2612.11863v1 Announce Type: cross Abstract: We develop Attention Dynamics and Context Spectroscopy (ADCS), a quantitative theoretical framework that establishes contextual relationships among...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-11870v1": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-11870v1",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-11870v1",
+      "name": "Can Large Language Models Pilot UAVs? A Capability-Boundary Study",
+      "type": "news",
+      "summary": "arXiv:2612.11870v1 Announce Type: new Abstract: Generalist language models are increasingly proposed as controllers for embodied agents, but their ability to pilot unmanned aerial vehicles (UAVs) o...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-11871v1": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-11871v1",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-11871v1",
+      "name": "Central Limit Theorem and Gaussian Fluctuations for Mean-Field Transformer Dynamics",
+      "type": "news",
+      "summary": "arXiv:2612.11871v1 Announce Type: cross Abstract: We study Gaussian fluctuations around the mean-field limit of self-attention dynamics obtained by interpreting token representations as an interact...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-11873v1": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-11873v1",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-11873v1",
+      "name": "A Survey of Expectation-Maximization Methods for Policy Optimization in Deep Reinforcement Learning",
+      "type": "news",
+      "summary": "arXiv:2612.11873v1 Announce Type: cross Abstract: Policy optimization is a central problem in reinforcement learning (RL) for which many approaches have been developed to address convergence, stabi...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "arxiv-cs-ai-oai-arxiv-org-2612-11878v1": {
+      "slug": "arxiv-cs-ai-oai-arxiv-org-2612-11878v1",
+      "typedId": "news/arxiv-cs-ai-oai-arxiv-org-2612-11878v1",
+      "name": "PRQ: Vector Quantization with Pseudo-Random Implicit Codebooks",
+      "type": "news",
+      "summary": "arXiv:2612.11878v1 Announce Type: cross Abstract: Large language models are often bottlenecked by memory bandwidth and storage, motivating ultra-low-bit parameter compression. Existing vector quant...",
+      "tags": [
+        "news",
+        "arxiv-cs-ai"
+      ]
+    },
+    "huggingface-blog-https-huggingface-co-blog-recall-eval": {
+      "slug": "huggingface-blog-https-huggingface-co-blog-recall-eval",
+      "typedId": "news/huggingface-blog-https-huggingface-co-blog-recall-eval",
+      "name": "Can Your Agent&apos;s Memory Find the Answer? Introducing recall-eval",
+      "type": "news",
+      "summary": "Can Your Agent&apos;s Memory Find the Answer? Introducing recall-eval",
+      "tags": [
+        "news",
+        "huggingface-blog"
+      ]
+    },
+    "mit-news-ai-https-news-mit-edu-2026-better-way-to-identify-unknown-molecules-1209": {
+      "slug": "mit-news-ai-https-news-mit-edu-2026-better-way-to-identify-unknown-molecules-1209",
+      "typedId": "news/mit-news-ai-https-news-mit-edu-2026-better-way-to-identify-unknown-molecules-1209",
+      "name": "A better way to identify unknown molecules",
+      "type": "news",
+      "summary": "The “ICEBERG” deep-learning model could accelerate drug discovery, improve disease diagnoses, or enhance pollution monitoring.",
+      "tags": [
+        "news",
+        "mit-news-ai"
+      ]
+    },
+    "mit-news-ai-https-news-mit-edu-2026-data-centers-can-produce-pollution-detectable-from-space-1208": {
+      "slug": "mit-news-ai-https-news-mit-edu-2026-data-centers-can-produce-pollution-detectable-from-space-1208",
+      "typedId": "news/mit-news-ai-https-news-mit-edu-2026-data-centers-can-produce-pollution-detectable-from-space-1208",
+      "name": "Data centers can produce pollution that is detectable from space, MIT study finds",
+      "type": "news",
+      "summary": "Engineers used satellite observations to show a significant spike in nitrogen oxide emissions from a major data center in the U.S.",
+      "tags": [
+        "news",
+        "mit-news-ai"
+      ]
+    },
+    "mit-news-ai-https-news-mit-edu-2026-designing-deep-learning-models-require-less-memory-power-when-deployed-1209": {
+      "slug": "mit-news-ai-https-news-mit-edu-2026-designing-deep-learning-models-require-less-memory-power-when-deployed-1209",
+      "typedId": "news/mit-news-ai-https-news-mit-edu-2026-designing-deep-learning-models-require-less-memory-power-when-deployed-1209",
+      "name": "Designing deep-learning models that require less memory and power when deployed",
+      "type": "news",
+      "summary": "With a new technique, engineers could reduce the amount of time, money, and electricity required for AI training while developing models most suitable for their intended tasks.",
+      "tags": [
+        "news",
+        "mit-news-ai"
+      ]
+    },
+    "mit-news-ai-https-news-mit-edu-2026-mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209": {
+      "slug": "mit-news-ai-https-news-mit-edu-2026-mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209",
+      "typedId": "news/mit-news-ai-https-news-mit-edu-2026-mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209",
+      "name": "MIT to site a Google quantum computer at its new Quantum Systems Laboratory",
+      "type": "news",
+      "summary": "The quantum computing system will enable researchers to work with on-premises hardware to explore the full transformative potential of quantum science and engineering.",
+      "tags": [
+        "news",
+        "mit-news-ai"
+      ]
+    },
+    "google-ai-blog-https-blog-google-products-and-platforms-products-search-nano-banana-3-search": {
+      "slug": "google-ai-blog-https-blog-google-products-and-platforms-products-search-nano-banana-3-search",
+      "typedId": "news/google-ai-blog-https-blog-google-products-and-platforms-products-search-nano-banana-3-search",
+      "name": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "type": "news",
+      "summary": "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-600x600.format-webp.webp\"&gt;Create and edit images in Google Search with Nano Banana 3....",
+      "tags": [
+        "news",
+        "google-ai-blog"
+      ]
+    },
+    "google-ai-blog-https-blog-google-products-marketingplatform-analytics-end-of-year-analytics": {
+      "slug": "google-ai-blog-https-blog-google-products-marketingplatform-analytics-end-of-year-analytics",
+      "typedId": "news/google-ai-blog-https-blog-google-products-marketingplatform-analytics-end-of-year-analytics",
+      "name": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "type": "news",
+      "summary": "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analy.max-600x600.format-webp.webp\"&gt;Review your 2026 results with Ask Advisor in Google Ana...",
+      "tags": [
+        "news",
+        "google-ai-blog"
+      ]
+    },
+    "huggingface-blog-https-huggingface-co-blog-allenai-specter3": {
+      "slug": "huggingface-blog-https-huggingface-co-blog-allenai-specter3",
+      "typedId": "news/huggingface-blog-https-huggingface-co-blog-allenai-specter3",
+      "name": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "type": "news",
+      "summary": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "tags": [
+        "news",
+        "huggingface-blog"
       ]
     },
     "huggingface-blog-https-huggingface-co-blog-ssh-post-quantum": {
@@ -405,6 +2803,50 @@
       "tags": [
         "news",
         "huggingface-blog"
+      ]
+    },
+    "mit-news-ai-https-news-mit-edu-2026-mit-hosts-first-annual-gathering-leinweber-physics-postdoctoral-fellows-1208": {
+      "slug": "mit-news-ai-https-news-mit-edu-2026-mit-hosts-first-annual-gathering-leinweber-physics-postdoctoral-fellows-1208",
+      "typedId": "news/mit-news-ai-https-news-mit-edu-2026-mit-hosts-first-annual-gathering-leinweber-physics-postdoctoral-fellows-1208",
+      "name": "MIT hosts first annual gathering of Leinweber Physics Postdoctoral Fellows to discuss the future of physics",
+      "type": "news",
+      "summary": "The MIT Center for Theoretical Physics - A Leinweber Institute invited fellows from all nine Leinweber institutes and forums around the nation.",
+      "tags": [
+        "news",
+        "mit-news-ai"
+      ]
+    },
+    "openai-blog-https-openai-com-business-customer-stories-perplexity-builds-and-secures-codex": {
+      "slug": "openai-blog-https-openai-com-business-customer-stories-perplexity-builds-and-secures-codex",
+      "typedId": "news/openai-blog-https-openai-com-business-customer-stories-perplexity-builds-and-secures-codex",
+      "name": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "type": "news",
+      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+      "tags": [
+        "news",
+        "openai-blog"
+      ]
+    },
+    "openai-blog-https-openai-com-index-millennium-expands-openai-access": {
+      "slug": "openai-blog-https-openai-com-index-millennium-expands-openai-access",
+      "typedId": "news/openai-blog-https-openai-com-index-millennium-expands-openai-access",
+      "name": "Millennium expands access to OpenAI models and expertise",
+      "type": "news",
+      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "tags": [
+        "news",
+        "openai-blog"
+      ]
+    },
+    "openai-blog-https-openai-com-index-vulnerability-response-with-ai": {
+      "slug": "openai-blog-https-openai-com-index-vulnerability-response-with-ai",
+      "typedId": "news/openai-blog-https-openai-com-index-vulnerability-response-with-ai",
+      "name": "Scaling a coordinated response to critical vulnerabilities",
+      "type": "news",
+      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "tags": [
+        "news",
+        "openai-blog"
       ]
     },
     "google-ai-blog-https-blog-google-innovation-and-ai-technology-developers-tools-kaggle-ai-evaluation-intensive-course-january-2027": {
@@ -526,17 +2968,6 @@
       "tags": [
         "news",
         "google-ai-blog"
-      ]
-    },
-    "huggingface-blog-https-huggingface-co-blog-allenai-molmo3": {
-      "slug": "huggingface-blog-https-huggingface-co-blog-allenai-molmo3",
-      "typedId": "news/huggingface-blog-https-huggingface-co-blog-allenai-molmo3",
-      "name": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "type": "news",
-      "summary": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "tags": [
-        "news",
-        "huggingface-blog"
       ]
     },
     "huggingface-blog-https-huggingface-co-blog-qvac-visionpsy2-blog": {
@@ -1925,28 +4356,6 @@
         "openai-blog"
       ]
     },
-    "google-ai-blog-https-blog-google-company-news-inside-google-company-announcements-adobe-google-partnership-integration": {
-      "slug": "google-ai-blog-https-blog-google-company-news-inside-google-company-announcements-adobe-google-partnership-integration",
-      "typedId": "news/google-ai-blog-https-blog-google-company-news-inside-google-company-announcements-adobe-google-partnership-integration",
-      "name": "We’re bringing Adobe’s creative and productivity tools closer to your everyday Google apps.",
-      "type": "news",
-      "summary": "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Adobe_snippet_hero.max-600x600.format-webp.webp\"&gt;Google and Adobe are integrating creative and productivity tools. Ed...",
-      "tags": [
-        "news",
-        "google-ai-blog"
-      ]
-    },
-    "google-ai-blog-https-blog-google-innovation-and-ai-infrastructure-and-cloud-google-cloud-gemini-for-healthcare": {
-      "slug": "google-ai-blog-https-blog-google-innovation-and-ai-infrastructure-and-cloud-google-cloud-gemini-for-healthcare",
-      "typedId": "news/google-ai-blog-https-blog-google-innovation-and-ai-infrastructure-and-cloud-google-cloud-gemini-for-healthcare",
-      "name": "Google Cloud launches Gemini for healthcare.",
-      "type": "news",
-      "summary": "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/social_share_NWQpgus.max-600x600.format-webp.webp\"&gt;Google Cloud launches Gemini for healthcare to unify clinical data...",
-      "tags": [
-        "news",
-        "google-ai-blog"
-      ]
-    },
     "google-ai-blog-https-blog-google-products-and-platforms-platforms-android-gemini-intelligence-november-features-devices": {
       "slug": "google-ai-blog-https-blog-google-products-and-platforms-platforms-android-gemini-intelligence-november-features-devices",
       "typedId": "news/google-ai-blog-https-blog-google-products-and-platforms-platforms-android-gemini-intelligence-november-features-devices",
@@ -2052,94 +4461,6 @@
       "name": "Singapore Airlines elevates travel & work with OpenAI technology",
       "type": "news",
       "summary": "Discover how Singapore Airlines uses OpenAI models and API to enhance customer support, travel discovery, and employee productivity, doubling CSAT for its Kris chatbot.",
-      "tags": [
-        "news",
-        "openai-blog"
-      ]
-    },
-    "huggingface-blog-https-huggingface-co-blog-amazon-higher-order-pruning-experts": {
-      "slug": "huggingface-blog-https-huggingface-co-blog-amazon-higher-order-pruning-experts",
-      "typedId": "news/huggingface-blog-https-huggingface-co-blog-amazon-higher-order-pruning-experts",
-      "name": "Your Experts Have Partners. There&apos;s HOPE for Keeping Them Together",
-      "type": "news",
-      "summary": "Your Experts Have Partners. There&apos;s HOPE for Keeping Them Together",
-      "tags": [
-        "news",
-        "huggingface-blog"
-      ]
-    },
-    "mit-news-ai-https-news-mit-edu-2026-ai-assisted-learning-platform-helps-robots-reason-beyond-literal-commands-1109": {
-      "slug": "mit-news-ai-https-news-mit-edu-2026-ai-assisted-learning-platform-helps-robots-reason-beyond-literal-commands-1109",
-      "typedId": "news/mit-news-ai-https-news-mit-edu-2026-ai-assisted-learning-platform-helps-robots-reason-beyond-literal-commands-1109",
-      "name": "AI-assisted learning platform helps robots reason beyond literal commands",
-      "type": "news",
-      "summary": "The new approach, known as FLEX, could lead to more intuitive, interactive household and assistive robots.",
-      "tags": [
-        "news",
-        "mit-news-ai"
-      ]
-    },
-    "mit-news-ai-https-news-mit-edu-2026-single-ai-model-simulates-many-substances-behavior-1109": {
-      "slug": "mit-news-ai-https-news-mit-edu-2026-single-ai-model-simulates-many-substances-behavior-1109",
-      "typedId": "news/mit-news-ai-https-news-mit-edu-2026-single-ai-model-simulates-many-substances-behavior-1109",
-      "name": "A single AI model simulates the behavior of many substances, from sliding sand to folding proteins",
-      "type": "news",
-      "summary": "By learning how matter moves, the WorldParticle system could assist with developing soft robots, medicines, and more.",
-      "tags": [
-        "news",
-        "mit-news-ai"
-      ]
-    },
-    "openai-blog-https-openai-com-ads-customers-vistaprint": {
-      "slug": "openai-blog-https-openai-com-ads-customers-vistaprint",
-      "typedId": "news/openai-blog-https-openai-com-ads-customers-vistaprint",
-      "name": "How VistaPrint helps small businesses get the word out",
-      "type": "news",
-      "summary": "Small business owners preparing for a launch or an event often know what they want to accomplish before they know what to print. VistaPrint uses ChatGPT Ads to show how products like signs and bran...",
-      "tags": [
-        "news",
-        "openai-blog"
-      ]
-    },
-    "openai-blog-https-openai-com-index-chatgpt-enterprise-aws-marketplace": {
-      "slug": "openai-blog-https-openai-com-index-chatgpt-enterprise-aws-marketplace",
-      "typedId": "news/openai-blog-https-openai-com-index-chatgpt-enterprise-aws-marketplace",
-      "name": "ChatGPT Enterprise now available in AWS Marketplace",
-      "type": "news",
-      "summary": "ChatGPT Enterprise is now available through AWS Marketplace, helping organizations simplify procurement through existing AWS purchasing and billing relationships.",
-      "tags": [
-        "news",
-        "openai-blog"
-      ]
-    },
-    "openai-blog-https-openai-com-index-coderabbit-codex-daybreak": {
-      "slug": "openai-blog-https-openai-com-index-coderabbit-codex-daybreak",
-      "typedId": "news/openai-blog-https-openai-com-index-coderabbit-codex-daybreak",
-      "name": "CodeRabbit scales agentic software development and ships 20x more",
-      "type": "news",
-      "summary": "CodeRabbit uses OpenAI models to govern and trust AI-generated code and Codex to ship 20 times more software with the same engineering team.",
-      "tags": [
-        "news",
-        "openai-blog"
-      ]
-    },
-    "openai-blog-https-openai-com-index-control-room": {
-      "slug": "openai-blog-https-openai-com-index-control-room",
-      "typedId": "news/openai-blog-https-openai-com-index-control-room",
-      "name": "Control Room: A central system to track and stop model workloads across our research infrastructure",
-      "type": "news",
-      "summary": "Learn how OpenAI’s Control Room tracks model workloads across our research infrastructure and can rapidly stop them when safety or security concerns arise.",
-      "tags": [
-        "news",
-        "openai-blog"
-      ]
-    },
-    "openai-blog-https-openai-com-index-kuken": {
-      "slug": "openai-blog-https-openai-com-index-kuken",
-      "typedId": "news/openai-blog-https-openai-com-index-kuken",
-      "name": "Kuken Industries searches 70 years of drawings in minutes",
-      "type": "news",
-      "summary": "Kuken Industries uses the OpenAI API to search 70 years of cooling tower drawings. Engineers can find the drawing for a repair in 4.5 minutes, down from nearly an hour.",
       "tags": [
         "news",
         "openai-blog"

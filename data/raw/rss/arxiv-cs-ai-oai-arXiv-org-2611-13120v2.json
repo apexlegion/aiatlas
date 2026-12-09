@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2611.13120v2",
+  "fetchedAt": "2026-12-09T14:36:55.860Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2611.13120v2",
+    "title": "Revisiting JiT: Denoising Correction and Late-Stage Pixel Refinement",
+    "link": "https://arxiv.org/abs/2611.13120",
+    "description": "arXiv:2611.13120v2 Announce Type: replace-cross Abstract: Recent work on latent-free diffusion transformers has demonstrated the feasibility of training high-resolution image generators without a latent VAE. This avoids compression artifacts from the VAE and simplifies the training pipeline. In particular, JiT showed that even a standard transformer can be trained to generate images when the objective is to predict the final image ($x$-prediction). Even though JiT unlocks training efficiency comparable to that of latent models, it still suffers from reduced image quality and noise in the image. In this work, we revisit JiT to understand what causes these issues. We provide a correction for the sampling algorithm, where timestep clamping in the velocity conversion during sampling causes noisy generations. Without the timestep clamp, the obtained FID's are signficantly worse. For pretrained JiT-H/16, our unclamped reproduction gives an FID of 2.34, compared with the published clamped result of 1.86. We show that jointly fine-tuning the pretrained backbone and a convolutional pixel head significantly improves unclamped image quality across different model sizes, obtaining an FID of 1.78 on ImageNet at $256\\times256$ without using additional losses. We also show that the convolutional head is only needed in the later denoising stages, reducing computation without image quality loss.",
+    "publishedAt": "2026-12-09",
+    "author": "Denis Lukovnikov, Andreas M\\\"uller, Asja Fischer",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2610.14356v2",
+  "fetchedAt": "2026-12-09T14:36:55.860Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2610.14356v2",
+    "title": "Actionable Meta-Requirements for AI Robustness Auditing",
+    "link": "https://arxiv.org/abs/2610.14356",
+    "description": "arXiv:2610.14356v2 Announce Type: replace Abstract: AI-enabled systems must remain dependable under changing conditions (e.g., input perturbations, distribution shifts, or changes in external dependencies). Robustness auditing therefore assesses whether available evidence supports a defined robustness conclusion. However, the requirements for designing AI robustness auditing frameworks remain unconsolidated. We address this gap through meta-requirements: higher-order requirements specifying what a class of auditing frameworks should support. Following design science research, we derive the initial set from the literature and validate and refine it with practitioners. Our systematic literature review retained 74 of 2,890 records and derived 43 meta-requirements across 16 categories. We evaluated them with 128 practitioners, obtaining 5,504 ratings and 586 substantive comments. Overall, 81.20% of ratings indicated agreement or strong agreement, and 41 of the 43 meta-requirements were classified as strongly supported. Practitioner feedback refined the requirements and identified an additional requirement concerning external components and supply chain dependencies. The final set comprises 44 meta-requirements across 16 categories, of which 43 received quantitative validation. Forty address audit concerns that also arise in software systems without AI components; four are specific to AI-enabled systems because they depend on learning from data. These meta-requirements can help organisations implement AI robustness auditing frameworks and assess existing ones for completeness.",
+    "publishedAt": "2026-12-09",
+    "author": "Joshua Owotogbe, Roya Nasiri, Indika Kumara, Damian Andrew Tamburri, Willem-Jan van den Heuvel",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

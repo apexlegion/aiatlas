@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2509.09151v3",
+  "fetchedAt": "2026-12-09T14:36:55.860Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2509.09151v3",
+    "title": "A Dataset-Centric Survey of Video Understanding: Benchmark Characteristics, Architectural Evolution, and Future Directions",
+    "link": "https://arxiv.org/abs/2509.09151",
+    "description": "arXiv:2509.09151v3 Announce Type: replace-cross Abstract: Video understanding has evolved rapidly over the past two decades, accompanied by increasingly diverse benchmarks, advances in learning paradigms, and the development of more powerful model architectures. Existing surveys typically organize the literature by tasks, benchmark datasets, or architectural families, providing comprehensive overviews of methods but offering limited insight into how benchmark characteristics influence the evolution of video understanding systems. This survey presents a dataset-centric perspective that systematically examines the relationships between benchmark characteristics, learning requirements, representational biases, and architectural development. We organize representative datasets according to key structural properties, including motion complexity, temporal span, compositional structure, relational interactions, and multimodal richness, and analyze how these properties are associated with the emergence of major architectural paradigms, ranging from two-stream networks and three-dimensional convolutional neural networks to transformers, graph-based methods, and multimodal foundation models. Beyond summarizing existing literature, we synthesize recurring design principles, discuss the strengths and limitations of current datasets and models, and highlight how benchmark evolution has been closely associated with representation learning and model design across diverse video understanding tasks. We further identify open research challenges and provide practical guidance for dataset construction, model selection, and the development of next-generation video understanding systems. By integrating benchmark analysis, architectural evolution, and future research directions within a unified framework, this survey offers a comprehensive reference for researchers and practitioners working on video understanding.",
+    "publishedAt": "2026-12-09",
+    "author": "Lei Wang, Syuan-Hao Li, Piotr Koniusz, Yongsheng Gao",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

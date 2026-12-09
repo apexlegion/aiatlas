@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2606.30625v2",
+  "fetchedAt": "2026-12-09T14:36:55.860Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2606.30625v2",
+    "title": "Optimization Dynamics Imprint Semantic Specificity in Contrastive Embedding Norms",
+    "link": "https://arxiv.org/abs/2606.30625",
+    "description": "arXiv:2606.30625v2 Announce Type: replace-cross Abstract: In both training and inference, output vectors of contrastive embedding models are typically compared by cosine similarity, effectively ignoring their magnitudes. Yet empirical studies reveal that these \"discarded\" norms correlate with properties such as concept specificity and uncertainty. In this work, we develop a theoretical framework to explain this phenomenon through optimization dynamics. We derive an analytic formula relating equilibrium embedding norms to the variability and radial drift of training updates, which explains how concepts with different semantic properties can behave differently during training and thereby acquire different embedding norms. We also show that these norms can serve as \"free\" calibration signals to improve retrieval in specific models and tasks without retraining. Source code will be released at `https://github.com/su-z/optimization-dynamics-imprint-semantic-specificity.git`.",
+    "publishedAt": "2026-12-09",
+    "author": "Ziwei Su, Junyu Ren, Victor Veitch",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

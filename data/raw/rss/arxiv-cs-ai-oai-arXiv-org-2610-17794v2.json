@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2610.17794v2",
+  "fetchedAt": "2026-12-09T14:36:55.860Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2610.17794v2",
+    "title": "GIFT-Eval-CTX: A Benchmark For Contextual Forecasting Model Evaluation",
+    "link": "https://arxiv.org/abs/2610.17794",
+    "description": "arXiv:2610.17794v2 Announce Type: replace-cross Abstract: Contextual forecasting seeks to improve time series forecasting by incorporating forward-looking information, such as planned events, external conditions, and expert expectations. However, reliable evaluation remains difficult: existing benchmarks often have limited domain coverage, lack standardized history--future splits, or provide text that is not guaranteed to inform the future. We introduce GIFT-Eval-CTX, a benchmark that isolates whether forecasting methods can translate verified future information into accurate numerical trajectories. Built upon GIFT-Eval, GIFT-Eval-CTX contains 10,000 instances across 20 datasets. Each instance provides structured effects derived from the realized future: Macro effects describe horizon-wide behavior, while Micro effects specify localized changes. These annotations are constructed using an agentic pipeline combining LLM-based discovery and deterministic code validation. In the experiments, we benchmark three forecasting methods: TSFMs, frontier LLMs, and agentic systems. We also conduct an extensive analysis of the contributions of structured effects and agentic systems to performance and identify opportunities for future research.",
+    "publishedAt": "2026-12-09",
+    "author": "Xu Liu, Hanshu Yan, Taha Aksu, Quang Pham, Zhongzheng Qiao, Jun Hao Liew, Silvio Savarese, Doyen Sahoo, Junnan Li",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

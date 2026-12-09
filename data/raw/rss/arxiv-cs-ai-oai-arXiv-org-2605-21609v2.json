@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2605.21609v2",
+  "fetchedAt": "2026-12-09T14:36:55.860Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2605.21609v2",
+    "title": "CR4T: Rewrite-Based Guardrails for Adolescent LLM Safety",
+    "link": "https://arxiv.org/abs/2605.21609",
+    "description": "arXiv:2605.21609v2 Announce Type: replace-cross Abstract: Large language models (LLMs) increasingly mediate information seeking, advice, and emotionally sensitive interactions for adolescents. Yet existing safety mechanisms often emphasize harmful-content suppression and refusal-oriented moderation, offering limited support for constructive guidance tailored to adolescent developmental needs. We frame adolescent-facing LLM safeguarding as a selective response intervention problem that balances risk mitigation, appropriate safety boundaries, and conversational continuity. We propose Critique-and-Revise-for-Teenagers (CR4T), a model-agnostic post-generation framework that combines response-level intervention triggering with developmentally informed, domain-conditioned reconstruction. Across four instruction-tuned LLMs and 2,372 model-prompt instances, targeted CR4T reduced detector-defined problematic responses from 21.33% to 11.55%, recovering 232 of 506 initially flagged outputs (45.85% SRR, versus 39.92% for generic targeted rewriting). Compared with generic targeted rewriting, CR4T yielded fewer detector-defined unsafe, refusal-style, and overall problematic outcomes under the evaluated reconstruction configurations and the primary safety evaluator; an independent LlamaGuard-3-8B check found low unsafe rates for both rewriting methods. These comparisons do not isolate the independent effect of domain-specific rules. Human and expert evaluations provide complementary evidence about constructive guidance while highlighting the importance of appropriate safety boundaries in higher-risk contexts such as self-harm and sexual coercion.",
+    "publishedAt": "2026-12-09",
+    "author": "Heajun An, Qi Zhang, Vedanth Achanta, Jin-Hee Cho",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

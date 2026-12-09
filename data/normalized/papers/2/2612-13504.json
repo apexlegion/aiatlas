@@ -1,0 +1,36 @@
+{
+  "type": "paper",
+  "slug": "2612-13504",
+  "name": "What Memory Do World Models Need?",
+  "summary": "Interactive video world models must preserve a scene's appearance and spatial layout on revisits. This requires earlier visual information, but retaining the growing history is increasingly costly....",
+  "description": "Interactive video world models must preserve a scene's appearance and spatial layout on revisits. This requires earlier visual information, but retaining the growing history is increasingly costly. To reduce this cost, learned memory compression condenses long-range context into compact states but can lose fine detail and spatial consistency. Training-free history selection retains detailed observations, yet may discard information needed on a later revisit. These strategies offer complementary strengths: long-term summarization and detailed observation, respectively. However, combining the...",
+  "tags": [
+    "arxiv",
+    "cs.CV"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv abstract",
+      "href": "https://arxiv.org/abs/2612.13504v1"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-08",
+      "type": "paper",
+      "title": "Published on arXiv",
+      "description": "Listed in category cs.CV.",
+      "href": "https://arxiv.org/abs/2612.13504v1"
+    }
+  ],
+  "authors": [
+    "Mingxuan Cui",
+    "Shihua Zhang",
+    "Haiquan Lu",
+    "Xinchao Wang"
+  ],
+  "paperId": "2612.13504",
+  "category": "cs.CV",
+  "publishedAt": "2026-12-08",
+  "abstract": "Interactive video world models must preserve a scene's appearance and spatial layout on revisits. This requires earlier visual information, but retaining the growing history is increasingly costly. To reduce this cost, learned memory compression condenses long-range context into compact states but can lose fine detail and spatial consistency. Training-free history selection retains detailed observations, yet may discard information needed on a later revisit. These strategies offer complementary strengths: long-term summarization and detailed observation, respectively. However, combining the..."
+}

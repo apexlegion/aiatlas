@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2608.08212v3",
+  "fetchedAt": "2026-12-09T14:36:55.860Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2608.08212v3",
+    "title": "Harmful Content Is Not Enough: Continuation Framing Moderates In-Context Emergent Misalignment",
+    "link": "https://arxiv.org/abs/2608.08212",
+    "description": "arXiv:2608.08212v3 Announce Type: replace Abstract: Showing a language model just a few examples of bad advice can trigger emergent misalignment (EM), causing it to give harmful or extreme answers to completely unrelated everyday questions. Standard few-shot prompts bundle two things together: harmful text and an implicit cue for the assistant to keep behaving the same way. We separate these two factors by keeping the harmful answers fixed in wording and order while changing how they enter the prompt: as few-shot demonstrations, reference documents, prior assistant turns, or tool outputs. Across ten independent context draws on Gemini 3.1 Pro, framing risky financial or extreme-sports advice as demonstrations induces roughly 31% to 32% broad EM, while placing the same text inside reference documents keeps EM below 1%. This gap holds on strictly unrelated questions, across four prompt formats, and on non-harmful false beliefs. Controlled ablations show that neither misaligned text nor a continuation cue triggers broad EM alone; both are needed together. In multi-turn chat histories, message provenance further separates models: Gemini 3.1 Pro follows continuation requests across both assistant turns and tool outputs, while Grok 4.1 follows assistant turns (19.0% to 35.2%) and resists tool outputs (below 2%). Several other frontier and open-weight models show little or no effect. Finally, declaring user-supplied blocks as untrusted reference text in a system prompt drops tested continuation attacks from 40% to 56% down to 0% without hurting factual lookup. Condition-blinded human ratings confirm these findings.",
+    "publishedAt": "2026-12-09",
+    "author": "Peiyang Liu, Xi Wang, Ziqiang Cui, Di Liang, Wei Ye",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

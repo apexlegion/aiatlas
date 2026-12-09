@@ -1,0 +1,36 @@
+{
+  "type": "paper",
+  "slug": "2612-13634",
+  "name": "Noise Schedule Tuning for Flow Matching",
+  "summary": "Flow matching is a major framework for generative modeling in AI, where the goal is to generate new data samples from the same distribution as training data. At a high level, flow matching generate...",
+  "description": "Flow matching is a major framework for generative modeling in AI, where the goal is to generate new data samples from the same distribution as training data. At a high level, flow matching generates data by transforming a Gaussian distribution into the data distribution through an ordinary differential equation (ODE). A key design choice is the noise schedule, which specifies the path of this transformation, and has a significant effect on performance. While there has been a growing body of work recently on how the noise schedule affects the error incurred by the numerical solver of the ODE...",
+  "tags": [
+    "arxiv",
+    "cs.LG"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv abstract",
+      "href": "https://arxiv.org/abs/2612.13634v1"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-08",
+      "type": "paper",
+      "title": "Published on arXiv",
+      "description": "Listed in category cs.LG.",
+      "href": "https://arxiv.org/abs/2612.13634v1"
+    }
+  ],
+  "authors": [
+    "Maria-Florina Balcan",
+    "Nicholas M. Boffi",
+    "Andreas Kalavas",
+    "Weina Wang"
+  ],
+  "paperId": "2612.13634",
+  "category": "cs.LG",
+  "publishedAt": "2026-12-08",
+  "abstract": "Flow matching is a major framework for generative modeling in AI, where the goal is to generate new data samples from the same distribution as training data. At a high level, flow matching generates data by transforming a Gaussian distribution into the data distribution through an ordinary differential equation (ODE). A key design choice is the noise schedule, which specifies the path of this transformation, and has a significant effect on performance. While there has been a growing body of work recently on how the noise schedule affects the error incurred by the numerical solver of the ODE..."
+}

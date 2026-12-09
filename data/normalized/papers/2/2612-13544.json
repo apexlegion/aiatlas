@@ -1,0 +1,35 @@
+{
+  "type": "paper",
+  "slug": "2612-13544",
+  "name": "Recovery, Transfer and Forgetting with On-Policy Distillation",
+  "summary": "On-policy distillation (OPD) is a crucial part of modern language model post-training, allowing practitioners to combine multiple experts into a single model and to train performant small models by...",
+  "description": "On-policy distillation (OPD) is a crucial part of modern language model post-training, allowing practitioners to combine multiple experts into a single model and to train performant small models by distilling from larger teachers. Yet little is known about what a student actually inherits from its teacher with OPD: how much of the teacher's expertise it acquires, how its skills change in domains it is not distilled on, and how both depend on the teacher. We present a rigorous study of OPD in a realistic experimental setting, that tests \\emph{recovery} of the teacher's expertise in the disti...",
+  "tags": [
+    "arxiv",
+    "cs.LG"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv abstract",
+      "href": "https://arxiv.org/abs/2612.13544v1"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-08",
+      "type": "paper",
+      "title": "Published on arXiv",
+      "description": "Listed in category cs.LG.",
+      "href": "https://arxiv.org/abs/2612.13544v1"
+    }
+  ],
+  "authors": [
+    "Ashutosh Adhikari",
+    "Florian Strub",
+    "Tom Hosking"
+  ],
+  "paperId": "2612.13544",
+  "category": "cs.LG",
+  "publishedAt": "2026-12-08",
+  "abstract": "On-policy distillation (OPD) is a crucial part of modern language model post-training, allowing practitioners to combine multiple experts into a single model and to train performant small models by distilling from larger teachers. Yet little is known about what a student actually inherits from its teacher with OPD: how much of the teacher's expertise it acquires, how its skills change in domains it is not distilled on, and how both depend on the teacher. We present a rigorous study of OPD in a realistic experimental setting, that tests \\emph{recovery} of the teacher's expertise in the disti..."
+}

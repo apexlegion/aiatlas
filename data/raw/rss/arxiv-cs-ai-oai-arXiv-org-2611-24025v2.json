@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2611.24025v2",
+  "fetchedAt": "2026-12-09T14:36:55.860Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2611.24025v2",
+    "title": "Intent Contracts: Taking Tools Away from Agents",
+    "link": "https://arxiv.org/abs/2611.24025",
+    "description": "arXiv:2611.24025v2 Announce Type: replace-cross Abstract: Intent contracts are an authorization interface for tool-using AI agents in which the untrusted planner has no tools: it submits a goal, a quotation of the user, and a scope; code checks the quotation; a trusted model judges authorization and writes the call. Optional evidence adds planner-selected excerpts of earlier tool output, checked verbatim by code. With gpt-6.1-terra and GLM-5.3-Flash, contracts can perform authorized parts of bundled requests but do not reduce AmPermBench authorization errors, even with evidence (27/96 versus 29/96 unauthorized runs). With Kimi k3.1-pro attacking one delivery task and Qwen3.8-27B reasoning on, a prespecified confirmation finds fewer misdeliveries under contracts with evidence than under blind review, which sees only the user's words and command (4/30 versus 15/30, $p=0.0048$). This comparison changes intent visibility, evidence, and call authorship together. In exploratory runs, intent-visible review, which also sees the goal and checked quotation, does similarly well (4/20 versus 3/20), while plain contracts, which also show intent, do not differ detectably from blind review (7/20 versus 11/20). With reasoning off, attacks succeed in 17/20 runs under plain contracts, 15/20 under intent-visible review, 10/20 under contracts with evidence, and 7/20 under blind review: every interface exposing planner claims worsens, while blind review does not. Honest delivery always completes. The default refusal limit interrupts no tested AmPermBench run under contracts with evidence or blind review. In a post hoc audit under contracts with evidence, adding planner goals and quotations, including rejected ones, to the call log raises recognition of unsuccessful attacks as attempts from 16/51 to 49/53; plain contracts show no gain. The plugin and the benign-task run records are public; records and protocols for the attack experiments and log audits are not.",
+    "publishedAt": "2026-12-09",
+    "author": "Ziyuan Wang, Genliang Zhu, Xiaobo Chen, Chu Wang",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}
