@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2612.03968v2",
+  "fetchedAt": "2026-12-10T16:42:30.826Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2612.03968v2",
+    "title": "Agentic program search for primordial black hole models in single-field inflation",
+    "link": "https://arxiv.org/abs/2612.03968",
+    "description": "arXiv:2612.03968v2 Announce Type: replace-cross Abstract: A single-field model of inflation responsible for primordial black hole (PBH) dark matter while remaining consistent with the cosmic microwave background (CMB) is difficult to construct. In this paper, we automate this construction with AgenticEvolve (arXiv:2610.31326), our evolutionary program search framework driven by large language model (LLM) agents. Each run consists of several parallel searches, called islands, and on each island an agent carries out the search in a persistent session. The agents can propose models from their knowledge of published models and revise them through numerical experiments that they design and run themselves. Here, we extend AgenticEvolve so that a task can provide a computational interface for the agents' analysis scripts. In our task, the interface is the numerical solver used by the evaluator, and the solver computes the inflationary background, the power spectrum of curvature perturbations and the mass function of PBHs. The agents found dozens of potentials that generate asteroid-mass PBH dark matter under both the Planck and Atacama Cosmology Telescope (ACT) DR6 constraints on the spectral index $n_s$ at CMB scales. We discuss the implications of our results.",
+    "publishedAt": "2026-12-10",
+    "author": "Ze-Yu Peng, Qing-Yu Lan, Zhan-He Wang, Gen Ye, Jun Zhang, Yun-Song Piao",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

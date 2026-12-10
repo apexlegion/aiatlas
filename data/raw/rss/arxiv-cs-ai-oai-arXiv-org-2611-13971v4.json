@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2611.13971v4",
+  "fetchedAt": "2026-12-10T16:42:30.826Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2611.13971v4",
+    "title": "TransGHOST: Observation-Grounded Visual Reconstruction for Occlusion-Aware Surgical Perception in Ophthalmic Microsurgery",
+    "link": "https://arxiv.org/abs/2611.13971",
+    "description": "arXiv:2611.13971v4 Announce Type: replace-cross Abstract: Background: In robot-assisted microsurgery, precise manipulation depends on continuous visual information about the tissue surrounding and underlying the surgical instrument. Yet the instrument itself occludes this region during manipulation, creating a temporary blind area in the visual feedback available to the surgeon and robotic system. Methods: TransGHOST resamples the occluded region from a recent frame where it is visible, with per-pixel confidence, provenance and abstention. It was evaluated on ethics-approved veterinary recordings of canine cataract surgery against LaMa, ProPainter and SAM 2. Results: TransGHOST reached 31.89 dB masked PSNR at 51.7 ms median latency (95th percentile 85.5 ms); with matched masks it exceeded LaMa by 3.45 dB. SAM 2 segmentation increased latency for little restoration gain. ProPainter was six times slower, lost an observed marker TransGHOST restored, and filled unobserved regions where TransGHOST abstained. Conclusions: Observation-grounded reconstruction with pixel-level provenance and explicit abstention operates within surgical latency.",
+    "publishedAt": "2026-12-10",
+    "author": "Niran Nataraj, Maina Sogabe, Norihiko Ito, Kenji Kawashima",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

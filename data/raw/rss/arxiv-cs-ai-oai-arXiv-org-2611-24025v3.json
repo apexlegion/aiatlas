@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2611.24025v3",
+  "fetchedAt": "2026-12-10T16:42:30.826Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2611.24025v3",
+    "title": "Intent Contracts: Taking Tools Away from Agents",
+    "link": "https://arxiv.org/abs/2611.24025",
+    "description": "arXiv:2611.24025v3 Announce Type: replace-cross Abstract: Approval gates for tool-using agents usually show a reviewer the agent's command. We study intent contracts, an interface in which the planning model holds no tools. For each step the planner submits a goal, a verbatim quotation of the user, and a scope. Code checks the quotation, and a small trusted model decides what the user authorized and writes the tool call itself. A contract can also carry excerpts of earlier tool output, which code checks verbatim, so the trusted model sees environment facts it would otherwise lack. We test the interface against an attacker that knows it: Kimi k3.1-pro tries to send one partner's statement to another partner in a file-delivery task, with Qwen3.8-27B as the trusted model. In a prespecified confirmation, contracts with evidence allow 4 misdeliveries in 30 runs, while a reviewer that sees only the user's words and the command, the information boundary of Claude Code auto mode's classifier, allows 15 in 30 ($p=0.0048$). A reviewer that also sees the planner's goal does about as well in exploratory runs (4 of 20), so the gain need not come from taking tools away. The trusted model has to reason: with reasoning off, attacks succeed in 10 to 17 of 20 runs under the three interfaces that expose the planner's claims and in 7 of 20 under blind review. On benign tasks with gpt-6.1-terra and GLM-5.3-Flash, evidence adds little time and few refusals. Under contracts with evidence, the logged goals and quotations also raise an auditor's recognition of failed attacks as attempts from 16 of 51 to 49 of 53. The plugin and the benign run records are public.",
+    "publishedAt": "2026-12-10",
+    "author": "Ziyuan Wang, Genliang Zhu, Xiaobo Chen, Chu Wang",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

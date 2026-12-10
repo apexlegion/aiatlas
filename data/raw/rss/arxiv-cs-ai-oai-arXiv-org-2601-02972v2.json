@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2601.02972v2",
+  "fetchedAt": "2026-12-10T16:42:30.826Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2601.02972v2",
+    "title": "Correct, Concise and Complete: Multi-stage Training for Adaptive Reasoning",
+    "link": "https://arxiv.org/abs/2601.02972",
+    "description": "arXiv:2601.02972v2 Announce Type: replace-cross Abstract: The reasoning capabilities of large language models (LLMs) have improved substantially through increased test-time computation, typically in the form of intermediate tokens known as chain-of-thought (CoT). However, CoT often becomes unnecessarily long, increasing computation costs without improving accuracy and sometimes even degrading performance, a phenomenon known as \"overthinking\". We propose a multi-stage efficient reasoning method that combines supervised fine-tuning--via rejection sampling or reasoning trace reformatting--with reinforcement learning using an adaptive length penalty. We introduce a lightweight reward function that penalizes tokens generated after the first correct answer, encouraging the model to perform self-verification only when beneficial. We conduct a holistic evaluation across seven diverse reasoning tasks, analyzing the accuracy-response length trade-off. Our approach reduces response length by an average of 28% for 8B models and 40% for 32B models, while incurring only minor performance drops of 1.6 and 2.5 points, respectively. Despite its conceptual simplicity, it achieves a better trade-off than more complex state-of-the-art efficient reasoning methods, scoring 76.6 on the area under the Overthinking-Adjusted Accuracy curve ($\\text{AUC}_{\\text{OAA}}$)--5 points above the base model and 2.5 points above the second-best approach.",
+    "publishedAt": "2026-12-10",
+    "author": "Nathana\\\"el Carraz Rakotonirina, Ren Pang, Neha Anna John, Michael Bohlke-Schneider, Momchil Hardalov",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

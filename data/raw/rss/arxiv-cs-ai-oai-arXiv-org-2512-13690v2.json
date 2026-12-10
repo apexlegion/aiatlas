@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2512.13690v2",
+  "fetchedAt": "2026-12-10T16:42:30.826Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2512.13690v2",
+    "title": "DiffusionBrowser: Interactive Diffusion Previews via Multi-Branch Decoders",
+    "link": "https://arxiv.org/abs/2512.13690",
+    "description": "arXiv:2512.13690v2 Announce Type: replace-cross Abstract: Video diffusion models provide little intermediate feedback during their long denoising trajectories, so users often discover an unwanted scene or motion only after computing the complete sample. We present DiffusionBrowser, a lightweight readout for frozen video diffusion models that exposes RGB and scene-intrinsic previews at arbitrary denoising timesteps and transformer blocks. For a four-second video, preview inference from features takes under one second and leaves the original trajectory unchanged. We find that intermediate features become semantically and geometrically informative early, even while remaining compatible with alternatives in motion, position, or geometry---a phenomenon we call spatial superposition. A deterministic MSE readout averages these alternatives into blurry or inconsistent predictions. A mode-seeking loss produces a sharp prediction, but one that may disagree with the eventual output. DiffusionBrowser instead uses a multi-branch decoder to preserve several plausible futures. Branch-wise perceptual supervision keeps individual predictions sharp, while ensemble MSE anchors their average to the regression target. From the same intermediate state, users can then explore a sibling through stochastic re-noising or redirect the trajectory through localized feature steering. Quantitative, qualitative, and user-study results show that DiffusionBrowser reveals scene structure already in place while the uncertainty is still being resolved, supporting inspection and intervention before generation finishes.",
+    "publishedAt": "2026-12-10",
+    "author": "Susung Hong, Chongjian Ge, Zhifei Zhang, Jui-Hsien Wang",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

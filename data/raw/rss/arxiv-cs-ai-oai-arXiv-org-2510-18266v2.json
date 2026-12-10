@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2510.18266v2",
+  "fetchedAt": "2026-12-10T16:42:30.826Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2510.18266v2",
+    "title": "SPIKE: Stable Physics-Informed Kernel Evolution Method for Solving Hyperbolic Conservation Laws",
+    "link": "https://arxiv.org/abs/2510.18266",
+    "description": "arXiv:2510.18266v2 Announce Type: replace-cross Abstract: We introduce the Stable Physics-Informed Kernel Evolution (SPIKE) method for numerical computation of inviscid hyperbolic conservation laws. SPIKE captures sharp transitions through strong-form residual minimization by combining a reproducing-kernel representation with regularized evolution of its amplitudes and knots. Tikhonov regularization provides a smooth transition mechanism through shock formation. The resulting parameter optimization is solved through the Optimize via Interpolation framework, which converts it into a positive-definite block tridiagonal system with linear computational cost. To explain the shock-capturing mechanism, we establish amplitude bounds for the scalar evolution and quantify characteristic following in smooth regions, while a formal sharp-layer analysis accounts for the observed collective Rankine--Hugoniot motion. Numerical experiments demonstrate decreasing errors under refinement, robustness over a broad regularization range, and effective resolution of nonlinear waves in scalar equations and the Euler system. Together, these results demonstrate SPIKE's effectiveness in capturing shocks and nonlinear wave structures through regularized strong-form residual minimization.",
+    "publishedAt": "2026-12-10",
+    "author": "Hua Su, Lei Zhang, Jin Zhao",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

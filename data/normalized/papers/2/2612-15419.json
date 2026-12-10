@@ -1,0 +1,35 @@
+{
+  "type": "paper",
+  "slug": "2612-15419",
+  "name": "When English Says Only \"You\": Script and Social Register in LLM Generation",
+  "summary": "Does requesting Latin-script romanization change the address register an LLM chooses when translating English \"you\"? We test eight models from five vendors on seven languages, with 242 message fram...",
+  "description": "Does requesting Latin-script romanization change the address register an LLM chooses when translating English \"you\"? We test eight models from five vendors on seven languages, with 242 message frames in three social contexts. Under the tested prompts, judges label romanized output as more familiar in every language; the instruction's friend cue may contribute. Judge-derived sensitivity does not detectably decrease in Telugu or Kannada (Telugu is exploratory), and increases in Hindi under both LLM judges. The predicted ordering by romanized volume reverses under the primary judge only. Urdu...",
+  "tags": [
+    "arxiv",
+    "cs.CL"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv abstract",
+      "href": "https://arxiv.org/abs/2612.15419v1"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-09",
+      "type": "paper",
+      "title": "Published on arXiv",
+      "description": "Listed in category cs.CL.",
+      "href": "https://arxiv.org/abs/2612.15419v1"
+    }
+  ],
+  "authors": [
+    "Madhu Sudhan Rao Beesetty",
+    "Surbhi Sharma",
+    "Deepa Batlahalli Shivanna"
+  ],
+  "paperId": "2612.15419",
+  "category": "cs.CL",
+  "publishedAt": "2026-12-09",
+  "abstract": "Does requesting Latin-script romanization change the address register an LLM chooses when translating English \"you\"? We test eight models from five vendors on seven languages, with 242 message frames in three social contexts. Under the tested prompts, judges label romanized output as more familiar in every language; the instruction's friend cue may contribute. Judge-derived sensitivity does not detectably decrease in Telugu or Kannada (Telugu is exploratory), and increases in Hindi under both LLM judges. The predicted ordering by romanized volume reverses under the primary judge only. Urdu..."
+}

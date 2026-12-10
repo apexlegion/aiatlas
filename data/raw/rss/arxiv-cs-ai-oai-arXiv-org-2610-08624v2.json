@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2610.08624v2",
+  "fetchedAt": "2026-12-10T16:42:30.826Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2610.08624v2",
+    "title": "Early Memory Selection for Balanced Adam",
+    "link": "https://arxiv.org/abs/2610.08624",
+    "description": "arXiv:2610.08624v2 Announce Type: replace-cross Abstract: We select one value $\\beta=\\beta_1=\\beta_2$ for both of Adam's moving averages from gradient measurements during a short pilot. Our local model balances the effects of a longer memory: averaging reduces gradient sampling noise but delays adaptation to changes in the mean direction. Its large-memory approximation gives a cubic rule estimated from both moments jointly. Using full training runs from a common initialization (one seed) on eleven vision and language tasks, the rule reduces mean relative validation gap by 45.0% against the tested value closest to shared $\\beta=0.95$ and by 37.2% against the best constant memory for these tasks.",
+    "publishedAt": "2026-12-10",
+    "author": "Alberto Fern\\'andez-Hern\\'andez, Cristian P\\'erez-Corral, Jose I. Mestre, Manuel F. Dolz, Enrique S. Quintana-Ort\\'i",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

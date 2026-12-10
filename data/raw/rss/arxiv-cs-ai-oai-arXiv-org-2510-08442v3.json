@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2510.08442v3",
+  "fetchedAt": "2026-12-10T16:42:30.826Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2510.08442v3",
+    "title": "Gaze on the Prize: Shaping Visual Attention with Return-Guided Contrastive Learning",
+    "link": "https://arxiv.org/abs/2510.08442",
+    "description": "arXiv:2510.08442v3 Announce Type: replace-cross Abstract: Visual Reinforcement Learning (RL) agents must learn to act based on high-dimensional image data where only a small fraction of the pixels is task-relevant. This forces agents to waste exploration and computational resources on irrelevant features, leading to sample-inefficient and unstable learning. To address this, inspired by human visual foveation, we introduce Gaze on the Prize. This framework augments visual RL with a learnable foveal attention mechanism (Gaze), guided by a self-supervised signal derived from the agent's experience pursuing higher returns (the Prize). Our key insight is that return differences reveal what matters most: if two similar representations produce different outcomes, their distinguishing features are likely task-relevant, and the gaze should focus on them accordingly. This is realized through return-guided contrastive learning: we group similar visual representations into positives and negatives based on their short-horizon return differences and use the resulting labels to construct contrastive triplets. These triplets provide the training signal that teaches the attention mechanism to produce distinguishable representations for states associated with different outcomes. Our study on the ManiSkill3 benchmark with PPO and SAC shows that attention trained by the RL objective alone can collapse, that foveal attention with return-guided learning is the only learned-attention variant that never does, and that our method improves sample efficiency over a CNN baseline by up to 2.7x, without modifying the underlying algorithm or hyperparameters. The same module also applies to Meta-World, to transformer backbones, and to cluttered scenes.",
+    "publishedAt": "2026-12-10",
+    "author": "Andrew Lee, Ian Chuang, Shuo Han, Kai Fukazawa, Dechen Gao, Iman Soltani",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

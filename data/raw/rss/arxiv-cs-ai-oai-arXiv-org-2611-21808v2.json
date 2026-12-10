@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2611.21808v2",
+  "fetchedAt": "2026-12-10T16:42:30.826Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2611.21808v2",
+    "title": "Training User Simulators through Psychological Graph Reconstruction",
+    "link": "https://arxiv.org/abs/2611.21808",
+    "description": "arXiv:2611.21808v2 Announce Type: replace-cross Abstract: User simulation enables the study of human interactions when direct experimentation is costly or potentially harmful. However, existing simulators largely overlook the psychological mechanisms that drive user behavior. We introduce SimAI, a framework for mechanistic user simulation that models how psychological factors interact to shape user responses. To overcome the challenge of supervising open-ended behavior, we propose a graph reconstruction objective that rewards the recovery of psychological relationships from simulated conversations, rather than matching individual responses. We construct PSYCHE, a dataset of 18,576 profile-network pairs derived from 516 psychotherapy cases. SimAI outperforms existing patient simulators on simulation and behavioral diversity while maintaining strong profile alignment. In an interactive study with 30 mental-health professionals and trainees, SimAI receives the highest average ratings for conversational authenticity, realistic help-seeking behavior, and clinical training utility. Beyond simulation quality, SimAI enables realistic clinical training and uncovers safety failures in prolonged AI interactions with vulnerable users. Code is available at https://github.com/behavioral-data/ANGEL-UserSim.",
+    "publishedAt": "2026-12-10",
+    "author": "Cheng Li, Adhyyan Narang, Jiayi Yuan, John F. Buss, Shuyue Stella Li, Jina Suh, Devon Sandel-Fernandez, Yulia Tsvetkov, Adam M. Kuczynski, Tim Althoff",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

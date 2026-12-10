@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2612.14905v1",
+  "fetchedAt": "2026-12-10T16:42:30.826Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2612.14905v1",
+    "title": "Target-Conditioned Spatial Audio Reasoning in Multi-Event Scenes",
+    "link": "https://arxiv.org/abs/2612.14905",
+    "description": "arXiv:2612.14905v1 Announce Type: cross Abstract: Large audio-language models (LALMs) have advanced rapidly in semantic audio understanding, but still struggle to reason about the spatial properties of queried sound events under interference, especially in multi-event binaural mixtures. Acoustic scenes often contain a variable number of interfering events, making full-scene decomposition difficult. We therefore study target-conditioned spatial audio reasoning, where a model extracts spatial evidence for a specified event while ignoring competing sources. We introduce TC-SpARQ (Target-Conditioned Spatial Audio Reasoning for Questions), a binaural question-answering benchmark covering static and dynamic spatial reasoning, absent-event queries, and held-out interference. We further propose SMOSS-Audio, which augments a LALM with an event-conditioned spatial encoder that combines binaural cues with query and mixture evidence to estimate frame-level activity, azimuth, elevation, and distance. Experiments show that SMOSS-Audio achieves higher macro QA accuracy than the evaluated baselines, while ablation and control studies confirm the importance of query conditioning, absent-event training, and audio-spatial evidence.",
+    "publishedAt": "2026-12-10",
+    "author": "Yongqiang Chen, Peiwei Chang, Yuelan Cheng, Yaru Chen, Liting Gao, Junqi Zhao, Wei Xie, Xiatian Zhu, Wenwu Wang",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

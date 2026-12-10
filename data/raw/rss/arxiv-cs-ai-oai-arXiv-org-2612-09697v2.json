@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2612.09697v2",
+  "fetchedAt": "2026-12-10T16:42:30.826Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2612.09697v2",
+    "title": "Janus-Talker: Dual-Route Affective-Cognitive Empathy Understanding for Conversational Speech Synthesis",
+    "link": "https://arxiv.org/abs/2612.09697",
+    "description": "arXiv:2612.09697v2 Announce Type: replace Abstract: Conversational Speech Synthesis (CSS) aims to generate natural and empathic speech in user-agent interactions. Existing empathic CSS methods usually directly predict the target emotion from dialogue context or further introduce explainable contextual reasoning, such as chain-of-thought and theory-of-mind, to improve empathic understanding. However, the neurobiological dual-route theory of empathy suggests that empathy involves complementary coordination between rapid affective empathy and deliberative cognitive empathy, rather than a single empathic judgment. Without such coordination, models struggle to reconcile surface affective cues with deeper psychological needs, leading to a mismatch between the empathy conveyed by the generated speech and the user's actual needs. To address these issues, we propose Janus-Talker, an empathic CSS framework with affective-cognitive empathy coordination. Specifically, Rapid Affective Empathy Perception understands affective change in the context to infer the immediate affective response required by the target utterance. Deliberative Cognitive Empathy Reasoning reasons step by step about the causes of the user's affective change and the underlying psychological needs, thereby determining the empathic response stance that the agent should take. Affective-Cognitive Empathy Coordination assesses the consistency between affective empathy and cognitive empathy, performs complementary discussion or conflict debate, and generates a reconciled empathic expression description. Finally, EmoGRPO-based Speech Generation optimizes candidate speech generation with speech-quality and affective rewards, improving emotional expression while ensuring speech quality. Extensive experiments demonstrate that Janus-Talker achieves strong performance in both speech quality and emotional expression compared with advanced baselines.",
+    "publishedAt": "2026-12-10",
+    "author": "Zhenqi Jia, Yuan Zhao, Yifan Hu, Shuwei He, Rui Liu, Haizhou Li",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2602.02018v2",
+  "fetchedAt": "2026-12-10T16:42:30.826Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2602.02018v2",
+    "title": "Consistency-Guided Abstention for Factual Question Answering",
+    "link": "https://arxiv.org/abs/2602.02018",
+    "description": "arXiv:2602.02018v2 Announce Type: replace Abstract: Factual hallucination remains a central challenge for LLMs. Learning when to abstain can reduce incorrect responses, but may also suppress answers a model could provide correctly. We propose consistency-guided abstention (CoGA), a framework that trains LLMs to reassess their answers before deciding whether to answer or abstain. CoGA constructs structured verification traces consisting of an initial answer, a probing verification question and answer, a revised answer, and a consistency judgment guiding the final answer-or-abstain decision. Because these traces can contain hallucinated intermediate answers, we apply stage-level loss masking to exclude incorrect answer stages from the training loss while retaining supervision over verification and the final decision. At inference, CoGA generates the verification trace and final decision in a single autoregressive call, without retrieval or an external judge. Across eight backbones spanning multiple model families and scales, CoGA reduces incorrect answers by 34.5-75.7% relative to the base model while reducing correct answers by only 1.0-5.9 percentage points. On TriviaQA, CoGA achieves an average Hallucination F1 of 86.7, compared with 83.2 for the strongest baseline, with improvements transferring across factual-QA benchmarks. The source code, training data, and trained model checkpoints will be released upon acceptance.",
+    "publishedAt": "2026-12-10",
+    "author": "Enes Altinisik, Masoomali Fatehkia, Fatih Deniz, Nadir Durrani, Majd Hawasly, Mohammad Raza, Husrev Taha Sencar",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

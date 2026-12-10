@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2604.27820v2",
+  "fetchedAt": "2026-12-10T16:42:30.826Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2604.27820v2",
+    "title": ".OG: A Native File Format for the Agentic Era",
+    "link": "https://arxiv.org/abs/2604.27820",
+    "description": "arXiv:2604.27820v2 Announce Type: replace Abstract: Agents built on language models take their instructions from documents such as skill files, runbooks, plans and reference pages. Almost all are written in Markdown, and the usual practice is to place the whole file in the model's context. We describe ObjectGraph, a file format with the extension .og that adds typed nodes, typed edges, role scopes and an index to Markdown, and a two-call protocol in which an agent reads the index and then fetches only the nodes it needs and the nodes those require. Any Markdown file is already a valid ObjectGraph document, and a transpiler adds the annotations without changing the content, which we check line by line on 30,550 files. We prove that the resolver returns exactly the depth-bounded dependency closure of a request in prerequisite order, and that what a role receives does not depend on content outside its scope. On 914 questions over 272 documents, reading through the protocol uses 59% of a file's tokens and answers 93.9% of the questions correctly, against 97.2% for the whole file, and at the same budget it is statistically indistinguishable from BM25 over the same nodes. Accuracy is an affine function of evidence recall ($R^2 = 0.99$), and the share of a file an agent has to read falls roughly as the inverse square root of its length. For deployment we add context facets, routing metadata the model never sees, token budgets, passage-level delivery, and workspaces that search and resolve across files through a persistent index, and show that the resolver's guarantees still hold. With about a fifth of a file, passage-level delivery answers 78% of the questions where whole nodes answer about 65%. In a workspace of 30,558 files, a search using only the question finds the evidence for 78.6% of the questions in five nodes, at a constant cost per question. The specification, reference implementation, corpus and benchmark are open source.",
+    "publishedAt": "2026-12-10",
+    "author": "Mohit Dubey",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

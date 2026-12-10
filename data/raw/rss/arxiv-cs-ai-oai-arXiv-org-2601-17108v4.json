@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2601.17108v4",
+  "fetchedAt": "2026-12-10T16:42:30.826Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2601.17108v4",
+    "title": "Hybrid Mamba-Attention Neural Architecture for Channel Estimation",
+    "link": "https://arxiv.org/abs/2601.17108",
+    "description": "arXiv:2601.17108v4 Announce Type: replace-cross Abstract: This paper proposes a hybrid Mamba-attention neural architecture to achieve channel estimation, particularly for orthogonal frequency-division multiplexing (OFDM) configurations with a large number of subcarriers. By incorporating a custom Mamba module, the proposed solution handles large-scale subcarrier channel estimation efficiently while capturing long-distance dependencies among these subcarriers effectively. Unlike the conventional Mamba, this paper implements a bidirectional selective scan to enable information propagation from both directions, because channel gains at different subcarriers are inherently correlated to others. Furthermore, the integration of the customized Mamba results in lower complexity than fully transformer-based architectures. Simulation results on the 3GPP channel demonstrate that compared to other baseline methods, the proposed solution achieves improved performance with fewer parameters.",
+    "publishedAt": "2026-12-10",
+    "author": "Dianxin Luan, Chengsi Liang, Jie Huang, Zheng Lin, Kaitao Meng, John Thompson, Cheng-Xiang Wang, Ozgur Akan",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

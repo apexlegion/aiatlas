@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2611.38421v2",
+  "fetchedAt": "2026-12-10T16:42:30.826Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2611.38421v2",
+    "title": "Wait... what was I doing? How Context Compaction Methods Shape a Coding Agent's Task Continuity",
+    "link": "https://arxiv.org/abs/2611.38421",
+    "description": "arXiv:2611.38421v2 Announce Type: replace Abstract: When an LLM coding agent's context window fills, compaction replaces its history with something shorter. Compaction methods are usually judged by whether relevant information survives or by benchmark performance. We instead ask about task continuity: whether the agent carried on in its task as it was doing before compaction. In the Pi coding-agent harness, we compare its default model summary with transparent-compact-pi (TC), our own design, and pi-vcc, a similar third-party extension. In a natural case from an agentic-coding session, an agent using a local model (Qwen3.8-27B) settled on a solution, but after its first compaction, before building anything, changed course and produced a workaround. We forked the session just before compaction and varied the compactor over 35 runs per arm. TC continued the pre-compaction direction significantly more often than both alternatives; with compaction switched off the agent continued it in all 15 runs, supporting the test as a measure of continuity. Removing TC's guidance on the compacted state lowered continuity, but not significantly. Without access to the agent's earlier reasoning, TC still kept its direction significantly more often than the alternatives. The results suggest two carriers of an earlier decision across compaction: its explicit statement, here only in reasoning, and its implicit consequences, the prose and actions that followed it. TC appears to carry both more faithfully. Compaction disrupts the agent's knowledge of its own task direction, and what the compacted context keeps of the agent's earlier words and actions shapes whether it can recognise its earlier plan.",
+    "publishedAt": "2026-12-10",
+    "author": "Felix Woolford, Keisuke Suzuki",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

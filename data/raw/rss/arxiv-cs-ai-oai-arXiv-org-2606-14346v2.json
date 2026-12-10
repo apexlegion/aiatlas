@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2606.14346v2",
+  "fetchedAt": "2026-12-10T16:42:30.826Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2606.14346v2",
+    "title": "Squeeze-Release: Iterative Pruning with Exact Structural Minimization",
+    "link": "https://arxiv.org/abs/2606.14346",
+    "description": "arXiv:2606.14346v2 Announce Type: replace-cross Abstract: Unstructured pruning produces sparse weight tensors, but the standard implementation keeps tensor shapes unchanged so the deployed model is no smaller than before pruning. We build on an exact structural rewrite, which we call minimization, that converts a masked network into a smaller dense network with the same forward function up to floating-point rounding. The Squeeze-Release cycle iterates pruning and minimization with an intermediate release step that removes pruning constraints from the remaining weights, allowing previously disabled parameters to participate in subsequent training without increasing the network size. Successive cycles use that capacity to find structural redundancy a single pass cannot reach. We additionally introduce CompensatedLayerNorm, a function-preserving replacement for LayerNorm that extends minimization to pre-bottleneck channel reduction in ConvNeXt. Squeeze-Release reduces the deployable parameter count by a factor of 39.6 for a fully-connected network and 14.8 for a modern convolutional neural network (ConvNeXt-Tiny), at comparable accuracy to the iterative pruning baseline. We also demonstrate post-hoc minimization on a pruned vision transformer.",
+    "publishedAt": "2026-12-10",
+    "author": "Roman Denkin, Ida Akerholm, Prashant Singh, Ida-Maria Sintorn",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "type": "news",
+  "slug": "arxiv-cs-ai-oai-arxiv-org-2612-15005v1",
+  "name": "LoopDAS: Delta-Guided Activation Sparsity for Efficient Inference in Looped Language Models",
+  "summary": "arXiv:2612.15005v1 Announce Type: new Abstract: Looped language models increase their effective computational depth by repeatedly applying a shared Transformer block. Increasing recurrent depth req...",
+  "description": "arXiv:2612.15005v1 Announce Type: new Abstract: Looped language models increase their effective computational depth by repeatedly applying a shared Transformer block. Increasing recurrent depth requires multiple passes through the same linear projections for each token, which increases decoding latency. By selecting a subset of input channels for each projection, activation sparsity offers a pr...",
+  "tags": [
+    "news",
+    "arxiv-cs-ai"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv cs.AI",
+      "href": "https://arxiv.org/abs/2612.15005"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-10",
+      "type": "milestone",
+      "title": "Published",
+      "description": "Posted by arXiv cs.AI.",
+      "href": "https://arxiv.org/abs/2612.15005"
+    }
+  ],
+  "source": "arXiv cs.AI",
+  "publishedAt": "2026-12-10",
+  "expiryAt": "2027-01-09T00:00:00.000Z",
+  "author": "Zhaoxu Ding, Yuan Hua, Zhijie Jian, Ziyi Cheng, Jilin Zhang, Hong Chen"
+}

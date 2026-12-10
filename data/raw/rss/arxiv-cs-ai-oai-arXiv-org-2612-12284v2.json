@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2612.12284v2",
+  "fetchedAt": "2026-12-10T16:42:30.826Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2612.12284v2",
+    "title": "The Nature of Optimization in Deep Learning",
+    "link": "https://arxiv.org/abs/2612.12284",
+    "description": "arXiv:2612.12284v2 Announce Type: replace-cross Abstract: Consider a setting that isolates optimization dynamics. The training data faithfully represent the true distribution, each input uniquely determines its target, and the model can fit that mapping. How far are we from zero training loss, and what stands in the way? Late in training, loss can settle near an apparent floor even while gradients remain large, creating the illusion of a local minimum. Strong motion can cancel across updates while weak motion in a hidden descent space continues to accumulate. Once stability limits step length, an optimizer must allocate each step before it knows which directions will sustain descent. We formulate this problem as output-space descent shaping. A shared descent template specifies the desired distribution, and the relative descent floor measures the least fraction realized on any identifiable output direction. Its maximizer yields YHO and recovers exact Muon for isotropic inputs at zero signal scale. On a nonconvex 64-layer chain plateau, one frozen direction lowers actual loss at all 500 subsequent probe states at the original step size. Net displacement leads the loss crossover in long matched continuations. Fast YHO lowers tail training loss at seven matched 1.34B checkpoints and leads Muon in every trailing 500-update window from step 2,216 onward in 4B training from initialization.",
+    "publishedAt": "2026-12-10",
+    "author": "Yiheng Zhang, Kaiyan Zhao, Yiming Wang, Leong Hou U",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

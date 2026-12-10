@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2602.08550v4",
+  "fetchedAt": "2026-12-10T16:42:30.826Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2602.08550v4",
+    "title": "GOT-Edit: Geometry-Aware Generic Object Tracking via Online Model Editing",
+    "link": "https://arxiv.org/abs/2602.08550",
+    "description": "arXiv:2602.08550v4 Announce Type: replace-cross Abstract: Human perception for effective object tracking in 2D video streams arises from the implicit use of prior 3D knowledge and semantic reasoning. In contrast, most generic object tracking (GOT) methods primarily rely on 2D features of the target and its surroundings, while neglecting 3D geometric cues, making them susceptible to partial occlusion, distractors, and variations in geometry and appearance. To address this limitation, we introduce GOT-Edit, a cross-modal test-time adaptation approach that integrates 3D geometric cues with 2D semantics for generic object tracking in streaming videos. Our approach leverages features from a pre-trained Visual Geometry Grounded Transformer to infer geometric cues solely from streaming 2D video frames. To address the challenge of effectively integrating geometry and semantics at test time, GOT-Edit performs test-time model editing. By imposing null-space constraints on test-time model updates, it incorporates geometric information while preserving semantic discrimination, yielding consistently better performance across diverse scenarios. Extensive experiments on multiple GOT benchmarks demonstrate that GOT-Edit achieves superior robustness and accuracy, particularly under occlusion and clutter, establishing a new paradigm for combining 2D semantics with 3D geometric reasoning for generic object tracking. The project page is available at https://chenshihfang.github.io/GOT-EDIT",
+    "publishedAt": "2026-12-10",
+    "author": "Shih-Fang Chen, Jun-Cheng Chen, I-Hong Jhuo, Yen-Yu Lin",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

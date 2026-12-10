@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2612.14915v1",
+  "fetchedAt": "2026-12-10T16:42:30.825Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2612.14915v1",
+    "title": "Scaling Latent Width: Dynamic-Width Looped Transformers for Non-Monotonic Constraint Satisfaction",
+    "link": "https://arxiv.org/abs/2612.14915",
+    "description": "arXiv:2612.14915v1 Announce Type: new Abstract: Scaling test-time computation in Transformers has focused on two primary axes: lengthening explicit textual Chain-of-Thought (CoT) trajectories and deepening single-track latent recurrence in Looped Transformers. We investigate an orthogonal third axis - latent width - via the Dynamic-Width Looped Block (DWLB), an architecture that evolves K spatially isolated parallel hypothesis slots [B,K,L,D] under shared weights, coordinates them through a lightweight cross-slot attention workspace, and collapses per-variable predictions locally via Sparsemax.",
+    "publishedAt": "2026-12-10",
+    "author": "Yixin Wu, Haipeng Li, Jin Ning",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

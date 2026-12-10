@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2612.13879v1",
+  "fetchedAt": "2026-12-10T16:42:30.825Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2612.13879v1",
+    "title": "DeFormer: Deformation Transformers with Contact-Aware Local Corrections for Full-Vehicle Crash Simulation",
+    "link": "https://arxiv.org/abs/2612.13879",
+    "description": "arXiv:2612.13879v1 Announce Type: cross Abstract: Crashworthiness analysis relies on repeated finite-element impact simulations to evaluate how vehicle designs protect occupants, making fast AI surrogates valuable for design exploration. We study time-conditional prediction, which maps an undeformed mesh, its nodal features, and a query time directly to a deformed shape. Although GeoTransolver achieves state-of-the-art accuracy on industrial crash benchmarks, its time-conditional predictions exhibit local surface noise, temporally inconsistent motion, and shells passing through one another. DeFormer addresses these gaps with a predictor that wraps GeoTransolver's unchanged global stage in neighborhood attention, followed by an optional corrector operating on contacts detected on the predicted shape. Under a shared evaluation protocol on the fixed-mesh thickness dataset PX Yaris, the predictor lowers test position error relative to GeoTransolver by 20%. The predictor accounts for most of the accuracy gain, whereas a matched-corrector control shows that contact edges chiefly suppress spurious shell crossings.",
+    "publishedAt": "2026-12-10",
+    "author": "Mohammad Amin Nabian, Albert Matveev, Mohammadmehdi Ataei, Rishikesh Ranade, Abouzar Ghasemi, Ira Shokar, David Wheater, Shamal Thakar, Todd McDevitt, Sanjay Choudhry",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

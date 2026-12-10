@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2605.09169v3",
+  "fetchedAt": "2026-12-10T16:42:30.826Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2605.09169v3",
+    "title": "When Predictive Weights Look Causal: An Audit Protocol for Interpretability-Based Discovery",
+    "link": "https://arxiv.org/abs/2605.09169",
+    "description": "arXiv:2605.09169v3 Announce Type: replace-cross Abstract: Readable model weights are tempting evidence about the mechanisms that generated scientific data. We audit one such candidate: the endpoint-product score of a next-step time-series predictor. A sequence of initially plausible architecture, benchmark, intervention, and nonlinearity stories does not survive controls for direction conventions, lag horizons, label provenance, data budgets, intervention targets, and classical baselines. Correcting a source/target transpose and matching lag horizons changes Lorenz-96 PCMCI AUROC from 0.986 in our earlier preprint to 0.839. On target-aware, size-matched random forcing, all four tested methods improve, so the effect is not bottleneck-specific. In a fixed nonlinearity confirmation, the only gate-passing bottleneck advantage is identical at every nonlinearity strength, vanishes when the sample size doubles, and arises because the prediction-tuned Lasso comparator returns all-zero cross-variable scores. We demonstrate a reproducible falsification protocol on one endpoint-product score family, with reporting and responsible-use boundaries; transfer to other interpretability signals remains untested. This negative study illustrates how a readable predictive representation can remain useful for hypothesis generation without constituting causal knowledge.",
+    "publishedAt": "2026-12-10",
+    "author": "Ankit Hemant Lade, Sai Krishna Jasti, Aman Chadha, Indar Kumar",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2612.05460v2",
+  "fetchedAt": "2026-12-10T16:42:30.826Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2612.05460v2",
+    "title": "Solving One Problem with Another: Linear-Cost Diffusion for Long-Context Language Modeling",
+    "link": "https://arxiv.org/abs/2612.05460",
+    "description": "arXiv:2612.05460v2 Announce Type: replace-cross Abstract: Long-context generation must integrate distant evidence while controlling the cost of repeated token prediction. We present LaLanD (Linear Attention Language Diffusion), which combines absorbing-mask diffusion with bidirectional RWKV-7 recurrence. Each round predicts unresolved tokens from the observed context and previously revealed answer tokens. Independently parameterized forward and reverse RWKV-7 streams are combined by a token- and feature-dependent gate. Noise-level modulation conditions the fused representation on the denoising stage. This design integrates visible evidence from both directions within each pass, while the evolving answer canvas supplies updated conditioning across rounds. LaLanD at the 1.3B configuration scale, trained from scratch on 120B DCLM tokens, achieves lower masked-diffusion perplexity estimates on five of seven test corpora than published full-attention MDLM and DiffuMamba results at the same DCLM token budget. Its six-task zero-shot mean is the highest in the evaluated panel at 40.11%, compared with 39.55% for the 2.74B DiffuMamba configuration. LaLanD also leads this configuration on 14 of 16 LongBench-derived tasks, including all seven reading tasks, with a macro mean of 6.65 versus 5.07. It preserves a 64K-to-1K relative perplexity of 0.901 versus 21.720. With fixed-size recurrent states, its $K$ full-canvas denoising rounds require $O(K(H + N))$ sequence-mixing operations.",
+    "publishedAt": "2026-12-10",
+    "author": "Jiaquan Zhang, Yunbo Long, Pengze Li, Zihang Zeng, Xi Chen",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

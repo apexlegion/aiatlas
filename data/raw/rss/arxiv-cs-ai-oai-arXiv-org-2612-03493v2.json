@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2612.03493v2",
+  "fetchedAt": "2026-12-10T16:42:30.826Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2612.03493v2",
+    "title": "Agent Control as Code: A Declarative Specification for Cross-Plane Agent Governance",
+    "link": "https://arxiv.org/abs/2612.03493",
+    "description": "arXiv:2612.03493v2 Announce Type: replace Abstract: Autonomous AI systems often scatter operational rules across prompts, tool schemas, authorization gateways, coordination services, and target checks. This normative fragmentation breaks cross-plane alignment, causing authority drift (admitting unauthorized actions), discretion loss (blocking delegated ones), and a prose penalty where frontier models escalate admissible tasks when prompt rules leave prerequisites unverified. We present Agent Control as Code (ACaC), an implementation-independent declarative specification, compiler contract, and lifecycle for cross-plane agent governance. One versioned declaration over four primitives $N = (H, M, T, O)$ (hard policies, mandates, defeasible tenets, and post-action obligations) lowers to a canonical intermediate representation (NIR). A capability-aware compiler lowers NIR to deterministic agent preflight harnesses, native authorization rules (e.g., Cedar), protected execution contracts, and durable obligation monitors. Under stated assumptions, we prove commitment-boundary coverage, dynamic-capacity draining safety, mode-indexed global safety over modeled transitions, and conditional behavioral autonomy-loss reduction under preflight envelopes, alongside a staged Observe -&gt; Compile -&gt; Assure adoption path. Bounded native Cedar refinement (6,144 states, 5/5 defects caught; corroborated per policy via Z3 SMT), explicit-state and TLA+/TLC model checking (11,114 distinct TLC states, zero violations, all mutants caught), and single-node plus four-process execution campaigns test the contract at millisecond overhead. Across 720 live LLM episodes, prose-only rules triggered unnecessary escalations (19/25 on GPT-5.6, 6/25 on claude-fable-5), deterministic preflight reduced them to 0/25, and contrastive feedback with scoped reuse raised hard-scenario resolutions from 11/60 to 60/60 with zero prohibited effects.",
+    "publishedAt": "2026-12-10",
+    "author": "Jun He, Deying Yu",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

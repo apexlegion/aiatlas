@@ -1,0 +1,35 @@
+{
+  "type": "paper",
+  "slug": "2612-15423",
+  "name": "One-Step Feature Learning in Two-Layer Networks: Polynomial Features",
+  "summary": "We analyze the feature matrix of a two-layer network in the proportional regime after one gradient step with weight decay, under both NTK and mean-field scaling, for Gaussian inputs whose covarianc...",
+  "description": "We analyze the feature matrix of a two-layer network in the proportional regime after one gradient step with weight decay, under both NTK and mean-field scaling, for Gaussian inputs whose covariance has an anisotropic, possibly ill-conditioned bulk plus a rank-one spike. Replacing the activation by a fixed-degree generalized Hermite truncation, we use Wick products to decompose the trained feature matrix into a bulk term plus a polynomial of low-rank terms, up to $o(\\sqrt{n})$ operator-norm error. This correction consists of pure powers and mixed products of the input spike and the low-rank...",
+  "tags": [
+    "arxiv",
+    "stat.ML"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv abstract",
+      "href": "https://arxiv.org/abs/2612.15423v1"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-09",
+      "type": "paper",
+      "title": "Published on arXiv",
+      "description": "Listed in category stat.ML.",
+      "href": "https://arxiv.org/abs/2612.15423v1"
+    }
+  ],
+  "authors": [
+    "Ethan Young",
+    "Guido Montúfar",
+    "Rishi Sonthalia"
+  ],
+  "paperId": "2612.15423",
+  "category": "stat.ML",
+  "publishedAt": "2026-12-09",
+  "abstract": "We analyze the feature matrix of a two-layer network in the proportional regime after one gradient step with weight decay, under both NTK and mean-field scaling, for Gaussian inputs whose covariance has an anisotropic, possibly ill-conditioned bulk plus a rank-one spike. Replacing the activation by a fixed-degree generalized Hermite truncation, we use Wick products to decompose the trained feature matrix into a bulk term plus a polynomial of low-rank terms, up to $o(\\sqrt{n})$ operator-norm error. This correction consists of pure powers and mixed products of the input spike and the low-rank..."
+}
