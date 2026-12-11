@@ -1,0 +1,30 @@
+{
+  "type": "news",
+  "slug": "arxiv-cs-ai-oai-arxiv-org-2612-16461v1",
+  "name": "Brain-VPA: A Unified Eight-Part Cortico-Cerebellar Architecture for Multi-Rate Embodied Control",
+  "summary": "arXiv:2612.16461v1 Announce Type: cross Abstract: Monolithic vision-language-action (VLA) models keep a multi-billion-parameter decoder inside the control loop, where batch-one DRAM bandwidth bound...",
+  "description": "arXiv:2612.16461v1 Announce Type: cross Abstract: Monolithic vision-language-action (VLA) models keep a multi-billion-parameter decoder inside the control loop, where batch-one DRAM bandwidth bounds the decision rate: a 3B-parameter FP16 autoregressive decoder on a 68 GB/s edge module needs at least 353 ms for one four-token command. Vision-Predictor-Action (VPA) and Aero-VPA remove language de...",
+  "tags": [
+    "news",
+    "arxiv-cs-ai"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv cs.AI",
+      "href": "https://arxiv.org/abs/2612.16461"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-11",
+      "type": "milestone",
+      "title": "Published",
+      "description": "Posted by arXiv cs.AI.",
+      "href": "https://arxiv.org/abs/2612.16461"
+    }
+  ],
+  "source": "arXiv cs.AI",
+  "publishedAt": "2026-12-11",
+  "expiryAt": "2027-01-10T00:00:00.000Z",
+  "author": "Yeonseok Lee"
+}

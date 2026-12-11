@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2612.13544v2",
+  "fetchedAt": "2026-12-11T17:56:24.087Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2612.13544v2",
+    "title": "Recovery, Transfer and Forgetting with On-Policy Distillation",
+    "link": "https://arxiv.org/abs/2612.13544",
+    "description": "arXiv:2612.13544v2 Announce Type: replace-cross Abstract: On-policy distillation (OPD) is a crucial part of modern language model post-training, allowing practitioners to combine multiple experts into a single model and to train performant small models by distilling from larger teachers. Yet little is known about what a student actually inherits from its teacher with OPD: how much of the teacher's expertise it acquires, how its skills change in domains it is not distilled on, and how both depend on the teacher. We present a rigorous study of OPD in a realistic experimental setting, that tests recovery of the teacher's expertise in the distilled domain, transfer of the teacher's expertise in domains the student never sees, and forgetting of skills that neither the teacher nor the distillation data covers. Across two model families, three domains, RL and SFT teachers, and single and multi-teacher setups we find that students recover over 95\\% of the teacher's expertise; without seeing a single prompt from it, significantly but partially transfer their teachers' expertise in other domains; and show no systematic forgetting. We find recovery is reached early and is maintained as training continues, transfer grows with additional steps, and longer training does not cause forgetting. We confirm that our findings hold for multi-teacher distillation, distillation from SFT teachers, and distilling across model sizes. We conclude that OPD is a sample-efficient and robust method, and practitioners can safely scale OPD without trading away students' other capabilities.",
+    "publishedAt": "2026-12-11",
+    "author": "Ashutosh Adhikari, Florian Strub, Tom Hosking",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

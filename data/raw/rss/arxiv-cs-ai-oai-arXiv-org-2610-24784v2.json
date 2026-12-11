@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2610.24784v2",
+  "fetchedAt": "2026-12-11T17:56:24.087Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2610.24784v2",
+    "title": "LLM Trojans that Increase Response Lengths and Cost",
+    "link": "https://arxiv.org/abs/2610.24784",
+    "description": "arXiv:2610.24784v2 Announce Type: replace-cross Abstract: While the capabilities of large language models (LLMs) for diverse fields continue to grow, of considerable concern is the cost - not only of learning them, and of the infrastructure (capital expenditures for datacenters) for huge frontier models - but also of using them (operational expenditures). A substantial component of this cost is the token length of the model's response to a given input prompt. In this work, we propose a novel backdoor attack against instruction-following in LLMs specifically designed to result in overly long LLM responses, i.e., this attack is at the intersection of LLM security and its economy. Moreover, this attack is quite effective even when the backdoor trigger is chosen to be a synonym of the instruction \"Be terse\". We demonstrate, quite concerningly, that such synonym-based triggers, unlike most prior published attacks, are readily inadvertently triggered, i.e. by an innocent user. We adapt the Class Subspace Orthogonalization defense paradigm to detect this attack, to invert the ground-truth trigger phrase, and to unlearn the backdoor. Length backdoor experiments on text summarization, Q&amp;A, and text translation domains show the potency both of our attacks and of the defense we mount against them. We also demonstrate our inadvertently triggerable, synonym based attack applies broadly to attacks against instruction-following in LLMs.",
+    "publishedAt": "2026-12-11",
+    "author": "Zhengxing Li, Guangmingmei Yang, Nader Alfares, David J. Miller, George Kesidis",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

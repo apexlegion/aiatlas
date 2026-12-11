@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2607.06166v4",
+  "fetchedAt": "2026-12-11T17:56:24.087Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2607.06166v4",
+    "title": "When do prophets profit in prediction markets?",
+    "link": "https://arxiv.org/abs/2607.06166",
+    "description": "arXiv:2607.06166v4 Announce Type: replace Abstract: Prediction markets aggregate dispersed beliefs into prices that act as probabilistic forecasts of uncertain events. Classical theory shows how a better-than-market forecast can yield positive trading profit. However, that theory relies on a specific automated market maker (AMM) design and does not apply to today's popular exchanges, which run central limit order books. This paper fills that gap. For any prediction market and any strictly proper scoring rule $S$, we exhibit a \"proper\" betting strategy that depends only on the forecaster's prediction $\\mathbf{p}$ and the market price $\\mathbf{q}$, and earns positive expected profit whenever $\\mathbf{p}$ outperforms $\\mathbf{q}$ under $S$ and the market has sufficient liquidity. Moreover, proper betting is unique, up to rescaling and payoff-irrelevant shifts, among strategies that guarantee profit for every ground truth under which the forecaster outperforms the market. Our proof rests on a decomposition of expected profit that strictly generalizes the classical AMM guarantee and also explains how strategies can profit even without an accuracy edge. Profit arises through two channels: a forecaster more accurate than the market is guaranteed positive expected profit, and a less accurate forecaster can still profit when their large disagreements land on the correct side. Empirically, across thousands of forecasts by AI models, proper betting is the only strategy that reliably converts accuracy into profit. We also identify systematic forecasting personas and show how the optimal proper strategy varies across them. As a feasibility demonstration, we run a month-long live pilot test on Kalshi. The preliminary results are an existence proof that proper betting can survive real-world spreads, fees, discrete fills, and limited liquidity, not evidence of risk-adjusted superiority.",
+    "publishedAt": "2026-12-11",
+    "author": "Anri Gu, Nicole Kagan, Alec Sun, Jibang Wu, Haifeng Xu",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2612.04027v3",
+  "fetchedAt": "2026-12-11T17:56:24.087Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2612.04027v3",
+    "title": "Optio-Audio-Jev: An Open, Truly Unified Interface for Audio Decisions",
+    "link": "https://arxiv.org/abs/2612.04027",
+    "description": "arXiv:2612.04027v3 Announce Type: replace-cross Abstract: Audio models are increasingly asked for decisions rather than text: which emotion a speaker conveys, whether a voice is a deepfake, how natural a synthetic voice sounds. System One models such as Qwen-Audio-Jev answer such questions in one forward pass with calibrated probabilities, but read them from fixed-size heads, one per decision type, with one trained row per option position. These heads fail beyond the option counts seen in training and cannot go past a hard cap. We introduce Optio, a readout that scores each option by its content: an [OPT] token follows every option, and its hidden state is compared with the decision state by a dot product. A single readout thus gives a truly unified interface: any number of options, and all three decision types (choice, yes/no and rating). Trained with the same recipe on two open backbones, Optio matches our reimplementation of the Qwen-Audio-Jev head on the training tasks, and degrades slowly where Qwen-Audio-Jev falls towards a random guess: on ESC-50 questions with 50 options, 46 of them never seen in training, Qwen-Audio-Jev reaches only 23% accuracy, while Optio reaches 84-91%; with more than 200 options, far beyond the 64 that Qwen-Audio-Jev can handle, Optio still reaches 73-81%. The Qwen-Audio-Jev checkpoints show the same limits as our reimplementation. We release our models, Optio-Audio-Jev, fully open: to our knowledge, they are the first audio decision models that keep, and measure, the backbone's text generation capability, released with their weights, training code, full training recipe and a documented design study, all under Apache-2.0.",
+    "publishedAt": "2026-12-11",
+    "author": "Sergio Burdisso, Hasindri Watawana, Diego A. Moreno-Galv\\'an, Shashi Kumar, Yanis Labrak, Dairazalia S\\'anchez-Cort\\'es, Esa\\'u Villatoro-Tello, Petr Motlicek",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

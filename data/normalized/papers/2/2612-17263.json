@@ -1,0 +1,35 @@
+{
+  "type": "paper",
+  "slug": "2612-17263",
+  "name": "Learning Acoustic Scene Decomposition",
+  "summary": "We study the problem of decomposing a single audio recording into the latent factors that produced it: the dry audio of each source and the room impulse response (RIR) through which it reaches the...",
+  "description": "We study the problem of decomposing a single audio recording into the latent factors that produced it: the dry audio of each source and the room impulse response (RIR) through which it reaches the listener. Existing methods tackle pieces of this problem in isolation, focusing on RIR estimation, audio source separation, or dereverberation, typically under single-source assumptions. We instead pose it as a single inverse problem and present ASCEND, a diffusion-based framework that recovers all components jointly. Our key idea is that a correct decomposition, when re-rendered through the known...",
+  "tags": [
+    "arxiv",
+    "cs.SD"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv abstract",
+      "href": "https://arxiv.org/abs/2612.17263v1"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-10",
+      "type": "paper",
+      "title": "Published on arXiv",
+      "description": "Listed in category cs.SD.",
+      "href": "https://arxiv.org/abs/2612.17263v1"
+    }
+  ],
+  "authors": [
+    "Yiduo Hao",
+    "Zitong Lan",
+    "Mingmin Zhao"
+  ],
+  "paperId": "2612.17263",
+  "category": "cs.SD",
+  "publishedAt": "2026-12-10",
+  "abstract": "We study the problem of decomposing a single audio recording into the latent factors that produced it: the dry audio of each source and the room impulse response (RIR) through which it reaches the listener. Existing methods tackle pieces of this problem in isolation, focusing on RIR estimation, audio source separation, or dereverberation, typically under single-source assumptions. We instead pose it as a single inverse problem and present ASCEND, a diffusion-based framework that recovers all components jointly. Our key idea is that a correct decomposition, when re-rendered through the known..."
+}

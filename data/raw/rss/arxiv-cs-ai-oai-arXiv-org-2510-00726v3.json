@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2510.00726v3",
+  "fetchedAt": "2026-12-11T17:56:24.087Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2510.00726v3",
+    "title": "State Transition Attention for Temporally-Aware Policy Learning in Robotic Manipulation",
+    "link": "https://arxiv.org/abs/2510.00726",
+    "description": "arXiv:2510.00726v3 Announce Type: replace-cross Abstract: Imitation learning has proven effective for training robotic manipulation policies, yet the resulting policies tend to fail in the very situations that demonstrations cover least, such as recovering from a failed grasp, acting while the arm occludes the scene, or executing high-precision motions. In these situations the current observation is not sufficient to select the correct action, so the policy should rely on its history. Standard attention mechanisms, as used in transformer-based policies, give access to past observations but hold no explicit notion of how the current observation relates to the past ones. We propose State Transition Attention (STA), an attention operator that learns these relations and uses them to reweight attention during action selection. We train it with a temporal masking scheme that pushes the policy to exploit its history, and we show that STA can replace standard attention in both cross-attention and self-attention formulations across simulated manipulation tasks. The performance of our approach matches standard attention when the current observation alone is sufficient to act. When it is not, it surpasses attention-based, recurrent, convolutional, and state-space baselines by up to 11\\% in success rate, more than doubling the success rate of a vanilla Transformer on a precision-critical insertion task. Extensive analyses show that this performance improvement is concentrated in scenarios where memory is actually required. The source code and data can be accessed at the following link: https://github.com/iit-DLSLab/croSTAta",
+    "publishedAt": "2026-12-11",
+    "author": "Giovanni Minelli, Giulio Turrisi, Lorenzo Amatucci, Victor Barasuol, Claudio Semini",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

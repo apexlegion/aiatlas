@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2610.17667v2",
+  "fetchedAt": "2026-12-11T17:56:24.087Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2610.17667v2",
+    "title": "PrT-Flow: Probability-Tractable Flow Matching for Reinforcement Learning",
+    "link": "https://arxiv.org/abs/2610.17667",
+    "description": "arXiv:2610.17667v2 Announce Type: replace-cross Abstract: Diffusion models and Flow Matching can represent flexible, multimodal distributions over robot actions, but many reinforcement learning algorithms also require the exact probability density of each executed action. We introduce PrT-Flow (Probability-Tractable Flow Matching), which computes exact action probability density alongside multi-step action generation. Rather than predicting an unconstrained velocity field and integrating it numerically, PrT-Flow parameterizes each finite sampling step with an invertible Jacobian-Tractable Network (JTN), primarily instantiated as the Jacobian-Tractable Transformer (JTT), whose Jacobian determinant is analytically tractable, allowing the exact density of the final action to be accumulated in the same forward pass via the change-of-variables formula. Because JTN directly defines a finite-step transformation rather than a standalone velocity field, we propose Conditional Euler-step Training (CET), which supervises the one-step displacement along Flow Matching interpolation paths rather than instantaneous velocity, and we prove that under standard assumptions CET shares the same minimizers as marginal Euler-step regression. Across eight offline-to-online manipulation and online continuous-control tasks from OGBench, Robomimic, and MuJoCo, PrT-Flow achieves competitive reinforcement learning performance against standard Soft Actor-Critic (SAC) and flow-based baselines while providing exact final-action density. Ablation studies further confirm that invertible finite-step networks trained with CET preserve generative quality and support SAC-style actor-critic training. Our code is available at https://github.com/Sunlight-zero/PrT-Flow.",
+    "publishedAt": "2026-12-11",
+    "author": "Congzhong Sun, Ning Tan",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

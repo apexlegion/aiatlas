@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2609.17560v2",
+  "fetchedAt": "2026-12-11T17:56:24.087Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2609.17560v2",
+    "title": "Pay Only for Disagreement: Certified No-Regression Verdicts for Model Updates with Matching Label-Complexity Bounds",
+    "link": "https://arxiv.org/abs/2609.17560",
+    "description": "arXiv:2609.17560v2 Announce Type: replace-cross Abstract: Every deployed model is eventually replaced by an update, and the update may be worse than what it replaced. Deciding this soundly costs human labels. We start from an elementary identity: two models incur the same loss wherever they give the same output, so their risk difference lives on the inputs where they disagree, a fraction $\\rho$ of traffic that is visible without labels. DISCERN is a sequential audit that labels only disagreements and returns an anytime-valid verdict, SAFE or REGRESSION. We prove that it stops exactly when an audit that labels every input stops while paying the fraction $\\rho$ of its labels, that its label count $\\widetilde{\\Theta}(\\rho^2/\\varepsilon^2)$ cannot be improved, and that an auditor unable to compare the two models on unlabeled inputs needs $1/\\rho$ times more. On public per-question records of 109 real updates of language models, including successive GPT, Claude, and Gemini releases, the measured label ratio is $1.00\\rho$ and one of 845 audits ends in a false verdict. For example, the three-point drop from GPT-4 to GPT-4 Turbo on MMLU is detected with a median of 185 labels instead of 1,320. A pre-registered study on controlled update pairs with exact ground truth confirms validity at scale.",
+    "publishedAt": "2026-12-11",
+    "author": "Vishnu Bindu Balachandran",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

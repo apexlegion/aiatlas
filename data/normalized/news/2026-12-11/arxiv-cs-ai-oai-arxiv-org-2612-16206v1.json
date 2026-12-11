@@ -1,0 +1,30 @@
+{
+  "type": "news",
+  "slug": "arxiv-cs-ai-oai-arxiv-org-2612-16206v1",
+  "name": "Coordinated KV Cache Residency and Adaptive Prefix Eviction for Agentic LLM Serving",
+  "summary": "arXiv:2612.16206v1 Announce Type: cross Abstract: Agentic LLM workloads send long multi-turn prompts with short outputs, so reusing the key-value (KV) cache of repeated prefixes is the main lever f...",
+  "description": "arXiv:2612.16206v1 Announce Type: cross Abstract: Agentic LLM workloads send long multi-turn prompts with short outputs, so reusing the key-value (KV) cache of repeated prefixes is the main lever for reducing time-to-first-token (TTFT). Serving systems spread this cache over the accelerator memory of multiple data-parallel instances and a shared host-memory pool, yet use the aggregate capacity...",
+  "tags": [
+    "news",
+    "arxiv-cs-ai"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv cs.AI",
+      "href": "https://arxiv.org/abs/2612.16206"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-11",
+      "type": "milestone",
+      "title": "Published",
+      "description": "Posted by arXiv cs.AI.",
+      "href": "https://arxiv.org/abs/2612.16206"
+    }
+  ],
+  "source": "arXiv cs.AI",
+  "publishedAt": "2026-12-11",
+  "expiryAt": "2027-01-10T00:00:00.000Z",
+  "author": "Chaofan Ling, Xuebing Yu, Yingquan Wang, Entong Li, Shihao Zhang, Lina Lu, Rongzhao Zhang, Shiliang Fan, Cong Pan, Xianggen Cheng, Li Zeng"
+}

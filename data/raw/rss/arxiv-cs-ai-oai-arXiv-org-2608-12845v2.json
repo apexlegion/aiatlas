@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2608.12845v2",
+  "fetchedAt": "2026-12-11T17:56:24.087Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2608.12845v2",
+    "title": "FSGR: Mitigating Token Frequency Bias for Fair SID-Based Generative Recommendation",
+    "link": "https://arxiv.org/abs/2608.12845",
+    "description": "arXiv:2608.12845v2 Announce Type: replace-cross Abstract: Semantic ID (SID)-based generative recommendation has recently achieved remarkable success. However, it introduces a previously overlooked fairness issue, which we term \\textbf{Token Frequency Bias}, where high-frequency SID tokens are systematically over-predicted while low-frequency SID tokens are under-predicted. This bias originates from the combined effects of (i) imbalanced semantic codebooks during SID construction and (ii) item popularity imbalance together with the maximum likelihood estimation objective during recommendation training. Since SIDs inherently encode semantic information, different SID tokens are often associated with items from different semantic categories. Consequently, token frequency bias can lead to unfair exposure across item categories. Existing SID methods mainly focus on improving codebook quality and overlook the impact of token frequency imbalance on downstream recommendation fairness, while LLM debiasing methods often yield suboptimal results when directly applied to SID-based recommendation. To address this issue, we propose \\textbf{FSGR}, a fairness optimization framework for SID-based generative recommendation, which jointly mitigates bias in SID construction and recommendation training. During SID construction, we introduce Balanced Semantic Quantization to improve codebook utilization and construct more balanced SID representations while preserving recommendation performance. During recommendation training, it adopts a two-stage training strategy and introduces Hierarchical Frequency Calibration fairness-aware fine-tuning on tokens of target items. Experiments on three public datasets with two LLM backbones demonstrate that FSGR improves token-level distributional fairness and item-group exposure fairness, while maintaining competitive recommendation performance.",
+    "publishedAt": "2026-12-11",
+    "author": "Yuchen Zheng, Sihan Xu, Jingwen Yang, Xiangrui Cai, Haiwei Zhang, Xiaojie Yuan",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

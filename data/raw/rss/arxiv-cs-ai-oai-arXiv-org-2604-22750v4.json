@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2604.22750v4",
+  "fetchedAt": "2026-12-11T17:56:24.087Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2604.22750v4",
+    "title": "How Do AI Agents Spend Your Money? Analyzing and Predicting Token Consumption in Agentic Coding Tasks",
+    "link": "https://arxiv.org/abs/2604.22750",
+    "description": "arXiv:2604.22750v4 Announce Type: replace-cross Abstract: Wide adoption of AI agents in complex human workflows drives rapid growth of LLM token consumption. When agents are deployed on tasks that can require a large amount of tokens, three questions naturally arise: (1) How do AI agents spend the tokens? (2) What models are more token efficient? and (3) Can token usage be predicted before task execution to enable budget alerts? In this paper, we present a systematic study of token consumption in AI agents, analyzing up to twelve frontier LLMs across two coding-agent harnesses and four agentic environments, with repeated runs per task. We find that: (1) agentic tasks are uniquely expensive, with input tokens rather than output tokens accounting for most of the consumption. (2) Token usage is highly variable: on the same task, the most expensive run typically consumes twice as many tokens as the cheapest, and higher usage does not guarantee higher accuracy. (3) Human-labeled task difficulty only weakly aligns with actual resource expenditure. (4) Models differ systematically in token efficiency, with similarly accurate models consuming up to 3x different amounts, but the harness can change consumption several-fold and even reorder models. (5) Finally, agents that explore the repository before predicting their own usage are the most accurate of several pre-execution predictors, and pre-execution prediction enables budget alerts that flag over-budget runs before execution and avoid about 31% of execution cost. Our study reveals important insights regarding the economics of AI agents and can inspire new studies in this direction. Code and data are available at https://longjubai.github.io/agent_token_consumption/",
+    "publishedAt": "2026-12-11",
+    "author": "Longju Bai, Zhemin Huang, Huimin Zeng, Xingyao Wang, Jiao Sun, Kai-Wei Chang, Rada Mihalcea, Erik Brynjolfsson, Alex Pentland, Jiaxin Pei",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

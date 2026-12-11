@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2609.21743v2",
+  "fetchedAt": "2026-12-11T17:56:24.087Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2609.21743v2",
+    "title": "Balanced Prompt Adaptation against Entropy-Induced Collapse for Episodic Test-Time Binary Segmentation",
+    "link": "https://arxiv.org/abs/2609.21743",
+    "description": "arXiv:2609.21743v2 Announce Type: replace-cross Abstract: We study episodic test-time adaptation for binary segmentation: each unlabeled image-task pair is adapted independently from the pretrained model. With entropy minimization, the more numerous predicted class can dominate the aggregate update and suppress minority regions. We analyze this behavior using a shared-shift model and a sufficient local drift condition, and examine its connection to real prompt updates. The analysis motivates Balanced-Anchor Prompt Adaptation, which combines class-balanced anchor construction with prompt adaptation. High-confidence anchors are selected separately within each predicted class, and their cross-entropy losses are normalized to give foreground and background equal total weight when both classes are present. Adaptation updates only two text-side prototype residuals while keeping the vision-language encoders frozen, preserving the pretrained dense visual representation. Anchor locations and pseudo-labels are selected once from the initial prediction and remain fixed throughout adaptation. Experiments on 10,146 image-task instances across four datasets show improvements over zero-shot inference on each benchmark. Factorized ablations assess the contributions of class balancing and update parameterization. These results support class-balanced supervision and restricted prompt updates for episodic test-time binary segmentation.",
+    "publishedAt": "2026-12-11",
+    "author": "Zhengshan Wang, Joshua Charles Webster-Ford, Yifei Tian, Xinxin Wang, Long Chen, Weiping Ding, C. L. Philip Chen",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

@@ -1,7 +1,7 @@
 {
   "source": "huggingface",
   "sourceId": "stabilityai/stable-diffusion-xl-base-1.0",
-  "fetchedAt": "2026-12-10T16:42:29.296Z",
+  "fetchedAt": "2026-12-11T17:56:22.337Z",
   "data": {
     "_id": "64bfcd5ff462a99a04fd1ec8",
     "id": "stabilityai/stable-diffusion-xl-base-1.0",
@@ -25,8 +25,8 @@
       "deploy:azure",
       "region:us"
     ],
-    "downloads": 4707621,
-    "likes": 8441,
+    "downloads": 4711760,
+    "likes": 8445,
     "modelId": "stabilityai/stable-diffusion-xl-base-1.0",
     "author": "stabilityai",
     "sha": "462165984030d82259a11f4367a4eed129e94a7b",
@@ -222,15 +222,15 @@
     "spaces": [
       "RioShiina/ImageGen",
       "InstantX/InstantID",
+      "fastgpu/vram-and-gpu-cost-calculator",
       "yanze/PuLID-FLUX",
       "VAST-AI/TripoSG",
-      "fastgpu/vram-and-gpu-cost-calculator",
       "jasperai/LBM_relighting",
       "frogleo/Image-to-3D",
+      "frogleo/AI-Clothes-Changer",
       "hugging-apps/qwen-video-edit",
       "kandinskylab/Kandinsky-6.0-Pro-distill-5s",
-      "primerz/face-to-pixel-art-4K",
-      "hy3dlab/Image-to-3D",
+      "Gertie2013/dalle-mini-reboot",
       "arpthef/AI-Generate-Image",
       "FoxLabbz/voice-clone",
       "packyyy/ltx-uncensored-studio",
@@ -287,7 +287,6 @@
       "ymzhang319/FoleyCrafter",
       "turboedit/turbo_edit",
       "multimodalart/one-step-comparison",
-      "frogleo/AI-Clothes-Changer",
       "xingpng/CSGO",
       "ginipick/time-machine",
       "VAST-AI/MV-Adapter-Img2Texture",
@@ -319,7 +318,8 @@
       "multimodalart/Boogu-Image",
       "TIGER-Lab/AnyV2V",
       "tight-inversion/tight-inversion",
-      "clinteroni/outpainting-with-differential-diffusion-demo"
+      "clinteroni/outpainting-with-differential-diffusion-demo",
+      "briaai/BRIA-Eraser-API"
     ],
     "createdAt": "2023-07-25T13:25:51.000Z",
     "safetensors": {

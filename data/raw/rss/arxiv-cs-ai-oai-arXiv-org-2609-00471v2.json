@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2609.00471v2",
+  "fetchedAt": "2026-12-11T17:56:24.087Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2609.00471v2",
+    "title": "Operational Regimes in Non-Convex Optimization: A Multiplier-Based Taxonomy",
+    "link": "https://arxiv.org/abs/2609.00471",
+    "description": "arXiv:2609.00471v2 Announce Type: replace-cross Abstract: Solving a constrained optimization problem inside a dynamic system, such as the resource allocation of a wireless network, returns a primal decision and a vector of Lagrange multipliers whose entries depend on constraint scaling and whose length grows with the number of constraints. We turn the dual information into a small set of classes. A scale-free signature of three numbers, computed from the multipliers and constraint gradients (the total gradient-normalised reaction, the effective number of constraints that share it, and an interference index comparing the individual reactions with their net force), is partitioned by thresholds into four open operational regimes and a null hybrid interface. Under LICQ, second-order sufficiency and strict complementarity, we prove that the regime label is invariant under constraint permutations, positive rescalings of constraints and objective, and Euclidean similarities; that it is locally constant with an explicit radius; that transversal parameter paths cross regime boundaries at finitely many points; and that the hybrid set is the closed null boundary of the regimes. A linear-time classifier is exact at zero tolerance and sound otherwise, with sufficient accuracy bounds for solver iterates, sampled data and drifting data, so that a label can be reported with a margin that indicates when it can be trusted. Synthetic experiments verify the implementation and show that the bounds hold, though conservatively; Maros--M\\'esz\\'aros quadratic programs and multi-user MIMO beamforming show which regimes occur in practice and, with calibrated thresholds, that they correspond to identifiable operating zones. The outcome depends on the thresholds and on all variables sharing a unit, and few benchmark instances satisfy the regularity assumptions.",
+    "publishedAt": "2026-12-11",
+    "author": "Seyed Mohsen Kazemi, Shaahin Hessabi, Ali Movaghar",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

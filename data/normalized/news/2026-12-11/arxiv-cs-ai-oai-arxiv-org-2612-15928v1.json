@@ -1,0 +1,30 @@
+{
+  "type": "news",
+  "slug": "arxiv-cs-ai-oai-arxiv-org-2612-15928v1",
+  "name": "LoopBit: Low-Bit Looped LLMs Whose Loops Learn to Refine",
+  "summary": "arXiv:2612.15928v1 Announce Type: cross Abstract: Below two bits per weight, distilled language models keep most of their knowledge but lose long-chain reasoning: a $1.30$ GB ternary Qwen3.5-4B ret...",
+  "description": "arXiv:2612.15928v1 Announce Type: cross Abstract: Below two bits per weight, distilled language models keep most of their knowledge but lose long-chain reasoning: a $1.30$ GB ternary Qwen3.5-4B retains $86\\%$ of the bf16 core score but only $29\\%$ of its AIME score. Looping layers adds computation without adding bits, yet strong looped models are pretrained as loops from scratch. We present Loo...",
+  "tags": [
+    "news",
+    "arxiv-cs-ai"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv cs.AI",
+      "href": "https://arxiv.org/abs/2612.15928"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-11",
+      "type": "milestone",
+      "title": "Published",
+      "description": "Posted by arXiv cs.AI.",
+      "href": "https://arxiv.org/abs/2612.15928"
+    }
+  ],
+  "source": "arXiv cs.AI",
+  "publishedAt": "2026-12-11",
+  "expiryAt": "2027-01-10T00:00:00.000Z",
+  "author": "Guanxiong Luo, Qianjun Zheng, Tianchi Yu, Junqing Ma"
+}

@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2608.25735v4",
+  "fetchedAt": "2026-12-11T17:56:24.087Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2608.25735v4",
+    "title": "Pointing the Way, Hiding the Destination: Practical Private Dense Retrieval at Scale",
+    "link": "https://arxiv.org/abs/2608.25735",
+    "description": "arXiv:2608.25735v4 Announce Type: replace-cross Abstract: Hosted retrieval-augmented generation (RAG) and semantic search let users query proprietary corpora under two competing requirements: hiding each query and selection while revealing only the k authorized documents. Existing cryptographic protocols either incur full-corpus overhead per query or sacrifice retrieval quality through coarse clustering. We present Truffle, a single-provider private dense-retrieval protocol that decouples coarse candidate filtering from exact cryptographic scoring. Truffle trains a learned binary hash filter and protects each released query code with pure directional metric differential privacy (DP), pointing the provider to a compact, high-recall shortlist. The provider runs exact, ciphertext-simulatable packed homomorphic scoring over only that shortlist while streaming encrypted payloads, and the user opens at most k documents via active-secure k-out-of-K oblivious key transfer. Across five zero-shot BEIR corpora (25K-5.4M documents), Truffle retains 98.8-100% of full-corpus ranking quality without DP and 97% under pure metric DP. Protected retrieval completes in 0.12-0.58 s, adds under 10% to a 128-token Qwen3-32B RAG pipeline on 2.68M passages, and achieves an order-of-magnitude speedup over prior private-retrieval protocols at million scale. Against embedding-inversion, attribute-inference, and candidate-set attacks, Truffle substantially mitigates leakage relative to continuous embeddings while formally bounding per-query payload access. Our code is publicly available at https://github.com/sarendis56/Truffle.",
+    "publishedAt": "2026-12-11",
+    "author": "Peichun Hua, Danyang Chen, Junan Zhang, Haifeng Sun, Jingyu Wang, Diwen Xue, Mingyu Li, Yunming Xiao",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

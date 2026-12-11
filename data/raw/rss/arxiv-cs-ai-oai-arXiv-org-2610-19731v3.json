@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2610.19731v3",
+  "fetchedAt": "2026-12-11T17:56:24.087Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2610.19731v3",
+    "title": "What Happens to the Goal? Distinct Failures of Policy Alignment in Goal Misgeneralization",
+    "link": "https://arxiv.org/abs/2610.19731",
+    "description": "arXiv:2610.19731v3 Announce Type: replace-cross Abstract: Goal misgeneralization is a common failure mode in which an agent behaves competently out of distribution but pursues a proxy that coincided with the intended goal during training instead of the goal itself. However, it remains unclear what happens to the intended goal inside misgeneralizing agents, and whether these agents can be recovered without full retraining. While tracing the goal through misgeneralized agents in eight visual navigation and manipulation tasks, including robot control, we uncover that the goal is lost at one of three depths, defined by how strongly the goal guides the policy. This depth predicts which recovery works in each task. When the policy follows the goal but is outcompeted by the proxy, steering, which pushes the agent's activations toward the goal, redirects it to the goal's location, raising goal reach from 16.0% to 95.3%. When the policy reads but does not follow the goal, steering fails, but rewiring, which relearns only the last layers, recovers goal reach from 31.6% to 84.3%. When the goal is not read by the policy, neither recovery works, as the policy does not use the goal. Misgeneralized agents can fail in the same way and still need different treatments. Goal misgeneralization should therefore be studied and evaluated with respect to where the goal is lost, not only from its behavior.",
+    "publishedAt": "2026-12-11",
+    "author": "Julia Barth, Armin Sommer, Kunvar Thaman, Jannik Schilling",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

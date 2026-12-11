@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2609.12822v3",
+  "fetchedAt": "2026-12-11T17:56:24.087Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2609.12822v3",
+    "title": "Scaling Clinical Judgment to Evaluate Medical AI",
+    "link": "https://arxiv.org/abs/2609.12822",
+    "description": "arXiv:2609.12822v3 Announce Type: replace Abstract: Blinded physician evaluation has been considered by many to be the gold standard for assessing the clinical reasoning capabilities of large language models (LLMs). This is difficult to scale; thus, prior studies typically rely on small physician panels, often from a single institution or specialty, limiting the scientific questions investigated and making it unclear whether findings would be reproduced with different evaluators. Studies also increasingly use \"LLM-as-a-judge\" approaches, but little is known about how faithfully such approaches reflect physician assessments, and this approach often requires sending data to proprietary models. To address these challenges, we introduce PrecepTron, a local 32B model fine-tuned for physician-calibrated evaluation of open-ended responses. PrecepTron was trained using low-rank adaptation (LoRA) of a 32-billion-parameter model on a small number of physician examples. We also release GRAND-ROUNDS, a new large-scale physician-annotated benchmark of 9,217 scores from 160 clinicians across seven studies. We show that frontier LLMs in LLM-as-a-judge approaches often disagree with physicians and with each other, but fine-tuning PrecepTron on a small number of cases yields agreement with physicians similar to that between physicians themselves. We use PrecepTron to reproduce headline findings from five influential studies assessing LLMs for clinical care in JAMA, Science, and Nature Medicine without new human grading. We then use PrecepTron to answer new questions about how LLMs reason in medicine that would have been infeasible with human grading alone, including measuring the diagnostic accuracy of frontier LLMs when clinical cases are provided token by token. Together, PrecepTron and GRAND-ROUNDS provide a foundation for reproducible, large-scale study of how LLMs reason in medicine. All code, data, and labels are freely available for researchers.",
+    "publishedAt": "2026-12-11",
+    "author": "Thomas A. Buckley, Zahir Kanjee, Peter G. Brodeur, Byron Crowe, Anthony M. Pettinato, Aashna P. Shah, Adrian D. Haimovich, Liam G. McCoy, Daniel Restrepo, Jason A. Freed, Ethan Goh, Jonathan H. Chen, Laura Zwaan, Katherine E. Goodman, Daniel J. Morgan, Raja-Elie E. Abdulnour, Adam Rodman, Arjun K. Manrai",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

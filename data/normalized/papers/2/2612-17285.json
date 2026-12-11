@@ -1,0 +1,37 @@
+{
+  "type": "paper",
+  "slug": "2612-17285",
+  "name": "Do Generators Think in Pixels? Locating Reasoning in Image and Video Generators",
+  "summary": "Image and video generators are increasingly tested as visual reasoners: given a problem as an image, they must generate the answer. When they succeed, it is unclear whether the reasoning happened i...",
+  "description": "Image and video generators are increasingly tested as visual reasoners: given a problem as an image, they must generate the answer. When they succeed, it is unclear whether the reasoning happened in pixels or in words, and when they fail, whether they lacked the answer or the ability to draw it. We separate these cases with PixelProbe, a diagnostic suite curated from existing benchmarks: 1,800 problems from ten benchmarks, from text-only math to visual math to mazes, ARC and Queens, posed in paired views: solve and draw the answer, draw an answer we give, and answer in the model's own words...",
+  "tags": [
+    "arxiv",
+    "cs.CV"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv abstract",
+      "href": "https://arxiv.org/abs/2612.17285v1"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-10",
+      "type": "paper",
+      "title": "Published on arXiv",
+      "description": "Listed in category cs.CV.",
+      "href": "https://arxiv.org/abs/2612.17285v1"
+    }
+  ],
+  "authors": [
+    "Qianqi Yan",
+    "Jinru Han",
+    "Kaizhi Zheng",
+    "Yuhang Gan",
+    "Xin Eric Wang"
+  ],
+  "paperId": "2612.17285",
+  "category": "cs.CV",
+  "publishedAt": "2026-12-10",
+  "abstract": "Image and video generators are increasingly tested as visual reasoners: given a problem as an image, they must generate the answer. When they succeed, it is unclear whether the reasoning happened in pixels or in words, and when they fail, whether they lacked the answer or the ability to draw it. We separate these cases with PixelProbe, a diagnostic suite curated from existing benchmarks: 1,800 problems from ten benchmarks, from text-only math to visual math to mazes, ARC and Queens, posed in paired views: solve and draw the answer, draw an answer we give, and answer in the model's own words..."
+}

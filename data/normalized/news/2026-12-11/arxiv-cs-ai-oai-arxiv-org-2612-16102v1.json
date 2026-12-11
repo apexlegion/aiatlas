@@ -1,0 +1,30 @@
+{
+  "type": "news",
+  "slug": "arxiv-cs-ai-oai-arxiv-org-2612-16102v1",
+  "name": "Don't Waste Tokens: Relaxed Resampling Speculative Decoding (RRSD) for Autoregressive Image Generation",
+  "summary": "arXiv:2612.16102v1 Announce Type: cross Abstract: Speculative decoding accelerates autoregressive image generation by verifying several proposed tokens in a single forward pass. At the first reject...",
+  "description": "arXiv:2612.16102v1 Announce Type: cross Abstract: Speculative decoding accelerates autoregressive image generation by verifying several proposed tokens in a single forward pass. At the first rejection, standard speculative decoding commits a replacement and ends the pass because predictions for later positions were computed using the rejected token. We introduce Relaxed Resampling Speculative D...",
+  "tags": [
+    "news",
+    "arxiv-cs-ai"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv cs.AI",
+      "href": "https://arxiv.org/abs/2612.16102"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-11",
+      "type": "milestone",
+      "title": "Published",
+      "description": "Posted by arXiv cs.AI.",
+      "href": "https://arxiv.org/abs/2612.16102"
+    }
+  ],
+  "source": "arXiv cs.AI",
+  "publishedAt": "2026-12-11",
+  "expiryAt": "2027-01-10T00:00:00.000Z",
+  "author": "Juhyung Ha, Yu Wang, Frangil M Ramirez, David J Crandall"
+}
