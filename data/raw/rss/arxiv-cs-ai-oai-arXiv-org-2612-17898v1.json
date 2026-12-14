@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2612.17898v1",
+  "fetchedAt": "2026-12-14T17:10:28.774Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2612.17898v1",
+    "title": "SPIFFY-MCMC: Speed-Partitioned InFerence with Fidelity laYers for MCMC",
+    "link": "https://arxiv.org/abs/2612.17898",
+    "description": "arXiv:2612.17898v1 Announce Type: new Abstract: Markov chain Monte Carlo (MCMC) methods are widely used to draw samples from complex probability distributions when direct analytical solutions are infeasible. Multi-fidelity MCMC methods accelerate inference by exploiting cheap, low fidelity approximations to more quickly explore the sample space. Fast-slow methods accelerate inference by partitioning variables into slow and fast sets, exploiting the fact that updates to the fast parameters are computationally faster. Treating both fidelity levels and fast-slow parameters as exploitable resources, we introduce SPIFFY-MCMC, which gets the best of both worlds: It inherits the mixing gains of multi-fidelity approximation while also exploiting the low marginal cost of forward-model-free nuisance parameters. Experimental results show that SPIFFY-MCMC outperforms both of these approaches across Gaussian process regression and two different scientific domains: cosmology and seismology. We also prove rigorous theoretical guarantees including convergence rates and a cost-optimal oversampling schedule that motivates the power-law used in practice.",
+    "publishedAt": "2026-12-14",
+    "author": "Haoyu Sang, Harini Venkatesan, Christian R. Shelton, Simeon Bird, Helena Garcia Escudero",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

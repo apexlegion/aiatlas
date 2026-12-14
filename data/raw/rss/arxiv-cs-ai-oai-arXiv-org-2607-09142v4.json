@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2607.09142v4",
+  "fetchedAt": "2026-12-14T17:10:28.774Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2607.09142v4",
+    "title": "MedRealMM: A Real-World Multimodal Benchmark for Chinese Online Medical Consultation",
+    "link": "https://arxiv.org/abs/2607.09142",
+    "description": "arXiv:2607.09142v4 Announce Type: replace Abstract: Large language models (LLMs) are increasingly deployed in online medical consultation, yet existing benchmarks remain poorly aligned with real clinical practice. Many use synthetic conversations or patient simulators, omit patient-uploaded medical images, or rely on multiple-choice tasks and lexical-overlap metrics that do not adequately capture the clinical quality of open-ended responses. We introduce MedRealMM, a benchmark comprising 5,620 de-identified Chinese-language consultation cases from 64 clinical departments at a nationwide internet hospital. We identify Multimodal Clinical Challenge Points (MCCPs), clinically demanding turns at which models must generate the physician's next response given the dialogue and patient-uploaded images. An LLM agent uses physician feedback to iteratively refine a rubric for each case. Each rubric rewards desirable clinical behaviors and penalizes errors. We evaluate 19 general-purpose and medical LLMs, including text-only and multimodal systems. On these challenge points, access to images improves model performance, and frontier models achieve overall scores comparable to those of treating physicians. Some frontier models satisfy more positive criteria and trigger more negative criteria than treating physicians do, highlighting the difficulty of avoiding potentially unsafe responses.",
+    "publishedAt": "2026-12-14",
+    "author": "Runhan Shi, Quan Zhou, Yuqian Xu, Shuai Yang, Xin Wu, Zitong Zhou, Hui Liu, Bin Zha, Zheming Wang, Liya Li, Wei Wei, Jinru Ding, Wenrao Pang, Mouxiao Bian, Haoyuan Hu, Jun Xu, Jie Xu",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "type": "news",
+  "slug": "arxiv-cs-ai-oai-arxiv-org-2611-30542v2",
+  "name": "GC-MoE K3: Scheduling the Full MoE Sublayer for the Kimi K3 Family",
+  "summary": "arXiv:2611.30542v2 Announce Type: replace-cross Abstract: Kimi K3 and Kimi K3.1 Pro share a mixture-of-experts (MoE) sublayer with a latent routed branch and a full-width shared branch. GC-MoE K3 s...",
+  "description": "arXiv:2611.30542v2 Announce Type: replace-cross Abstract: Kimi K3 and Kimi K3.1 Pro share a mixture-of-experts (MoE) sublayer with a latent routed branch and a full-width shared branch. GC-MoE K3 schedules the complete sublayer, from post-attention input to the final sum, across separate communication and compute partitions. The shared experts read the original input, so their first projection...",
+  "tags": [
+    "news",
+    "arxiv-cs-ai"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv cs.AI",
+      "href": "https://arxiv.org/abs/2611.30542"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-14",
+      "type": "milestone",
+      "title": "Published",
+      "description": "Posted by arXiv cs.AI.",
+      "href": "https://arxiv.org/abs/2611.30542"
+    }
+  ],
+  "source": "arXiv cs.AI",
+  "publishedAt": "2026-12-14",
+  "expiryAt": "2027-01-13T00:00:00.000Z",
+  "author": "Yong Li, Haoyu Wang, Kan Liu, Tao Lan"
+}

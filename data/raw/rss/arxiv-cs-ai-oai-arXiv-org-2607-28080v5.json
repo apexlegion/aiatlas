@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2607.28080v5",
+  "fetchedAt": "2026-12-14T17:10:28.774Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2607.28080v5",
+    "title": "On a joint simultaneous learning of relevant feature subsets and subspaces in regression-like problems",
+    "link": "https://arxiv.org/abs/2607.28080",
+    "description": "arXiv:2607.28080v5 Announce Type: replace-cross Abstract: We derive entropy-optimal manifold regression (EOMR) and its learning algorithm from one simple probabilistic variational problem. EOMR jointly learns a shared feature subset, a regression subspace and a reduced regression per regime. Shannon entropy regularization yields softmax weights to smoothly blend local affine forecasts and entropy-optimal weights for observations. We show that in the stationary case bounding the reduced slopes yields computationally scalable $\\ell_{2/3}$ sparsification, which favors sparsity more than lasso's $\\ell_1$ penalty. Block updates require neither end-to-end backpropagation nor stochastic gradient descent. Each sweep uses $O(DT)$ work and memory for $D$ features and $T$ observations at fixed model dimensions and inner iteration counts. Given a feature subset, we prove that EOMR attains, in the limit, the optimal uniform error of half the largest response difference between inputs agreeing on it. For smooth responses determined by $s$ retained features, $O(\\eta^{-s/2})$ rank-one regimes suffice for uniform accuracy $\\eta$ at fixed scale and curvature, independently of $D$, even on $[0,1]^D$. Scaling assignment regularization with regime count can reduce the number of local Taylor regressions from exponential to polynomial in $1/\\eta$. EOMR was compared to a broad range of ML and AI tools. On Lorenz--96, EOMR gave the lowest root mean squared error (RMSE) at every lead, even under stronger forcing. Forecasting plasma turbulence 948 nanoseconds ahead, EOMR had the lowest RMSE on all five test blocks. Persistence, the strongest baseline by median RMSE, had 3.05 times EOMR's median error. All five fits retained three or four of 500 inputs, all delays of the same plasma mode, while the number of regimes ranged from one to six. In a separate ten-seed comparison, learning observation weights reduced mean pooled test RMSE by 56 percent.}",
+    "publishedAt": "2026-12-14",
+    "author": "Illia Horenko",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2612.19031v1",
+  "fetchedAt": "2026-12-14T17:10:28.774Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2612.19031v1",
+    "title": "Beyond Compliance: Norm Internalisation in Multi-Agent Systems",
+    "link": "https://arxiv.org/abs/2612.19031",
+    "description": "arXiv:2612.19031v1 Announce Type: cross Abstract: Social norms in multi-agent systems specify expected behaviours, and sanctions promote compliance with them. However, compliance under enforcement does not imply internalisation. A norm is internalised when agents continue to follow it after enforcement stops. We ask whether, and under what sanctioning regimes, learning agents can internalise a norm. We compare centralised individual sanctions, centralised group sanctions, decentralised peer sanctions, and their hybrids. Hybrid enforcement improves compliance when central monitoring is limited. However, when agents continue learning without sanctions, no regime sustains its enforcement-phase compliance. To close this internalisation gap, we introduce a self-sanction critic that learns the sanctions associated with an agent's actions and applies the predicted cost internally once external enforcement is withdrawn. The critic internalised the norm under individual, peer and hybrid sanctions.",
+    "publishedAt": "2026-12-14",
+    "author": "Yining Yuan, Weiru Liu, Nirav Ajmeri",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

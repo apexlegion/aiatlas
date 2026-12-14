@@ -1,0 +1,42 @@
+{
+  "type": "paper",
+  "slug": "2612-19022",
+  "name": "PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics",
+  "summary": "Polymers are widely used in thermal applications, but most amorphous polymers have low thermal conductivities in the range of 0.1 to 0.5 W/(m K). The chemical space of candidate polymers is enormou...",
+  "description": "Polymers are widely used in thermal applications, but most amorphous polymers have low thermal conductivities in the range of 0.1 to 0.5 W/(m K). The chemical space of candidate polymers is enormous, and physical simulation predictions, e.g., molecular dynamics (MD), cost significant time and computational resources. To choose where to sample, experts use their knowledge and intuition of structure-property relationships to select a polymer family. Here, we present PolyCoSci, a recurrent agent harness in which a large language model (LLM) agent starts each search round from the results of ea...",
+  "tags": [
+    "arxiv",
+    "cs.AI"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv abstract",
+      "href": "https://arxiv.org/abs/2612.19022v1"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-11",
+      "type": "paper",
+      "title": "Published on arXiv",
+      "description": "Listed in category cs.AI.",
+      "href": "https://arxiv.org/abs/2612.19022v1"
+    }
+  ],
+  "authors": [
+    "Guoyue Xu",
+    "Renzheng Zhang",
+    "Yuhan Liu",
+    "Sobin Alosious",
+    "Mengzhao Jia",
+    "Zehong Wang",
+    "Qian Ouyang",
+    "Yanfang Ye",
+    "Meng Jiang",
+    "Tengfei Luo"
+  ],
+  "paperId": "2612.19022",
+  "category": "cs.AI",
+  "publishedAt": "2026-12-11",
+  "abstract": "Polymers are widely used in thermal applications, but most amorphous polymers have low thermal conductivities in the range of 0.1 to 0.5 W/(m K). The chemical space of candidate polymers is enormous, and physical simulation predictions, e.g., molecular dynamics (MD), cost significant time and computational resources. To choose where to sample, experts use their knowledge and intuition of structure-property relationships to select a polymer family. Here, we present PolyCoSci, a recurrent agent harness in which a large language model (LLM) agent starts each search round from the results of ea..."
+}

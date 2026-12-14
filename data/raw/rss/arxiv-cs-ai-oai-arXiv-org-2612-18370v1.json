@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2612.18370v1",
+  "fetchedAt": "2026-12-14T17:10:28.774Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2612.18370v1",
+    "title": "TNI-Seg: Textual Non-Interference for Medical Vision-Language Segmentation under Prompt Interventions (Extended Version)",
+    "link": "https://arxiv.org/abs/2612.18370",
+    "description": "arXiv:2612.18370v1 Announce Type: cross Abstract: Medical vision-language segmentation uses textual prompts to guide pixel-level prediction, yet many existing methods encode the entire prompt as a unified condition, allowing heterogeneous textual attributes to jointly affect the predicted mask. When the image and annotated target remain fixed, however, changes to diagnostic, uncertainty, severity, or redundant descriptions should not necessarily alter the segmentation boundary, while image-inconsistent text should not override the available visual evidence. To study this problem, we propose TNI-Seg, a framework for textual non-interference under prompt interventions. TNI-Seg first predicts an image-only base mask and then allows independently extracted, rule-based attribute phrases to modify it only through clause-local gated residuals. Counterfactual consistency is imposed on rule-defined mask-invariant edits, while residual-energy suppression is supervised using parser-identified negations. We evaluate clean-prompt segmentation, controlled mask-invariant edits, held-out image-inconsistent prompts, and selected out-of-domain visual shifts across multiple modalities, anatomical sites, and lesion types. The results show that TNI-Seg maintains competitive clean-prompt accuracy, preserves the utility of mask-relevant text, and reduces prediction changes induced by the evaluated mask-invariant and image-inconsistent prompts. This extended version presents additional matched controls, annotation audits, and evaluations of limited target-switching and free-form settings.",
+    "publishedAt": "2026-12-14",
+    "author": "Fan Zhang, Shaolin Xin, Hua Wang",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

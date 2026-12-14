@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2611.27710v2",
+  "fetchedAt": "2026-12-14T17:10:28.774Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2611.27710v2",
+    "title": "Abstract What Varies, Reuse Longer Patterns: Efficient Offline Chain-of-Thought Compression",
+    "link": "https://arxiv.org/abs/2611.27710",
+    "description": "arXiv:2611.27710v2 Announce Type: replace Abstract: Offline chain-of-thought (CoT) compression creates shorter supervision for efficient reasoning, but per-example compressors repeatedly process similar expressions across traces, wasting compressor budget. Methods that reuse identical text across examples miss longer shared expressions when names, numbers, or formulas change from one question to another. We introduce CRAFT, which abstracts problem-specific details into slots to uncover partially lexicalized expression templates (PLETs) and clusters wording variants into families. Compressing each family representative once yields shared deletion or rewriting edits, which are applied with each occurrence's own details to construct compact, ordinary-text training targets. Against full-corpus per-example compression, median budget savings reach 94.4% (deletion) and 90.8% (rewriting), with a median rewriting accuracy loss of 0.60 percentage points at comparable lengths. At matched budgets, CRAFT extends the per-example accuracy-length Pareto frontier in 14 of 16 settings. Compared with Supertoken, CRAFT Rewrite generates shorter traces and extends both prompting and truncation frontiers further in all eight settings, with higher accuracy in five.",
+    "publishedAt": "2026-12-14",
+    "author": "Shibo Wang, Yuzhe He, Yifeng Zhao, Yunjiao Zhou, Zepeng Ning, Hanzhang Zhou, Kezhi Mao, Junlang Qian",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

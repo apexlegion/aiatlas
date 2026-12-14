@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2612.18254v1",
+  "fetchedAt": "2026-12-14T17:10:28.774Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2612.18254v1",
+    "title": "The Space of Fitting Queries for Temporal Data Examples",
+    "link": "https://arxiv.org/abs/2612.18254",
+    "description": "arXiv:2612.18254v1 Announce Type: new Abstract: A query fits a set of positive and negative data examples if it returns all positive examples and none of the negative ones. Fitting queries underpin the query-by-example paradigm, serve as summaries of positive examples, and define the search space for query learning. In this article, we investigate this space for temporal data and temporal conjunctive path queries. We first determine the computational complexity of two fundamental problems: existence, which asks whether any fitting query exists, and verification, which asks whether a given query fits a given set of examples. We then analyse the structure of the fitting space, establishing tight complexity bounds for the existence and verification of (i) most specific (logically strongest), (ii) most general (logically weakest), and (iii) shortest and longest fitting queries. We also determine the complexity of deciding uniqueness of such queries and of counting them. Most of our results are accompanied by optimal algorithms for constructing fitting queries. Finally, we outline a SAT encoding of fitting queries, which offers an alternative way of constructing the required queries using off-the-shelf SAT solvers.",
+    "publishedAt": "2026-12-14",
+    "author": "Vladislav Ryzhikov, Frank Wolter, Michael Zakharyaschev",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

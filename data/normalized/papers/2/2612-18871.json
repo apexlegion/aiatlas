@@ -1,0 +1,36 @@
+{
+  "type": "paper",
+  "slug": "2612-18871",
+  "name": "ITDRBench: An Agent in a China Shop",
+  "summary": "In a live incident, a defensive agent must manage the tension between acting quickly to contain the attacker and keeping production workloads running. A change can be urgent before the agent knows...",
+  "description": "In a live incident, a defensive agent must manage the tension between acting quickly to contain the attacker and keeping production workloads running. A change can be urgent before the agent knows which services it could disrupt. Checking dependencies can narrow the response and protect those services. The attacker can still cause damage or take data during those checks. In an identity breach, the same access can let an intruder take data and let an application serve legitimate requests. ITDRBench tracks exports and service health during the response. From the state at report submission, it...",
+  "tags": [
+    "arxiv",
+    "cs.AI"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv abstract",
+      "href": "https://arxiv.org/abs/2612.18871v1"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-11",
+      "type": "paper",
+      "title": "Published on arXiv",
+      "description": "Listed in category cs.AI.",
+      "href": "https://arxiv.org/abs/2612.18871v1"
+    }
+  ],
+  "authors": [
+    "Steven Dashevsky",
+    "Roy Hajaj",
+    "Amit Berger",
+    "Yoav Ravid"
+  ],
+  "paperId": "2612.18871",
+  "category": "cs.AI",
+  "publishedAt": "2026-12-11",
+  "abstract": "In a live incident, a defensive agent must manage the tension between acting quickly to contain the attacker and keeping production workloads running. A change can be urgent before the agent knows which services it could disrupt. Checking dependencies can narrow the response and protect those services. The attacker can still cause damage or take data during those checks. In an identity breach, the same access can let an intruder take data and let an application serve legitimate requests. ITDRBench tracks exports and service health during the response. From the state at report submission, it..."
+}

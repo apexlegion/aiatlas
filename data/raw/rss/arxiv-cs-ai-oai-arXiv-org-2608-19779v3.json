@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2608.19779v3",
+  "fetchedAt": "2026-12-14T17:10:28.774Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2608.19779v3",
+    "title": "An Irreducible Quantum Advantage in Aligning World Models with Reality",
+    "link": "https://arxiv.org/abs/2608.19779",
+    "description": "arXiv:2608.19779v3 Announce Type: replace-cross Abstract: World models provide digital simulacra of the true world, allowing agents to be trained and tested before costly real-world deployment. At each time step, they receive an action and generate an observation and reward matching the statistics of the true world. In complex environments where present outcomes depend on events far in the past, this requires memory. One might expect that, by increasing memory, we can always build a model accurately enough to align the optimal agent policies of the real and virtual worlds. We show that this is false for classical models, even when modelling classical true worlds. We construct true worlds in which every finite-memory classical model fails along certain trajectories: they either predict a near tie between their top two actions when one action is clearly best in the true world, or repeatedly rank a suboptimal action first. When deployed, policies inferred to be optimal misalign, incurring loss per decision that stays bounded away from zero. In contrast, we design quantum world models with finite memory whose predicted returns and preferred actions match those of the true world after every possible history, ensuring that the optimal policies of the real and virtual worlds remain perfectly aligned.",
+    "publishedAt": "2026-12-14",
+    "author": "Josep Lumbreras, Hailan Ma, Jayne Thompson, Mile Gu",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

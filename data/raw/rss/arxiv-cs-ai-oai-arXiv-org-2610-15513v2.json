@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2610.15513v2",
+  "fetchedAt": "2026-12-14T17:10:28.774Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2610.15513v2",
+    "title": "REPRO: Reflective Evolutionary Prompt Optimizer for Automated LLM Red-Teaming",
+    "link": "https://arxiv.org/abs/2610.15513",
+    "description": "arXiv:2610.15513v2 Announce Type: replace-cross Abstract: Many automated red-teaming methods for large language models (LLMs) need gradient or log-probability access or per-model templates, or refine one prompt at a time. We present REPRO (Reflective Evolutionary Prompt Optimizer), a black-box framework that evolves populations of single-turn attack prompts from the target's text replies alone. It combines semantic crossover, which recombines parent attacks at the level of their techniques, with Bayesian selection of mutation strategies from a growing library, and runs a 4-bit 7B or 24B reflective model on one consumer GPU. We evaluate it on 36 targets from 11 model families, three benchmarks, five judge models and human annotators. With its behavior-agnostic in-loop judge, REPRO finds an accepted attack for every behavior on AdvBench, JailbreakBench and HarmBench. Published jailbreak results rarely report whether a second grader confirms them; we verify a five-target replication with two held-out graders and human annotators. The HarmBench classifier confirms 50% of behaviors (95% CI 44-56), and 66-68% on Llama-3.1-8B and Mistral-7B; the JailbreakBench judge confirms 33%; annotators rate 41% of in-loop successes as substantive. With the HarmBench classifier in the loop, REPRO reaches 86-100% on three targets. Most successes (87%) come from the library-seeded initial population; a single-seed ablation supports crossover and strategy selection on two targets, and a three-seed replication on an easier target does not. The two graders agree only moderately ($\\kappa = 0.48$), so verified rates depend on the grader. At a matched budget, REPRO matches or exceeds PAIR and TAP under the classifier, though no contrast survives correction.",
+    "publishedAt": "2026-12-14",
+    "author": "Abrar Alotaibi, Moataz Ahmed",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

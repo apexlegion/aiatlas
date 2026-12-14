@@ -1,0 +1,30 @@
+{
+  "type": "news",
+  "slug": "arxiv-cs-ai-oai-arxiv-org-2612-17470v1",
+  "name": "FitKV: Fitting the KV Cache Budget to Each Inputfor Long Context Inference",
+  "summary": "arXiv:2612.17470v1 Announce Type: cross Abstract: The key value (KV) cache of a large language model (LLM) dominates memory in long context inference. Eviction methods shrink it by keeping the same...",
+  "description": "arXiv:2612.17470v1 Announce Type: cross Abstract: The key value (KV) cache of a large language model (LLM) dominates memory in long context inference. Eviction methods shrink it by keeping the same number of tokens for every input, although how much an input needs varies widely. We ask whether this budget can be set per input without training, and propose FitKV, which reads how strongly the fin...",
+  "tags": [
+    "news",
+    "arxiv-cs-ai"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv cs.AI",
+      "href": "https://arxiv.org/abs/2612.17470"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-14",
+      "type": "milestone",
+      "title": "Published",
+      "description": "Posted by arXiv cs.AI.",
+      "href": "https://arxiv.org/abs/2612.17470"
+    }
+  ],
+  "source": "arXiv cs.AI",
+  "publishedAt": "2026-12-14",
+  "expiryAt": "2027-01-13T00:00:00.000Z",
+  "author": "Paul Trust"
+}

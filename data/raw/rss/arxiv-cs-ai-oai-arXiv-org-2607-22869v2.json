@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2607.22869v2",
+  "fetchedAt": "2026-12-14T17:10:28.774Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2607.22869v2",
+    "title": "Multi-primitive in-memory computing for Monte Carlo tree search",
+    "link": "https://arxiv.org/abs/2607.22869",
+    "description": "arXiv:2607.22869v2 Announce Type: replace-cross Abstract: No single in-memory computing primitive serves the four differing phases of Monte Carlo tree search, which means accelerating one phase exposes another. Here, we introduce phase-to-primitive decomposition, which maps selection to content-addressable memory, expansion to child-allocation logic, rollout to resistive-memory neural evaluation, and backpropagation to static random-access memory updates within one core. For empty-board 9x9 Go, an architectural model of a preloaded core at a 22-nm target estimates 55.187 ms latency and 3.704 mJ energy per 5,000-iteration move. The model assumes a 500 MHz clock and excludes host game rules, input and output, and weight programming. Across assumed analog-to-digital converter standby levels, energy spans 2.915 to 6.070 mJ. Latency is comparable to single-position processor searches at this budget, whereas a batched graphics-processor search is 6.7 times faster. Selection and rollout take 92.8% of the latency. Exposing such per-phase costs makes the decomposition a basis for investigating algorithms with heterogeneous phases.",
+    "publishedAt": "2026-12-14",
+    "author": "Tergel Molom-Ochir, Benjamin F. Morris III, Yintao He, Archit Gajjar, Giacomo Pedretti, Hai Helen Li, Yiran Chen, Jim Ignowski, Aishwarya Natarajan",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

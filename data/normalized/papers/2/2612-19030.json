@@ -1,0 +1,36 @@
+{
+  "type": "paper",
+  "slug": "2612-19030",
+  "name": "EigenMark : Robust and Undetectable Image Watermarking",
+  "summary": "We study robust and computationally undetectable image watermarking for diffusion models. Edits such as crop-resize can preserve visible image content while substantially perturbing the recovered l...",
+  "description": "We study robust and computationally undetectable image watermarking for diffusion models. Edits such as crop-resize can preserve visible image content while substantially perturbing the recovered latent, making watermark detection difficult. We introduce EigenMark, a watermarking scheme that draws on cryptography, signal processing, diffusion theory, and high-dimensional statistics. Our main contribution is to identify a stable subspace for watermark embedding that exhibits small recovery error after editing and diffusion inversion. Motivated by the observation that different edits affect d...",
+  "tags": [
+    "arxiv",
+    "cs.CR"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv abstract",
+      "href": "https://arxiv.org/abs/2612.19030v1"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-11",
+      "type": "paper",
+      "title": "Published on arXiv",
+      "description": "Listed in category cs.CR.",
+      "href": "https://arxiv.org/abs/2612.19030v1"
+    }
+  ],
+  "authors": [
+    "Syamantak Kumar",
+    "Brian Jiang",
+    "Noah Golowich",
+    "Purnamrita Sarkar"
+  ],
+  "paperId": "2612.19030",
+  "category": "cs.CR",
+  "publishedAt": "2026-12-11",
+  "abstract": "We study robust and computationally undetectable image watermarking for diffusion models. Edits such as crop-resize can preserve visible image content while substantially perturbing the recovered latent, making watermark detection difficult. We introduce EigenMark, a watermarking scheme that draws on cryptography, signal processing, diffusion theory, and high-dimensional statistics. Our main contribution is to identify a stable subspace for watermark embedding that exhibits small recovery error after editing and diffusion inversion. Motivated by the observation that different edits affect d..."
+}

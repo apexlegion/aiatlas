@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2505.10457v4",
+  "fetchedAt": "2026-12-14T17:10:28.774Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2505.10457v4",
+    "title": "SEAL: Searching Expandable Architectures for Incremental Learning",
+    "link": "https://arxiv.org/abs/2505.10457",
+    "description": "arXiv:2505.10457v4 Announce Type: replace-cross Abstract: Incremental learning trains models on a sequential stream of tasks, requiring a balance between plasticity (learning new information) and stability (preserving past knowledge). This challenge is relevant to resource-constrained applications, including Internet of Things (IoT) devices and embedded systems. Repeating neural architecture search (NAS) at each batch is costly, while fixed directions restrict architectural choices. We introduce SEAL, which uses NAS-the automatic design of neural networks-to jointly optimize a base architecture and its growth direction in a single initial search. The direction specifies how depth, width, and kernel size can increase as data arrive without repeating the search; a manually set threshold controls when expansion occurs. Search considers accuracy, model size, and sensitivity to weight perturbations. Experiments on three benchmarks with sequential data batches and unchanged classes show competitive performance against established incremental learning baselines in terms of accuracy, forgetting, and forward transfer, an indicator of plasticity.",
+    "publishedAt": "2026-12-14",
+    "author": "Matteo Gambella, Manuel Roveri",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

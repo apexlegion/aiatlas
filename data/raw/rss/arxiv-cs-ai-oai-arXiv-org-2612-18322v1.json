@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2612.18322v1",
+  "fetchedAt": "2026-12-14T17:10:28.774Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2612.18322v1",
+    "title": "ProtoQPM: General, Backbone-Aligned Prototypes for Globally Interpretable Image Classification",
+    "link": "https://arxiv.org/abs/2612.18322",
+    "description": "arXiv:2612.18322v1 Announce Type: cross Abstract: Vision foundation models, such as the DINO family, are strong feature extractors, yet simple classifiers built on top of them remain hard to interpret. Prototype-based classifiers offer a path to interpretability, but they often lack general prototypes, needing an impractically large number to reach state-of-the-art performance. We present ProtoQPM, a globally interpretable image classifier with general prototypes built on top of strictly frozen backbones. ProtoQPM (i) grounds every prototype in a real training patch; (ii) learns few broadly shared prototypes, enabling global interpretability via contrastive class representations; and (iii) keeps the interpretable adapter aligned with the frozen backbone through similarity conservation. Applied across a variety of vision foundation models on four fine-grained benchmarks and large-scale ImageNet-1k, ProtoQPM reaches accuracy competitive with prior interpretable prototype classifiers while using far fewer, general, fully grounded prototypes that enable global interpretability via class comparison, the first model to unite global interpretability with reasoning by prototype similarity. Relative to the prototype-free sparse decision layer adapter it builds on, ProtoQPM adds real-patch grounding and achieves backbone alignment markedly stronger than that adapter's and than that of the competing prototype classifiers that adapt the representation.",
+    "publishedAt": "2026-12-14",
+    "author": "Robert Zimmermann, Thomas Norrenbrock, Bodo Rosenhahn",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

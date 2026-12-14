@@ -1,0 +1,30 @@
+{
+  "type": "news",
+  "slug": "arxiv-cs-ai-oai-arxiv-org-2612-17468v1",
+  "name": "Millrace: Efficient Pipelined Training for Speculative Decoding",
+  "summary": "arXiv:2612.17468v1 Announce Type: cross Abstract: Speculative decoding accelerates large language model inference by using a smaller draft model to propose tokens for the larger model to verify in...",
+  "description": "arXiv:2612.17468v1 Announce Type: cross Abstract: Speculative decoding accelerates large language model inference by using a smaller draft model to propose tokens for the larger model to verify in parallel. Modern drafts learn from the larger model's intermediate features, making their training cost depend on how these features are prepared and delivered. Storing all features for 250B tokens re...",
+  "tags": [
+    "news",
+    "arxiv-cs-ai"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv cs.AI",
+      "href": "https://arxiv.org/abs/2612.17468"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-14",
+      "type": "milestone",
+      "title": "Published",
+      "description": "Posted by arXiv cs.AI.",
+      "href": "https://arxiv.org/abs/2612.17468"
+    }
+  ],
+  "source": "arXiv cs.AI",
+  "publishedAt": "2026-12-14",
+  "expiryAt": "2027-01-13T00:00:00.000Z",
+  "author": "Si Shen, Chen Chen, Hao-Yuan He, Jiajie Huang, Pengfei Liu, Tingxuan Han, Jiaqi Zheng, Runzhou Liu, Xinqi Li, Zhongzhe Hu, Zhenhua Dong, Guihai Chen"
+}

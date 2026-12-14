@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2605.28219v2",
+  "fetchedAt": "2026-12-14T17:10:28.774Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2605.28219v2",
+    "title": "SmartIterator: Visual Analytics Workflows for Supervising Unsupervised Data Grouping",
+    "link": "https://arxiv.org/abs/2605.28219",
+    "description": "arXiv:2605.28219v2 Announce Type: replace-cross Abstract: Unsupervised methods that group data items, such as clustering, community detection, and topic modeling, are commonly tuned by searching for an ``optimal'' parameter setting with summary statistics and heuristics such as the elbow method. Statistics of a whole result can hide findings that appear only when the results of different runs are compared in detail, for example a small group of items that differ strongly from the rest. We present \\emph{SmartIterator}~(SI), a general visual analytics approach to the systematic comparative exploration of the results of multiple runs. SI takes an ordered sequence of results across a range of parameter settings as the object of analysis. It combines quality metrics along this sequence with interactive visual tracing of how groups persist, split, and merge, with similarities between groups from different runs, and with domain-specific views of the groups. We instantiate the approach in six-phase workflows for density-based clustering, partition-based clustering, and topic modeling. A software prototype, \\emph{IteraScope}~(IS), developed to apply, test, and refine the approach, supports the workflows. We demonstrate them in three case studies with different types of data (spatio-temporal, multivariate, and textual) and different methods. In each study, tracing the groups revealed what quality metrics did not show. Informal feedback from data scientists, visualization researchers, teachers, and students supports the utility of the approach and its value for teaching; a controlled comparison with metric-based selection is future work.",
+    "publishedAt": "2026-12-14",
+    "author": "Gennady Andrienko, Natalia Andrienko",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

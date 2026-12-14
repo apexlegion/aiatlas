@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2605.23024v2",
+  "fetchedAt": "2026-12-14T17:10:28.774Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2605.23024v2",
+    "title": "Estimating the Breaking Depth of Exact State Tracking: Identifiability and Error Bounds",
+    "link": "https://arxiv.org/abs/2605.23024",
+    "description": "arXiv:2605.23024v2 Announce Type: replace Abstract: A language model that tracks an exact state over many steps can be undone by a single wrong step. Earlier work let the per-step error grow linearly with depth and derived a breaking depth, past which, under that model, an error-free run has probability below a chosen level. We study what this depth depends on and how well it can be estimated. Apart from the chosen level, it depends only on the baseline error and a single combined growth rate, and both are fitted to data. Small errors in these two inputs shift the breaking depth roughly in proportion or less. Going the other way, from a given breaking depth back to the growth rate, magnifies them. All bounds are explicit.",
+    "publishedAt": "2026-12-14",
+    "author": "Dongxin Guo",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}
