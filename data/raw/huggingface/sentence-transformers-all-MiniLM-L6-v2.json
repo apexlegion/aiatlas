@@ -1,7 +1,7 @@
 {
   "source": "huggingface",
   "sourceId": "sentence-transformers/all-MiniLM-L6-v2",
-  "fetchedAt": "2026-12-14T17:10:27.870Z",
+  "fetchedAt": "2026-12-15T21:30:09.009Z",
   "data": {
     "_id": "621ffdc136468d709f180294",
     "id": "sentence-transformers/all-MiniLM-L6-v2",
@@ -57,8 +57,8 @@
       "deploy:azure",
       "region:us"
     ],
-    "downloads": 148250259,
-    "likes": 5923,
+    "downloads": 147356628,
+    "likes": 5933,
     "modelId": "sentence-transformers/all-MiniLM-L6-v2",
     "author": "sentence-transformers",
     "sha": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
@@ -228,16 +228,15 @@
     "spaces": [
       "Rushikesh-11/notestream-ai",
       "intikhabahmadshah/Smart-Tender-FIDIC-Analyzer",
-      "hakari-bench/leaderboard",
+      "MTEB-BR/leaderboard",
+      "andreska/AdregaAIChat61",
       "LoneWolfgang/Abalone-RAG-Demo",
       "Ameya729/fmcg-demand-forecasting",
-      "rakshitnirvan/NexusRAG",
-      "bhuvikanaulani/deep_research_agent",
       "muhamed111/ai-ml-rag-assistant",
-      "DaniyalAhmedKhan/Ai-Vid-Intelligent-System",
       "Nurilloh077777/jaydari-rag",
       "sonic-sivayya/asksrm-backend",
       "lin-nie/SiMDex",
+      "LevelVoid/flowmas-2609.37151-reproduction",
       "cvachet/pdf-chatbot",
       "marcosv/InstructIR",
       "embedl/hfviewer",
@@ -255,6 +254,7 @@
       "coder-vansh/JARVIS",
       "q-future/Co-Instruct",
       "onkar-waghmode/neural-humanizer",
+      "hakari-bench/leaderboard",
       "Mr-TD/RAG-PDF-QnA-ChatBot",
       "uv-scripts/run-on-jobs",
       "FireRedTeam/FireRed-OpenStoryline",
@@ -263,7 +263,6 @@
       "radames/Candle-BERT-Semantic-Similarity-Wasm",
       "Agents-MCP-Hackathon/Intelligent_Content_Organizer",
       "MCP-1st-Birthday/DETERMINATOR",
-      "MTEB-BR/leaderboard",
       "gabruarya/legal-advisor",
       "DiffusionAgent/DiffusionAgent-XL",
       "Gradio-Blocks/pubmed-abstract-retriever",
@@ -325,7 +324,8 @@
       "shreyanarayane/Resume-Retrieval-System",
       "Dhshshd/Ninqggoai",
       "RaviRaj988/Asking-question-to-video",
-      "vjain/Trading-Chatbot"
+      "vjain/Trading-Chatbot",
+      "OuroborosM/STLA-BABY"
     ],
     "createdAt": "2022-03-02T23:29:05.000Z",
     "safetensors": {
@@ -336,6 +336,8 @@
       "total": 22713728
     },
     "inference": "warm",
-    "usedStorage": 1845474494
+    "usedStorage": 1845474494,
+    "hashAlgorithm": "sha1",
+    "storageVersion": 1
   }
 }

@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2611.22926v2",
+  "fetchedAt": "2026-12-15T21:30:11.394Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2611.22926v2",
+    "title": "When Do Typed Decision Models Work in Transportation? Evidence from Travel Choice and Traffic Signal Control",
+    "link": "https://arxiv.org/abs/2611.22926",
+    "description": "arXiv:2611.22926v2 Announce Type: replace-cross Abstract: General-purpose typed decision models are a class of large language models (LLMs) that directly return a selected option, a probability distribution, and a confidence score without generating lengthy textual explanations, offering a lightweight interface for transportation decision-making. This study develops an evaluation framework covering travel-mode choice prediction and closed-loop traffic signal control. Two typed models, Jev and GPT-6 Luna Decisions, are benchmarked against conventional transportation methods, reinforcement learning, and four chat LLMs. On Swissmetro, the typed models are less accurate than multinomial logit (MNL) under an observed-choice formulation, but their accuracy varies substantially with input representation, question framing, and option order. In four simulated traffic networks, Jev achieves competitive waiting times in two settings, while GPT Decisions yields the lowest waiting time and number of stopped vehicles in one real-map intersection. Both models deteriorate in the more challenging three-intersection network. Their inference latency and API costs are lower than that of the tested chat LLMs. On the London Passenger Mode Choice dataset, we further examine whether confidence distinguishes correct from incorrect decisions and evaluate gated fallback and weighted probability fusion with MNL. The results reveal different gains, reaching 2.3 and 5.8 percentage points for gating and fusion, respectively. The study contributes a cross-task benchmark and a probability-informed evaluation framework that clarify the capabilities, limitations, and conditions for using general-purpose typed decision models in transportation.",
+    "publishedAt": "2026-12-15",
+    "author": "Hongyang Zhang, Boyuan Deng, Siyuan Feng, Kai Chen, Junbo Zhang",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

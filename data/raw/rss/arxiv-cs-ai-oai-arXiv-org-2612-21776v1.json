@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2612.21776v1",
+  "fetchedAt": "2026-12-15T21:30:11.394Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2612.21776v1",
+    "title": "Slurmtainer: Safer Agentic Supercomputer Use in Userland",
+    "link": "https://arxiv.org/abs/2612.21776",
+    "description": "arXiv:2612.21776v1 Announce Type: cross Abstract: Autonomous agents driven by large language models increasingly do research-adjacent tasks, and work best where a machine can check their work. Supercomputing is the next frontier: setting up a software stack, tuning a simulation or applying a published method are tasks that researchers defer because they cost time, not because they are hard. Letting an agent do them, however, means handing it an account on a shared machine. Today's harnesses run arbitrary code and cannot prevent damage or exfiltration of unrelated data. On a compute cluster, an agent with access to the scheduler inherits the user's entire allocation without a rate limit. We present Slurmtainer, a userland wrapper that keeps an agent in a container yet still lets it drive Slurm: the agent submits, monitors and cancels container-wrapped jobs through a node-local server, while a per-client token bounds access to both compute resources and data. If the cluster allows jobs to submit further jobs (nested submission), the same token---and therefore the same ceilings---applies to those nested jobs. The jail---the container sandbox around the client---holds no live scheduler credential, but the cluster's scheduler stays the authority. It runs without administrator privileges on small clusters and leadership-class supercomputers like Frontier alike. We demonstrate our implementation by having an agent deploy and run a distributed simulation and in-transit model-training workflow.",
+    "publishedAt": "2026-12-15",
+    "author": "Jeffrey Kelling, Ren\\'e Widera, Julian Lenz, Nikhil Rao, Sunita Chandrasekaran, Richard Pausch, Michael Bussmann",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "type": "paper",
+  "slug": "2612-22806",
+  "name": "Operator Language Model: a world model of PDEs with the precision of numerical solvers",
+  "summary": "Partial differential equations (PDEs) express the laws of nature, which reach us in many forms: written descriptions, sparse measurements, and example solutions. Obtaining PDE solutions from these...",
+  "description": "Partial differential equations (PDEs) express the laws of nature, which reach us in many forms: written descriptions, sparse measurements, and example solutions. Obtaining PDE solutions from these forms requires experts or large language models (LLMs) to write dedicated code for every problem, a costly and error-prone process. Here we introduce the operator language model (OLM), a world model of PDEs that obtains solutions across 30 families of equations directly from written descriptions, sparse measurements, or a few examples. Trained under a joint-embedding predictive architecture (JEPA)...",
+  "tags": [
+    "arxiv",
+    "cs.LG"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv abstract",
+      "href": "https://arxiv.org/abs/2612.22806v1"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-14",
+      "type": "paper",
+      "title": "Published on arXiv",
+      "description": "Listed in category cs.LG.",
+      "href": "https://arxiv.org/abs/2612.22806v1"
+    }
+  ],
+  "authors": [
+    "Juan Diego Toscano",
+    "Qile Jiang",
+    "George Em Karniadakis"
+  ],
+  "paperId": "2612.22806",
+  "category": "cs.LG",
+  "publishedAt": "2026-12-14",
+  "abstract": "Partial differential equations (PDEs) express the laws of nature, which reach us in many forms: written descriptions, sparse measurements, and example solutions. Obtaining PDE solutions from these forms requires experts or large language models (LLMs) to write dedicated code for every problem, a costly and error-prone process. Here we introduce the operator language model (OLM), a world model of PDEs that obtains solutions across 30 families of equations directly from written descriptions, sparse measurements, or a few examples. Trained under a joint-embedding predictive architecture (JEPA)..."
+}

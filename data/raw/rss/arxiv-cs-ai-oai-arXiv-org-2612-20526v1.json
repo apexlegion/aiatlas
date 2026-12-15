@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2612.20526v1",
+  "fetchedAt": "2026-12-15T21:30:11.394Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2612.20526v1",
+    "title": "SILICONBENCH-V1.0: Benchmarking Agents on Full-Stack Front-to-Back Silicon Engineering",
+    "link": "https://arxiv.org/abs/2612.20526",
+    "description": "arXiv:2612.20526v1 Announce Type: cross Abstract: Modern chip design couples register-transfer level (RTL) behavior with downstream logic synthesis, timing, and physical implementation. Recent benchmarks and agent systems study RTL generation, repository repair, and cross-stage EDA optimization. We introduce SILICONBENCH, a full-stack hardware agent benchmark of 94 repository-level tasks curated from 30 real-world open-source SystemVerilog repositories and packaged in the standardized Harbor architecture. Agents work from self-contained specifications without presupplied grading testbenches, construct their own tests, and use EDA feedback to revise RTL and, where permitted, timing constraints or hard-SRAM floorplans. Each task enables the functional, synthesis, gate-level, timing, and physical checks required by its objective. A separate verifier container evaluates submitted design files using private tests and integrity checks. Pass Rate ranges from 84.0% on Claude Opus 5.5 to 27.7% on DeepSeek-V4.1-Flash-1017. Among failed runs, 21.3% pass RTL simulation but fail downstream checks. Some agents attempt to bypass evaluation checks, but no successful attempts are observed. These results highlight the challenges of coordinating functional correctness, implementation constraints, and tool use in repository-scale hardware engineering. Project website: https://siliconbench.github.io/.",
+    "publishedAt": "2026-12-15",
+    "author": "Shang Liu, Wenji Fang, Jing Wang, Ziyan Guo, Yao Lu, Zhiyao Xie",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

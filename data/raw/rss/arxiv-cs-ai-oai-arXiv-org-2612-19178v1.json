@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2612.19178v1",
+  "fetchedAt": "2026-12-15T21:30:11.394Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2612.19178v1",
+    "title": "Lossless Compression of NVFP4 Expert Scales for Long-Context MoE Serving",
+    "link": "https://arxiv.org/abs/2612.19178",
+    "description": "arXiv:2612.19178v1 Announce Type: cross Abstract: In NVIDIA's NVFP4 format, every sixteen four-bit weights share an eight-bit scale. These scales can occupy several gigabytes on one inference GPU. We study how much of this memory a serving runtime can recover for its key-value (KV) cache. On a Flash-Next mixture-of-experts (MoE) checkpoint, a four-bit range code with exact literal escapes reduced 7.03 GiB of routed-expert scales to 3.87 GiB. The loader verifies the reconstructed FP8 bytes before releasing the prepared scale allocations. Two gate/up layouts had identical encoded size, yet changing their storage order and staging code reduced a 24-row expert-layer call from 680 to 328 microseconds. On one RTX PRO 6000, two cold-prompt replays achieved 2.25 and 2.02 times the scheduler prefill throughput of whole-layer expansion when the prefill kernels reconstructed tiles directly. The GPU KV pool grew from 1,134,720 tokens in the uncompressed release to 1,321,280 with packed scales, then to 1,336,128 after releasing startup scratch (+201,408 tokens, 17.75 percent). Mean decode throughput was 3.5 percent below the release at one request and 2.3 percent below at six. Time to first token in that comparison rose from 4.79 to 6.12 seconds at 63,906 tokens and from 46.73 to 53.43 seconds at 489,921 tokens.",
+    "publishedAt": "2026-12-15",
+    "author": "John Pezzulli",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

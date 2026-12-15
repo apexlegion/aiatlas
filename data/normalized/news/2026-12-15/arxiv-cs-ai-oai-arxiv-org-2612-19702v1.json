@@ -1,0 +1,30 @@
+{
+  "type": "news",
+  "slug": "arxiv-cs-ai-oai-arxiv-org-2612-19702v1",
+  "name": "CKKStream: Memory-Efficient Fully Homomorphic LLM Inference via Quantized Plaintext Streaming",
+  "summary": "arXiv:2612.19702v1 Announce Type: cross Abstract: Fully homomorphic encryption (FHE) can protect user inputs during large language model (LLM) inference, but existing systems do not scale to modern...",
+  "description": "arXiv:2612.19702v1 Announce Type: cross Abstract: Fully homomorphic encryption (FHE) can protect user inputs during large language model (LLM) inference, but existing systems do not scale to modern checkpoints. CKKS encoding expands public model weights to hundreds of gigabytes, and a single polynomial approximation per nonlinear operator must span the widest range the whole network produces, s...",
+  "tags": [
+    "news",
+    "arxiv-cs-ai"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv cs.AI",
+      "href": "https://arxiv.org/abs/2612.19702"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-15",
+      "type": "milestone",
+      "title": "Published",
+      "description": "Posted by arXiv cs.AI.",
+      "href": "https://arxiv.org/abs/2612.19702"
+    }
+  ],
+  "source": "arXiv cs.AI",
+  "publishedAt": "2026-12-15",
+  "expiryAt": "2027-01-14T00:00:00.000Z",
+  "author": "Yongwoo Oh, Hyoungshick Kim"
+}

@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2612.22586v1",
+  "fetchedAt": "2026-12-15T21:30:11.394Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2612.22586v1",
+    "title": "RuleReveal: Deployment-Aware Diagnostic Benchmarks for Decision Agents",
+    "link": "https://arxiv.org/abs/2612.22586",
+    "description": "arXiv:2612.22586v1 Announce Type: new Abstract: Identical losses on individual tests can conceal differences in how agents make decisions. Two schedulers can meet every deadline by doing jobs in different orders, yet only one may still do so when deadlines tighten. We study how to select a small, fixed benchmark that reveals such differences. RuleReveal weights pairs of reference agents by how often their actions differ on the intended workload. A suite is $\\epsilon$-diagnostic precisely when it distinguishes every pair whose disagreement rate exceeds $\\epsilon$. Greedy selection covers at least $1-1/e$ of the pair weight an optimal suite of the same size could distinguish. In subset selection and scheduling, eight of 500 test menus separated pairs accounting for over 99.9% of the sampled disagreement weight among 122 reference agents per domain. For held-out linear and threshold variants, choices on those menus predicted average loss relative to the best feasible action with baseline mean absolute error below 0.003 in both domains. For these agents, weighting modestly reduced prediction error under shift relative to unweighted coverage, with no clear gain at baseline. Including outside-family agents favored unweighted coverage under the primary tie rule. For familiar agents at baseline, per-menu regrets predicted about as well as actions on the same tests. Observing choices reveals which tests distinguish agents even when their losses agree.",
+    "publishedAt": "2026-12-15",
+    "author": "Wichinpong Park Sinchaisri, Nicholas Chen, Jiaming Guan",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

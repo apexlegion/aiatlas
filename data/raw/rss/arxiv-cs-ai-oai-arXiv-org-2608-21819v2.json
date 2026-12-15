@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2608.21819v2",
+  "fetchedAt": "2026-12-15T21:30:11.394Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2608.21819v2",
+    "title": "Your VLM Knows the Objects It Won't Mention: Recovering Omission in a Single Pass while Reducing Hallucination",
+    "link": "https://arxiv.org/abs/2608.21819",
+    "description": "arXiv:2608.21819v2 Announce Type: replace-cross Abstract: Faithful image captioning in Vision-Language Models (VLMs) requires recovering omitted visible objects as well as avoiding hallucinations. While many existing training-free methods primarily adjust high-probability objects to suppress unsupported mentions, they remain limited in recovering unmentioned objects, whereas other approaches that strengthen visual features without explicit object candidates risk misamplifying incorrect predictions that share similar visual patterns. We find that many visible objects omitted from captions can still be identified from the model's internal image representations before generation, and that these representations reveal more omitted objects than the model's word predictions during caption generation. Building on this finding, we propose PatchGate, a training-free, single-pass framework that reads patch-level lexical evidence from LM decoder layers to construct a prompt-free object inventory before generation, enabling selective omission recovery and hallucination reduction. It calibrates decoding logits to promote unmentioned inventory objects and suppress weakly supported mentions, with a supplementary gate filtering selected object words whose logits receive insufficient direct contribution from the image. We evaluate PatchGate on AMBER across VLM families and size using FaithCover, a score that jointly assesses object coverage and hallucination, achieving the highest score among the evaluated methods and improving both coverage and hallucinations (Cover +8.4%, Hal -18.3% relative to LLaVA-v1.5-7B) without auxiliary visual models, fine-tuning, or additional VLM forward passes. Code will be made available upon publication.",
+    "publishedAt": "2026-12-15",
+    "author": "Jihyung Ko, Eunji Jung, Hyeongsub Kim, Ziseok Lee, Jae Won Cho, Sanghyun Jo, Kyungsu Kim",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2510.08308v2",
+  "fetchedAt": "2026-12-15T21:30:11.394Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2510.08308v2",
+    "title": "First Try Matters: Revisiting the Role of Reflection in Reasoning Models",
+    "link": "https://arxiv.org/abs/2510.08308",
+    "description": "arXiv:2510.08308v2 Announce Type: replace Abstract: Large language models have shown strong gains in reasoning ability, often attributed to longer chains of thought and reflective reasoning. However, the contribution of reflections to performance remains unclear. In this paper, we systematically analyze the rollouts of nine reasoning models on five mathematical datasets. We focus on reflective behaviours where the model has already produced an answer but continues reflecting before finalizing its output. Our analysis reveals that, across models and datasets, reflections are predominantly confirmatory and rarely alter the model's initial answer. To understand the role of reflections in training, we construct supervised fine-tuning datasets with varying amounts of reflection steps. We observe that training models on rollouts with more reflection steps primarily enhances first-answer correctness rather than the ability to correct initially wrong answers through reflections. Based on this observation, we propose a question-aware early-stopping method that improves inference efficiency by stopping the reasoning process once a few plausible candidate answers are generated, thereby reducing unnecessary reflection steps. Our method dynamically truncates reflections after candidate answers appear during generation, reducing reasoning tokens by 24.5% across five mathematical datasets with only a 2.9% drop in accuracy.",
+    "publishedAt": "2026-12-15",
+    "author": "Liwei Kang, Yue Deng, Yao Xiao, Zhanfeng Mo, Wee Sun Lee, Lidong Bing",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

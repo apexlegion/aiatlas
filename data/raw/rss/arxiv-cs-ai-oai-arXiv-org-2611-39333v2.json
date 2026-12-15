@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2611.39333v2",
+  "fetchedAt": "2026-12-15T21:30:11.394Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2611.39333v2",
+    "title": "MergeASR: Efficient Automatic Speech Recognition with Lightweight Cache-Based Token Merging",
+    "link": "https://arxiv.org/abs/2611.39333",
+    "description": "arXiv:2611.39333v2 Announce Type: replace-cross Abstract: Dense acoustic tokens in automatic speech recognition (ASR) models lead to substantial computational demand. Token merging, widely applied in vision Transformers, is a promising solution that can reduce the number of tokens by merging similar ones while preserving output accuracy. However, applying token merging directly to ASR makes it hard to achieve a good tradeoff between inference efficiency and transcription quality due to ASR's heterogeneous encoder-decoder architecture and distinct acoustic-token similarity patterns. In this paper, we propose MergeASR, a hardware-software co-designed token-merging framework for efficient ASR inference. MergeASR adopts a component-aware merging policy to avoid redundant matching in different ASR components. Then, a cache-based token matching method is applied to efficiently identify similar tokens by exploiting temporally local similarity patterns among acoustic tokens. Finally, we design a lightweight, plug-and-play token-merging engine that hides matching and merging latency during ASR execution with minimal hardware overhead. Experiments demonstrate that, for real-time transcription, MergeASR provides $1.49\\times$ inference speedup, with a slight increase of only 0.38 percentage points in word error rate on challenging speech recordings.",
+    "publishedAt": "2026-12-15",
+    "author": "Wenhui Ou, Qiawei Zheng, Pingcheng Dong, Zhuoyu Wu, Dongjun Wu, Yijian Wu, Yu Sen To, Zheng Wang, C. Patrick Yue",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

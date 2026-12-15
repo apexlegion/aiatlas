@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2612.21499v1",
+  "fetchedAt": "2026-12-15T21:30:11.394Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2612.21499v1",
+    "title": "Allocate, Don't Just Rank: Reducing Redundancy in Test-Time Search for Scientific Discovery",
+    "link": "https://arxiv.org/abs/2612.21499",
+    "description": "arXiv:2612.21499v1 Announce Type: cross Abstract: Test-time search for scientific discovery reuses previously generated programs and mathematical constructions as context for further language-model generation. Yet choosing solutions for their individual promise alone can waste parallel search attempts on variations of the same idea. We formulate solution reuse as batch allocation: deciding which solutions should be explored together to advance the discovery frontier. We introduce LC-DFT, a submodular optimization framework combining distributional frontier-tail quality (DFT) with lineage coverage (LC). DFT scores the best outcomes of previous rollout bundles against historical rewards, providing a dense quality signal even when frontier improvements are rare. LC uses shared search-tree ancestry to discount redundant contributions within the batch. The search policy works whether the language model is frozen or updated between search steps. With Qwen3-8B, LC-DFT improves mean scores over the PUCT baseline on mathematical construction, scheduling, and denoising problems. Adding lineage coverage to DFT improves mean scores on six of nine problems. Search-tree and semantic analyses show that LC-DFT selects less redundant solution batches in both lineage and semantics, producing offspring with lower semantic overlap. With Qwen3.8-27B, LC-DFT advances the state of the art in Circle-32 packing and H200 TriMul, matching or beating 120B references on eight of ten problems at 50% or 100% of their rollout budgets.",
+    "publishedAt": "2026-12-15",
+    "author": "Chunli Peng, Chenghao Qiu, Yufeng Yang, Yining Yang, Yi Zhou, Xiaoning Qian",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

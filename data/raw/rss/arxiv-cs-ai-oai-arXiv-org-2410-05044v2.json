@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2410.05044v2",
+  "fetchedAt": "2026-12-15T21:30:11.394Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2410.05044v2",
+    "title": "PPReg: Prior-Guided Photometric Registration of 3D Gaussian Splats in Low-Overlap Scenes",
+    "link": "https://arxiv.org/abs/2410.05044",
+    "description": "arXiv:2410.05044v2 Announce Type: replace-cross Abstract: Robots require environment representations that are both accurate for planning and intuitive for human operators. Recent advances in 3D Gaussian Splatting (3DGS) provide such capability, offering lightweight yet photorealistic reconstructions that can be rendered in real time. However, fusing multiple 3DGS scenes into a single coherent map remains unsolved. This challenge is central to robotics: teams of agents often build separate local scenes from disjoint viewpoints, and robust fusion is essential for creating a global map that supports navigation, coordination, and human inspection. To address this challenge, we propose PPReg, a framework that leverages the inherent biases of visual and 3D foundation models: the former favoring semantic consistency from large-scale image data, the latter enforcing geometric plausibility from 3D prediction tasks. PPReg aligns these biases through multi-stage image matching, maximum-likelihood scale estimation, and confidence-aware photometric refinement, producing high-quality fused 3DGS models even under minimal overlap. We validate PPReg on benchmark datasets and multi-robot experiments, demonstrating significant improvements over classical and recent baselines. Code is available at https://github.com/ziweny11/PhotoRegCodes.",
+    "publishedAt": "2026-12-15",
+    "author": "Ziwen Yuan (Robotics Institute, Carnegie Mellon University, Pittsburgh, USA), Tianyi Zhang (Aurora, USA), Matthew Johnson-Roberson (College of Connected Computing, Vanderbilt University, USA), Weiming Zhi (School of Computer Science, The University of Sydney, Australia)",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

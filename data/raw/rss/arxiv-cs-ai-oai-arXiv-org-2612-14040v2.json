@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2612.14040v2",
+  "fetchedAt": "2026-12-15T21:30:11.394Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2612.14040v2",
+    "title": "Verified Automation of Input/Output Logics with Constraints and Norm Preferences",
+    "link": "https://arxiv.org/abs/2612.14040",
+    "description": "arXiv:2612.14040v2 Announce Type: replace-cross Abstract: For a given set of conditional norms and a factual input, the output problem of Input/Output (I/O) logic asks for a finite representation of all entailed obligations. This article presents an Isabelle/HOL formalization of the four principal propositional I/O operators and their throughput variants. For constrained and preferred output, the formalization verifies the selection of alternatives and the construction of a basis for each. The formalization revealed issues in the reconstruction of weakly triggered norm sets, the enumeration of maximal feasible sets and the aggregation of output bases, and guided corrections to the rio prover. A verified executable refinement is extracted as a stand-alone reasoning system, IsaIOL. The article also presents a reusable, prover-independent benchmark collection comprising 1,836 problems with 18,948 conjecture occurrences across five families. A comparative evaluation of IsaIOL, rio and IOCondProver on these benchmarks shows that the extracted engine is competitive on several benchmark families.",
+    "publishedAt": "2026-12-15",
+    "author": "Alexander Steen",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

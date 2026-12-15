@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2607.22663v3",
+  "fetchedAt": "2026-12-15T21:30:11.394Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2607.22663v3",
+    "title": "Beyond Block Boundaries: Multi-Block Editing for Diffusion Large Language Models",
+    "link": "https://arxiv.org/abs/2607.22663",
+    "description": "arXiv:2607.22663v3 Announce Type: replace Abstract: Block diffusion has emerged as the dominant paradigm for scaling discrete diffusion language models (dLLMs), as fixed-size block decoding preserves parallel generation within each block while keeping the quadratic attention cost tractable. However, this efficiency comes with a structural limitation: tokens near the end of a block are generated without access to future cross-block context, and once a block is finalized, its uncertain predictions become irreversible context for all subsequent blocks. This creates a block boundary problem, where sensitivity to missing future context grows toward block boundaries and early errors propagate. Comparing predictions with and without later-block context reveals sharply increasing boundary sensitivity: on AIME 2025, the mean self-containedness divergence (SCD) in the last quarter of a block is 61.3x that in the first quarter. We propose Multi-Block Editing (MBE), which edits decoded tokens based on cross-block context. MBE first introduces a training-free decoding algorithm that reopens a full-attention window over selected blocks. Given the mismatched attention mechanism between block diffusion training and MBE inference, MBE further introduces Multi-Block Edit SFT, which equips the model with bidirectional attention masks and progressively expands the editing span. We also extend SGLang with a multi-shape CUDA Graph pool and fine-grained KV-cache control to make variable-length editing passes efficient in practice. Experiments on LLaDA2.1-Mini across 12 benchmarks demonstrate broad and consistent gains. Without parameter updates, Training-Free MBE consistently improves or matches standard decoding on every benchmark. The full MBE framework raises the 12-benchmark average from 61.45 to 64.24, with gains of up to 13.33 points on AIME 2025. MBE retains 87.3-96.7% of standard-decoding end-to-end throughput across four datasets.",
+    "publishedAt": "2026-12-15",
+    "author": "Xingyu Mou, Zijin Huang, Tianze Zhang, Yuxin Ma, Lanning Wei, Zengfeng Huang, Da Zheng, Lun Du",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

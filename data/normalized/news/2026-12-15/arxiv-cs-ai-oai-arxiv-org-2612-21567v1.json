@@ -1,0 +1,30 @@
+{
+  "type": "news",
+  "slug": "arxiv-cs-ai-oai-arxiv-org-2612-21567v1",
+  "name": "ConServe: Decoupled Prefill-Decode Power Management as Load-Adaptive Orchestrator for High Throughput LLM Serving",
+  "summary": "arXiv:2612.21567v1 Announce Type: new Abstract: Prefill--decode (PD) disaggregation has emerged as the dominant architecture for large language model (LLM) serving, separating the compute-bound pre...",
+  "description": "arXiv:2612.21567v1 Announce Type: new Abstract: Prefill--decode (PD) disaggregation has emerged as the dominant architecture for large language model (LLM) serving, separating the compute-bound prefill and memory-bound decode phases onto dedicated GPU instances. However, our profiling reveals an overlooked inefficiency: the decode instance remains stalled on memory bandwidth for most of its exe...",
+  "tags": [
+    "news",
+    "arxiv-cs-ai"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv cs.AI",
+      "href": "https://arxiv.org/abs/2612.21567"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-15",
+      "type": "milestone",
+      "title": "Published",
+      "description": "Posted by arXiv cs.AI.",
+      "href": "https://arxiv.org/abs/2612.21567"
+    }
+  ],
+  "source": "arXiv cs.AI",
+  "publishedAt": "2026-12-15",
+  "expiryAt": "2027-01-14T00:00:00.000Z",
+  "author": "Zhuopeng Wang, Minxian Xu, Yan Wang, Zhengkun Liu"
+}

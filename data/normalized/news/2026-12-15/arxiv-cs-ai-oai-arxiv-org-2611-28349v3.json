@@ -1,0 +1,30 @@
+{
+  "type": "news",
+  "slug": "arxiv-cs-ai-oai-arxiv-org-2611-28349v3",
+  "name": "Grammar-as-a-Drafter: More Tokens per Speculative Decoding Step on Grammar-Constrained Structured Outputs",
+  "summary": "arXiv:2611.28349v3 Announce Type: replace-cross Abstract: Speculative decoding accelerates LLM generation by verifying multiple drafted tokens in one target forward pass, yet under grammar-constrai...",
+  "description": "arXiv:2611.28349v3 Announce Type: replace-cross Abstract: Speculative decoding accelerates LLM generation by verifying multiple drafted tokens in one target forward pass, yet under grammar-constrained structured outputs (JSON schemas, regular expressions, tool-call formats) the drafter does not see the grammar and wastes proposals on deterministic keys, delimiters, and indentation that the gram...",
+  "tags": [
+    "news",
+    "arxiv-cs-ai"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv cs.AI",
+      "href": "https://arxiv.org/abs/2611.28349"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-15",
+      "type": "milestone",
+      "title": "Published",
+      "description": "Posted by arXiv cs.AI.",
+      "href": "https://arxiv.org/abs/2611.28349"
+    }
+  ],
+  "source": "arXiv cs.AI",
+  "publishedAt": "2026-12-15",
+  "expiryAt": "2027-01-14T00:00:00.000Z",
+  "author": "John Zhang, Silky Arora"
+}

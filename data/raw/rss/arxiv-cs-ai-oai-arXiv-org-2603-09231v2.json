@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2603.09231v2",
+  "fetchedAt": "2026-12-15T21:30:11.394Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2603.09231v2",
+    "title": "Coupling Domain Knowledge with Task Demands in Synthetic Supervision for Adapting Large Language Models",
+    "link": "https://arxiv.org/abs/2603.09231",
+    "description": "arXiv:2603.09231v2 Announce Type: replace Abstract: Adapting language models to engineering domains such as space-based situational awareness requires scarce expert supervision, which is often synthesized. Existing synthesis methods follow general question forms or cognitive levels, rarely specifying domain content and engineering task together. We therefore propose Bloom's Taxonomy-based Domain-specific Fine-tuning Data Generation, which takes the engineering task as the unit of question generation. A domain corpus and nine task templates mapped to Bloom levels jointly generate questions, which a teacher model answers with distilled reasoning traces. This yields about 230K training samples and 1,644 held-out test questions. Judged head-to-head by language models from two families, the fine-tuned Qwen3-8B wins 59-77% of test questions against its base model and loses 13-19%, 3.1-5.7 wins per loss, an advantage that persists on questions least similar to training data. Fine-tuning retains 95.8-97.4% of the base model's general benchmark score. Three controlled experiments in the strictest setting examine this gain. A data ablation traces the gain to domain data: general data alone yield no advantage, whereas the model with our data wins 53.8% and loses 21.5%, 2.5 wins per loss. A matched comparison isolates the generation method: with the same teacher, training, and data size, our questions beat keyword-based Bloom-level questions, winning 39.7% and losing 26.9%, 1.5 wins per loss. The tested retrieval baseline does not replace training: against the base model retrieving from the same corpus, the fine-tuned model wins 59.7% and loses 22.2%, 2.7 wins per loss. Jointly specifying content and task thus yields effective domain fine-tuning data.",
+    "publishedAt": "2026-12-15",
+    "author": "Ding Linghu, Cheng Wang, Da Fan, Wei Shi, Qingrui Zhou, Cong Zhang",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

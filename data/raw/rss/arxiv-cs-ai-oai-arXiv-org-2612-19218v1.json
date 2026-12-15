@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2612.19218v1",
+  "fetchedAt": "2026-12-15T21:30:11.394Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2612.19218v1",
+    "title": "Synthetic Physics as Supervision: Learning Real-World Physical Reasoning in Vision-Language Models",
+    "link": "https://arxiv.org/abs/2612.19218",
+    "description": "arXiv:2612.19218v1 Announce Type: cross Abstract: Vision-language models (VLMs) remain unreliable on visually grounded physics reasoning in real-world media, and human-labelled physics supervision is expensive. We study whether synthetic simulator scenes alone can supply an effective training signal. We fine-tune Qwen3-VL-30B on 14,597 rigid-body and fluid scenes with free-text answers read directly from simulator state, with no human annotation and no local GPU required. On PhysBench Test ($n=9,786$), this synthetic-only supervised fine-tuning (SFT) lifts accuracy from 40.7% to 47.6% (a +6.9 percentage-point, or +6.9pp, gain), improves 27/39 subtasks, and yields a +20.1pp gain on the Scene domain. A follow-up Group Relative Policy Optimization (GRPO) stage with simulator-verifiable rewards preserves this aggregate gain (+7.0pp over baseline) while adding targeted improvements on the un-trained general:relationships domain, and a data-fidelity probe at both stages shows the gains track the physical quality of the synthetic signal. On a vision-essential ScienceQA-Physics probe, prior textbook-physics ability shows no statistically significant degradation at this sample size (directional -4.5pp gap, $p=0.09$; the probe is underpowered and does not rule out a small drop). The full pipeline costs under $30 in hosted-API credits, providing evidence that synthetic physics is a practical and reproducible supervision signal for grounded visual reasoning in VLMs.",
+    "publishedAt": "2026-12-15",
+    "author": "Swastik R, Natesha B V",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

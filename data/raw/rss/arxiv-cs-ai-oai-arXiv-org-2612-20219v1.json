@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2612.20219v1",
+  "fetchedAt": "2026-12-15T21:30:11.394Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2612.20219v1",
+    "title": "U-tagging: Estimating &amp; Communicating Claim-Level Uncertainty in Language Models via Markup",
+    "link": "https://arxiv.org/abs/2612.20219",
+    "description": "arXiv:2612.20219v1 Announce Type: new Abstract: The tendency of large language model (LLM) chatbots to produce authoritative but incorrect statements has motivated research into quantifying and communicating their uncertainty. Recent works focus on linguistic means, either through epistemic markers (e.g. very likely, it might be the case that) or numbers (e.g. 100 %, confidence: 5/10). While intuitive, their interpretation differs between users based on personal, cultural, and conversational context, and teaching them to LLMs can be challenging. We propose a new framework, uncertainty tags (or simply, u-tags), that encodes the reliability of an LLM's response in markup. U-tags can be added without affecting the target model, express claim-based reliability, and can be rendered ad hoc to the user, enabling personalization. We show that choosing u-tags consistent with model beliefs enables application to long-response tasks, and that it places tags more appropriately and consistently than baselines across four tested datasets and four white or black-box models. We also analyze cost-performance trade-offs of different u-tagging methods, and in a human user study, we further demonstrate that rendered u-tags and additional explanations can increase user confidence in distinguishing correct and incorrect claims.",
+    "publishedAt": "2026-12-15",
+    "author": "Dennis Ulmer, Rochelle Choenni, Ivan Titov",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

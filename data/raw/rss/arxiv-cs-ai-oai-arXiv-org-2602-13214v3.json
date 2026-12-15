@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2602.13214v3",
+  "fetchedAt": "2026-12-15T21:30:11.394Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2602.13214v3",
+    "title": "BotzoneBench: Calibrated External Anchors for Evaluating LLM Strategic Agents",
+    "link": "https://arxiv.org/abs/2602.13214",
+    "description": "arXiv:2602.13214v3 Announce Type: replace Abstract: Large Language Models (LLMs) are increasingly used as interactive agents, but evaluating their strategic decision-making remains difficult: static benchmarks do not capture multi-step interaction, while closed-pool LLM -vs-LLM tournaments yield relative rankings that change whenever the model pool changes. We introduce BotzoneBench, an anchored evaluation framework for LLM-based strategic agents. BotzoneBench converts Botzone's public competitive game-AI ecosystem into calibrated external reference policies: graded non-LLM game bots serve as stable opponents against which new LLMs can be evaluated with cost linear in the number of tested models. Across eight games spanning deterministic perfect-information board games and stochastic imperfect-information card games, we evaluate five flagship models and three Qwen3 variants, producing 6,507 games and 177,109 state-action records with model reasoning traces. We validate the anchor system using construction-time adjacent-level calibration records, leave-one-anchor-out robustness checks, per-anchor win-rate spread analyses, and a small Reversi LLM-vs-LLM tournament sanity check whose direct-play ranking matches anchored ratings. The contribution is not fixed-opponent evaluation by itself, but a validated protocol for turning a public competitive bot ecosystem into a graded, reusable ladder of external anchors for longitudinal strategic-agent evaluation.",
+    "publishedAt": "2026-12-15",
+    "author": "Lingfeng Li, Yunlong Lu, Yuefei Zhang, Jingyu Yao, Yixin Zhu, Keyuan Cheng, Yongyi Wang, Qirui Zheng, Xionghui Yang, Wenxin Li",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

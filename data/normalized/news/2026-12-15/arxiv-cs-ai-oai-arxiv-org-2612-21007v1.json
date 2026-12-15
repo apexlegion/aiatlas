@@ -1,0 +1,30 @@
+{
+  "type": "news",
+  "slug": "arxiv-cs-ai-oai-arxiv-org-2612-21007v1",
+  "name": "Closed-Gate Activations Carry One Bit: Binary-Gated Static Biases, Downstream Cascades, and Zero-Cost Sparsity Compensation in Gated MLPs",
+  "summary": "arXiv:2612.21007v1 Announce Type: cross Abstract: In SwiGLU and GeGLU layers, smooth gate functions dip below zero on the negative half-line, so nominally closed gates emit small non-zero outputs....",
+  "description": "arXiv:2612.21007v1 Announce Type: cross Abstract: In SwiGLU and GeGLU layers, smooth gate functions dip below zero on the negative half-line, so nominally closed gates emit small non-zero outputs. Across seven open-weight models from 2B to 35B parameters, we find that deep closed-gate activations carry essentially one bit: each neuron acts as a binary switch multiplying a fixed amplitude. Pure...",
+  "tags": [
+    "news",
+    "arxiv-cs-ai"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv cs.AI",
+      "href": "https://arxiv.org/abs/2612.21007"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-15",
+      "type": "milestone",
+      "title": "Published",
+      "description": "Posted by arXiv cs.AI.",
+      "href": "https://arxiv.org/abs/2612.21007"
+    }
+  ],
+  "source": "arXiv cs.AI",
+  "publishedAt": "2026-12-15",
+  "expiryAt": "2027-01-14T00:00:00.000Z",
+  "author": "Ziyang Xu"
+}

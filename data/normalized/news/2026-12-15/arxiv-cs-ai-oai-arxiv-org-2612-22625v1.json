@@ -1,0 +1,30 @@
+{
+  "type": "news",
+  "slug": "arxiv-cs-ai-oai-arxiv-org-2612-22625v1",
+  "name": "BCA: Bidirectional Causal Attention",
+  "summary": "arXiv:2612.22625v1 Announce Type: cross Abstract: Causal attention makes generation efficient by computing each key once, from its left context, and reusing it from a frozen KV cache. But causality...",
+  "description": "arXiv:2612.22625v1 Announce Type: cross Abstract: Causal attention makes generation efficient by computing each key once, from its left context, and reusing it from a frozen KV cache. But causality constrains only the query at each step, not the cache it reads: an earlier key may absorb its right context, the tokens observed after it up to the current query. We call this capability bidirectiona...",
+  "tags": [
+    "news",
+    "arxiv-cs-ai"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv cs.AI",
+      "href": "https://arxiv.org/abs/2612.22625"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-15",
+      "type": "milestone",
+      "title": "Published",
+      "description": "Posted by arXiv cs.AI.",
+      "href": "https://arxiv.org/abs/2612.22625"
+    }
+  ],
+  "source": "arXiv cs.AI",
+  "publishedAt": "2026-12-15",
+  "expiryAt": "2027-01-14T00:00:00.000Z",
+  "author": "Bailin Wang, Chong Wang"
+}

@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2606.26705v2",
+  "fetchedAt": "2026-12-15T21:30:11.394Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2606.26705v2",
+    "title": "Algorithmic Scaling Laws: Why Algorithmic Complexity, Not Smoothness, Controls Neural Network Size",
+    "link": "https://arxiv.org/abs/2606.26705",
+    "description": "arXiv:2606.26705v2 Announce Type: replace-cross Abstract: Feedforward neural network (NN) expressivity is typically studied by emulating optimal basis expansions. This perspective ties complexity to regularity, obscuring differences between simple and complicated objects of comparable regularity, such as the square-root function and a typical Brownian path. We view NNs as both flexible basis functions and models of computation. We prove a quantitative circuit-to-NN compilation theorem: if $f:[-1,1]^d\\to\\mathbb{R}$ is computable to accuracy $\\varepsilon&gt;0$ by a real-valued circuit over a prescribed elementary gate language, then an NN computes $f$ to comparable accuracy, with explicit depth, width, and non-zero-parameter bounds controlled by the circuit's depth, width, gate count, and gate language. We then show that any definable feedforward NN model satisfying a natural parallelization condition, allowing multivariate nonlinearities such as attention or layer normalization, is a universal approximator if and only if it contains a non-affine nonlinearity. This extends universality characterizations beyond shallow multilayer perceptrons, where the criterion is non-polynomiality of the componentwise activation. Applications include universal approximation of continuous functions, minimax-optimal approximation of Besov classes, logarithmic-error complexity for holomorphic functions, and emulation of Newton-Raphson root finding and power iteration, without architecture-specific arguments. For shortest-path computation on $k$-vertex graphs, compiling the tropical dynamic-programming circuit yields NNs with $\\mathcal{O}(\\log(1/\\varepsilon))$ non-zero parameters for fixed $k$, compared with the generic $\\widetilde{\\mathcal{O}}(\\varepsilon^{-c k^2})$ Lipschitz-approximation scale, for an absolute constant $c&gt;0$.",
+    "publishedAt": "2026-12-15",
+    "author": "Anastasis Kratsios, Simone Brugiapaglia, Bum Jun Kim, Gregory Cousins, Haitz S\\'aez de Oc\\'ariz Borde",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

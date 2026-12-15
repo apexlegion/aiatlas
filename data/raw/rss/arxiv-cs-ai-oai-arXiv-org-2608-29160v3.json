@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2608.29160v3",
+  "fetchedAt": "2026-12-15T21:30:11.394Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2608.29160v3",
+    "title": "Training-Free Hidden-State Refinement for Flow-Matching Image Generators",
+    "link": "https://arxiv.org/abs/2608.29160",
+    "description": "arXiv:2608.29160v3 Announce Type: replace-cross Abstract: We improve frozen flow-matching image generators by adding inference computation inside the denoiser without changing model weights or the outer sampler. Our training-free framework repeatedly applies selected transformer layers within a denoising call. Dense and Sparse Token Loop control token scope, while Sampling-Progress Gating and the loop layer range determine when and where repetition occurs. Loop count and strength control the updates. Loop Guidance combines ordinary and looped vector-field predictions. Across both Scale-RAE scales, looping improves the primary and auxiliary metrics with competitive quality-efficiency trade-offs. Loop Guidance improves GenEval and DPG-Bench on all three RAE-based configurations. On DiT2.4B, mean GenEval rises from 0.4622 to 0.5732 and mean DPG-Bench from 0.7727 to 0.8039 across three sampling seeds.",
+    "publishedAt": "2026-12-15",
+    "author": "Yuanyi Yan, Xinzhe Rao, Canyu Shen, Yang Chen, Yunlu Chen, Meng Tang, Teng Long, Vincent Tao Hu",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

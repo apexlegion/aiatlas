@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2612.19145v1",
+  "fetchedAt": "2026-12-15T21:30:11.394Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2612.19145v1",
+    "title": "Within Budget: Embedded mmWave Human Pose Estimation",
+    "link": "https://arxiv.org/abs/2612.19145",
+    "description": "arXiv:2612.19145v1 Announce Type: cross Abstract: Millimeter-wave (mmWave) radar is increasingly used for human pose estimation (HPE) because it operates in poor lighting and captures less identifiable information than cameras. However, existing models target GPU- and CPU-based workstations that consume several tens of watts and cost hundreds of dollars. Moving HPE to microcontrollers (MCUs) would reduce cost and power consumption, enabling battery-powered deployment and keeping sensor data on-device. The key challenge is fitting the complete pipeline within MCU memory budgets. Existing models can exceed MCU flash capacity by $100\\times$ and contain operators unsupported by embedded runtimes. We present mMCUPose, to our knowledge the first fully embedded mmWave HPE system, running preprocessing and inference on an MCU with 1 MB of flash and 320 KB of RAM. Starting from an established high-end HPE model, we resolve runtime incompatibilities, simplify its architecture, and redesign its temporal backbone to recover accuracy, evaluating the resulting architecture across three public datasets. We then optimize preprocessing and jointly configure the input dimensions, reducing model flash and RAM requirements by $28.4\\times$ and $30.4\\times$ relative to the runtime-compatible baseline. The complete MCU-side pipeline occupies 202.0 KB of flash and 246.8 KB of RAM while consuming 2.2 W. Evaluated on a newly collected dataset from seven participants, our system achieves a within-subject MPJPE of 5.16 cm, a 29.0% increase over the high-end baseline, while producing 8.7 pose estimates per second. These results demonstrate the feasibility of mmWave HPE on MCUs with roughly $30\\times$ smaller model memory requirements and $40\\times$ lower computing power consumption, with the reported accuracy tradeoff.",
+    "publishedAt": "2026-12-15",
+    "author": "Nicole Rosi, Andreas Nicolaou, Chang Gao, Marco Zu\\~niga Zamalloa",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2612.21195v1",
+  "fetchedAt": "2026-12-15T21:30:11.394Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2612.21195v1",
+    "title": "GenMarketBench: A Leakage-Safe Benchmark for Evaluating Generative Market Models under Unseen Crises",
+    "link": "https://arxiv.org/abs/2612.21195",
+    "description": "arXiv:2612.21195v1 Announce Type: cross Abstract: Two market generators can have similar errors on their median forecasts yet assign very different probabilities to a crash. We introduce GenMarketBench, a benchmark that evaluates conditional return paths under a common calendar split. It measures interval coverage, path quality, stylized facts, and crisis recovery on 3,015 US equities over 2000-2026, with train-only scaling. The 2008 crisis is masked during training, while 2020 and 2022 are forward tests. Equity-trained checkpoints transfer to ETFs and cryptocurrencies. A separate stress test refits models on 2,007 stocks drawn from a 25,306-stock CRSP universe that includes delisted firms. Across five models, mean absolute error differs by at most 1.4% (0.13% among diffusions), yet absolute 80% coverage error ranges from 1.7 to 80.0 percentage points. At full equity scale, pooled excess kurtosis approaches $1.8 \\times 10^{5}$ across models, while empirical 80% coverage still distinguishes Student-t from Gaussian forward noise (0.747 vs. 0.722). In the CRSP bankruptcy-labeled group, their 1% terminal value-at-risk breach rates are 4.14% and 5.06%, respectively. Both exceed the nominal rate.",
+    "publishedAt": "2026-12-15",
+    "author": "Shin-Sheng Chiou, Kei Hin Li",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

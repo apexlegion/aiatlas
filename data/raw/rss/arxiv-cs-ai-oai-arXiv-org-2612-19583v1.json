@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2612.19583v1",
+  "fetchedAt": "2026-12-15T21:30:11.394Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2612.19583v1",
+    "title": "When the Reviewer Goes Silent, Who Answers the Rebuttal?",
+    "link": "https://arxiv.org/abs/2612.19583",
+    "description": "arXiv:2612.19583v1 Announce Type: new Abstract: Peer review for computer science conference papers often depends not only on the initial reviews but also on how reviewers re-engage after authors submit a rebuttal. When a reviewer remains silent, it becomes unclear which concerns were resolved, which still stand, and whether the reviewer's assessment would have changed. The missing response introduces noise into the peer-review process and potentially excludes valuable work from publication. We take a computational approach to this gap, casting it as a prediction task we call silent-reviewer assistance: given a manuscript, an initial review, and an author rebuttal, a system should produce (1) a synthesized reviewer follow-up and (2) a score-update prediction. To support this task, we introduce RebuttalThreads, a multi-venue benchmark of review-author discussion records with observed follow-ups and score updates. We further propose DIALOGIC, an argumentation-theoretic algorithm grounded in Toulmin-Walton theory. DIALOGIC reads a review as a set of concerns and asks, for each one, whether the rebuttal actually answers it or only appears to, recording every verdict in an auditable per-concern ledger that drives both outputs. Together, RebuttalThreads and DIALOGIC provide the first task formulation, evaluation resource, and auditable baseline for the silent-reviewer setting.",
+    "publishedAt": "2026-12-15",
+    "author": "Jiabin Fan, Shanzhi Zhang, Xinjia Fan, Zijun Wu, Lili Mou, Dezhi Ye",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

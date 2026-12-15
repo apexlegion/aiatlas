@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2510.14163v2",
+  "fetchedAt": "2026-12-15T21:30:11.394Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2510.14163v2",
+    "title": "Towards Reversible Model Merging For Low-rank Weights",
+    "link": "https://arxiv.org/abs/2510.14163",
+    "description": "arXiv:2510.14163v2 Announce Type: replace-cross Abstract: Model merging aims to combine multiple fine-tuned models into a single set of weights that performs well across all source tasks. While prior work has shown that merging can approximate the performance of individual fine-tuned models for each task, it largely overlooks scenarios where models are compressed into low-rank representations, either through low-rank adaptation or post-training singular value decomposition. We first demonstrate that applying conventional merging methods to low-rank weights leads to severe performance degradation in the merged model. More fundamentally, as the number of expert models grows, collapsing all of them into a single final model becomes increasingly restrictive, since a single set of weights may no longer be sufficient to faithfully preserve the behavior of many specialized models. Motivated by these observations, we propose a fundamentally different approach: instead of forcing all adapters into one model, we construct a compact basis of model weights (e.g., equivalent to holding two or more models) from which the original task-specific models can be recovered via linear combination. This reframes merging as learning a reconstruction-capable model space rather than producing a single merged model. Crucially, this allows us to revert to each individual model when needed, recognizing that no single merged model can consistently outperform one specialized for its task across all settings. Building on this insight, we introduce Reversible Model Merging (RMM), an efficient, data-free, and flexible method that provides a closed-form solution for selecting the optimal basis of model weights and task-specific coefficients for linear combination. Extensive experiments across diverse datasets, number of tasks, and model scales demonstrate that RMM consistently outperforms existing merging methods by a significant margin.",
+    "publishedAt": "2026-12-15",
+    "author": "Mohammadsajad Alipour, Mohammad Mohammadi Amiri",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

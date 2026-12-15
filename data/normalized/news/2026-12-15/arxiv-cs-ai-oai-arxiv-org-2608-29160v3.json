@@ -1,0 +1,30 @@
+{
+  "type": "news",
+  "slug": "arxiv-cs-ai-oai-arxiv-org-2608-29160v3",
+  "name": "Training-Free Hidden-State Refinement for Flow-Matching Image Generators",
+  "summary": "arXiv:2608.29160v3 Announce Type: replace-cross Abstract: We improve frozen flow-matching image generators by adding inference computation inside the denoiser without changing model weights or the...",
+  "description": "arXiv:2608.29160v3 Announce Type: replace-cross Abstract: We improve frozen flow-matching image generators by adding inference computation inside the denoiser without changing model weights or the outer sampler. Our training-free framework repeatedly applies selected transformer layers within a denoising call. Dense and Sparse Token Loop control token scope, while Sampling-Progress Gating and t...",
+  "tags": [
+    "news",
+    "arxiv-cs-ai"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv cs.AI",
+      "href": "https://arxiv.org/abs/2608.29160"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-15",
+      "type": "milestone",
+      "title": "Published",
+      "description": "Posted by arXiv cs.AI.",
+      "href": "https://arxiv.org/abs/2608.29160"
+    }
+  ],
+  "source": "arXiv cs.AI",
+  "publishedAt": "2026-12-15",
+  "expiryAt": "2027-01-14T00:00:00.000Z",
+  "author": "Yuanyi Yan, Xinzhe Rao, Canyu Shen, Yang Chen, Yunlu Chen, Meng Tang, Teng Long, Vincent Tao Hu"
+}

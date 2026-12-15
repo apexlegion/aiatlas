@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2610.20497v3",
+  "fetchedAt": "2026-12-15T21:30:11.394Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2610.20497v3",
+    "title": "Hindsight Token Weighting for Reinforcement Learning with Verifiable Rewards",
+    "link": "https://arxiv.org/abs/2610.20497",
+    "description": "arXiv:2610.20497v3 Announce Type: replace-cross Abstract: A verifier can check a final answer or a program, but its verdict alone gives no guidance on how to weight individual tokens. We introduce Hindsight-Privileged Reinforcement Learning with Verifiable Rewards (HP-RLVR), which uses the continuation a language model has already generated to revisit its earlier predictions. The frozen rollout policy predicts each eligible token from its prefix and then scores the same position with access to the suffix and verdict. For both successful and failed attempts, the reward relative to a historical baseline determines the sign of each nonzero token coefficient. The more the prediction changes in hindsight, the larger the coefficient's magnitude. This requires no learned critic, reference solution, or additional rollout. After $100$ training steps, HP-RLVR outperforms eight-rollout GRPO by $2.93$--$4.07$ percentage points in mean accuracy on three mathematics benchmarks across Qwen3-1.7B, 4B, and 8B. On LiveCodeBench, training is $1.45$--$1.47\\times$ faster with a $0.05$--$1.78$ point decrease in Pass@$1$. Phase timings show when generation savings cover the cost of hindsight scoring.",
+    "publishedAt": "2026-12-15",
+    "author": "Wei Chen, Yubing Wu, Zhou Xu, Haoyue Zhang, Delu Zeng, Jiahao Wang, Junmei Yang, Pan tiewen, Jingfeng Liu, Zhiheng Zhou, Bo Li, Min Chen",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

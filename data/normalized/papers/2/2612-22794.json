@@ -1,0 +1,36 @@
+{
+  "type": "paper",
+  "slug": "2612-22794",
+  "name": "PreferTripPlan: Benchmarking Preference-Aware Planning with LLMs",
+  "summary": "Personal preferences shape real-world decisions through rich structures, including composition, priority, trade-offs, contextual scope, optimization, and temporal ordering. Automated planners actin...",
+  "description": "Personal preferences shape real-world decisions through rich structures, including composition, priority, trade-offs, contextual scope, optimization, and temporal ordering. Automated planners acting on users' behalf must honour these structures as stated in natural language, yet they have historically been studied in isolation within formal frameworks, while existing benchmarks typically encode preferences as personas or attribute-value constraints, assessed as a whole. To study these structures jointly within a single grounded, long-horizon plan, we introduce PreferTripPlan, a benchmark fo...",
+  "tags": [
+    "arxiv",
+    "cs.AI"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv abstract",
+      "href": "https://arxiv.org/abs/2612.22794v1"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-14",
+      "type": "paper",
+      "title": "Published on arXiv",
+      "description": "Listed in category cs.AI.",
+      "href": "https://arxiv.org/abs/2612.22794v1"
+    }
+  ],
+  "authors": [
+    "Md Imbesat Hassan Rizvi",
+    "Subhabrata Dutta",
+    "Xiaodan Zhu",
+    "Iryna Gurevych"
+  ],
+  "paperId": "2612.22794",
+  "category": "cs.AI",
+  "publishedAt": "2026-12-14",
+  "abstract": "Personal preferences shape real-world decisions through rich structures, including composition, priority, trade-offs, contextual scope, optimization, and temporal ordering. Automated planners acting on users' behalf must honour these structures as stated in natural language, yet they have historically been studied in isolation within formal frameworks, while existing benchmarks typically encode preferences as personas or attribute-value constraints, assessed as a whole. To study these structures jointly within a single grounded, long-horizon plan, we introduce PreferTripPlan, a benchmark fo..."
+}

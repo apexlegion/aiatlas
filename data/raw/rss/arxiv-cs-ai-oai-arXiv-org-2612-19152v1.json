@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2612.19152v1",
+  "fetchedAt": "2026-12-15T21:30:11.394Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2612.19152v1",
+    "title": "DCDformer: All-in-One Weather Restoration with Cross-Scale Linear Log-Normal Attention",
+    "link": "https://arxiv.org/abs/2612.19152",
+    "description": "arXiv:2612.19152v1 Announce Type: cross Abstract: All-in-One weather image restoration aims to recover images degraded by diverse adverse weather conditions. Many unified methods rely on a global conditioning signal, which can be suboptimal when degradations vary spatially within an image. We propose a degradation-conditioned dyadic Transformer (DCDformer) that performs region-aware processing via two complementary streams. The alignment-centric stream adopts deformable attention to capture locally structured degradations. The cross-scale stream introduces Cross-Scale Linear Log-Normal Attention, which applies degradation-conditioned temperature/bias modulation and cross-scale key/value augmentation to improve long-range context modeling with linear complexity. To couple the two streams, a Degradation-Conditioned Router (DCR) produces a pixel-wise routing map to adaptively integrate the two streams without explicit weather labels, and a Dyadic Confidence Modulator (DCM) further applies confidence-based weighting to the multi-stage integration of paired features. Experiments on WeatherBench, RESIDE-SOTS, and Test2800 demonstrate improvements over unified baselines.",
+    "publishedAt": "2026-12-15",
+    "author": "Linge Li, Chao Mu, Jiyu Wang, Xiaoqin Liu, Ningquan Weng",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

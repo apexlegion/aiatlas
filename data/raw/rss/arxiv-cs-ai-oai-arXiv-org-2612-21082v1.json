@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2612.21082v1",
+  "fetchedAt": "2026-12-15T21:30:11.394Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2612.21082v1",
+    "title": "Whadro: Weather-Uncertainty-Aware, Hotel-Anchored Dynamic Route Optimization for One-Day Tourist Itineraries",
+    "link": "https://arxiv.org/abs/2612.21082",
+    "description": "arXiv:2612.21082v1 Announce Type: new Abstract: We study one-day itinerary planning as a time-dependent orienteering problem with time windows that starts and ends at the traveler's hotel, includes an optional mid-day hotel break that resets fatigue, and takes weather uncertainty from ensemble forecast scenarios. Attraction scores are discounted by a weather-sensitivity factor and aggregated as a convex mix of expected value and lower-tail CVaR. We solve the problem with an adaptive large neighborhood search (ALNS) that includes a joint \"attraction plus break\" insertion move, and we add event-triggered replanning with a plan-stability penalty. We expose the planner to LLM agents through a typed tool layer and an MCP server. On 180 synthetic instances (15-60 candidate attractions, three weather regimes) WHADRO improves the objective by 20.7% over an identical ALNS that ignores weather, by 28.6% over the same planner without the hotel break, and by 12.3% over a genetic algorithm at n=60, with paired Wilcoxon p &lt; 0.001. Against an exact solver on 6-10 attractions, ALNS is within 0.37% of the optimum on average (optimal on 130 of 150 instances). We also report negative findings: the weather-aware search operators and the CVaR term give no significant benefit over a mean-weather variant in our setting, and adaptive replanning reduces lateness (5.6 to 0.7 minutes) but not realized utility. All experiments use synthetic data; code and results are released for reproduction.",
+    "publishedAt": "2026-12-15",
+    "author": "Santanam Wishal, Charlene Silver",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

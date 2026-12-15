@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2605.11484v3",
+  "fetchedAt": "2026-12-15T21:30:11.394Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2605.11484v3",
+    "title": "Engagement Process: Modeling Agents and Environments Evolving in Time",
+    "link": "https://arxiv.org/abs/2605.11484",
+    "description": "arXiv:2605.11484v3 Announce Type: replace Abstract: In real-world interaction, computation, action execution, and environmental events overlap across different timescales. Synchronous observation--action loops bind computation and interaction to shared decision boundaries, obscuring their distinct temporal structure. We introduce \\emph{Engagement Process} (EP), a new interaction paradigm that explicitly represents the agent's internal state and models the agent and environment as two processes evolving on a shared physical timeline. This makes computational progress and duration explicit while removing the one-to-one coupling between observations and actions. We formalize EP, analyze the utility of timely observations and access to computational progress, and present basic value-learning and policy-gradient methods. Guided by EP, we augment LLMs with \\emph{TimeRoPE} for temporal awareness and an EP interaction protocol that coordinates agent--environment interaction as both evolve in physical time. Experiments show that EP agents can learn when to compute, wait, and act, enabling more effective interaction under deadlines and asynchronous events.",
+    "publishedAt": "2026-12-15",
+    "author": "Jialian Li, Yuchen Cao, Weiran Guo, Junhong Liu, Xutao Wang, Jiaming Song, Jiahao Zhang, Jie Chen, Yixiao Ge",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

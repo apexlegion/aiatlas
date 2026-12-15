@@ -1,7 +1,7 @@
 {
   "source": "huggingface",
   "sourceId": "openai/whisper-large-v3",
-  "fetchedAt": "2026-12-14T17:10:27.621Z",
+  "fetchedAt": "2026-12-15T21:30:08.762Z",
   "data": {
     "_id": "654a84cadff2f49007ce6c37",
     "id": "openai/whisper-large-v3",
@@ -124,8 +124,8 @@
       "deploy:azure",
       "region:us"
     ],
-    "downloads": 3125246,
-    "likes": 6556,
+    "downloads": 3171462,
+    "likes": 6561,
     "modelId": "openai/whisper-large-v3",
     "author": "openai",
     "sha": "06f233fe06e710322aca913c1bc4249a0d71fce1",
@@ -349,16 +349,15 @@
       "hf-audio/open_tts_leaderboard",
       "fastgpu/vram-and-gpu-cost-calculator",
       "treble-technologies/ffasr",
-      "hf-audio/whisper-large-v3",
-      "elmresearchcenter/open_universal_arabic_asr_leaderboard",
-      "BuzzASR/buzzasr-persian",
       "harilova12/assistant-code-ollama",
       "openai/whisper",
+      "hf-audio/whisper-large-v3",
       "artificialguybr/Video-Transcription-Smart-Summary",
       "artificialguybr/video-dubbing",
       "embedl/hfviewer",
       "aiqcamp/ENGLISH-Speaking-Scoring",
       "sanchit-gandhi/whisper-jax-spaces",
+      "elmresearchcenter/open_universal_arabic_asr_leaderboard",
       "OpenSound/CapSpeech-TTS",
       "nari-labs/Dia2-2B",
       "Illia56/Ask-AI-Youtube",
@@ -399,9 +398,9 @@
       "tensorlake/audio-extractors",
       "AiGuaratuba/video-dubbing-3min",
       "shenyunhang/VITA-Audio",
+      "BSC-LT/CATALAN-ASR-ARENA",
       "not-lain/gpu-utils",
       "allenai/OLMoASR",
-      "BSC-LT/CATALAN-ASR-ARENA",
       "krmkayabasi/Anka-TTS",
       "AhmedAlmaghz/create-your-own-TTS-dataset",
       "eustlb/whisper-vs-distil-whisper-fr",
@@ -417,6 +416,7 @@
       "TaiYouWeb/whisper-multi-model",
       "DataDiva88/AutomatedProblemSolver_Final_Assignment",
       "build-small-hackathon/sema-dyslexic-assistant",
+      "BuzzASR/buzzasr-persian",
       "Steveeeeeeen/smallest-s2s",
       "hugging-apps/voice-isolator",
       "Opop9090/transcribe-video-via-whisper-v3",
@@ -455,6 +455,8 @@
       "total": 1543490560
     },
     "inference": "warm",
-    "usedStorage": 31658039844
+    "usedStorage": 31658039844,
+    "hashAlgorithm": "sha1",
+    "storageVersion": 1
   }
 }

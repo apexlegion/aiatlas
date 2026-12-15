@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2612.21568v1",
+  "fetchedAt": "2026-12-15T21:30:11.394Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2612.21568v1",
+    "title": "Recovering Intention from Distorted Speech in Patients Using EEG",
+    "link": "https://arxiv.org/abs/2612.21568",
+    "description": "arXiv:2612.21568v1 Announce Type: new Abstract: Speech-production variability in patients with speech impairments can cause the produced utterance to deviate from the speaker's intended message. For electroencephalogram (EEG)-based intention decoding, such variability may introduce articulation-dependent patterns into learned representations, leading to inconsistent performance between correctly articulated and misarticulated speech. To address this problem, we recorded EEG data from speech-impaired patients during a speech task containing both articulation conditions and developed a learning framework that combines multitask learning, dual attention, and distribution alignment to reduce articulation-related bias. The proposed method reduced the correct--misarticulated performance gap from 7.05 to 1.99 percentage points while maintaining competitive overall decoding performance. Frequency-specific analysis further showed significant reductions in articulation-related spectral bias across frequency bands. These findings suggest that reducing articulation-dependent variability can stabilize EEG-based intention decoding when speech production does not reliably reflect the intended message, providing preliminary evidence toward more reliable assistive communication.",
+    "publishedAt": "2026-12-15",
+    "author": "Ha-Na Jo, Eunyeong Ko, Jung-Sun Lee, Seong-Whan Lee",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

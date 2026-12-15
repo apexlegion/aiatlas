@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2612.10844v2",
+  "fetchedAt": "2026-12-15T21:30:11.394Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2612.10844v2",
+    "title": "IPD: Iterative-Prompt Distillation for Online Domain Adaptation",
+    "link": "https://arxiv.org/abs/2612.10844",
+    "description": "arXiv:2612.10844v2 Announce Type: replace-cross Abstract: Adapting a general-purpose language model to a vertical domain under tight budgets forces a trade-off: prompt optimization refines input instructions while keeping weights frozen and inflating test-time prompts, whereas online RL such as GRPO fixes the prompt and relies on sparse rewards over costly output rollouts. This paper introduces Iterative-Prompt Distillation (IPD), an input-side online learning framework that turns evolving textual guidance into lightweight LoRA updates. Rather than exploring in output space, IPD revises concise rules and demonstrations from student errors; conditioned on this guidance, a frozen copy of the model acts as a teacher only on mistakes, exposing a dense token-level signal distilled into LoRA before all guidance is discarded at deployment. A first-order Taylor analysis confirms consistently positive gain where 1-bit RL rewards are noisy. Across six benchmarks on Qwen3-0.6B and Qwen3.5-4B, IPD lifts three-domain accuracy by 13-15% with zero inference overhead, matches GRPO in half the time with 4.6-5.3x fewer rollouts, and improves downstream fine-tuning.",
+    "publishedAt": "2026-12-15",
+    "author": "Yuhang Wu",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

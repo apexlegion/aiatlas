@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2610.30200v2",
+  "fetchedAt": "2026-12-15T21:30:11.394Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2610.30200v2",
+    "title": "Detection Is Not Enough: Targeted Retries Break Correct Answers",
+    "link": "https://arxiv.org/abs/2610.30200",
+    "description": "arXiv:2610.30200v2 Announce Type: replace-cross Abstract: Work on self-correction in language models has focused mainly on detection, that is, whether a model or a verifier can tell that an answer is wrong. Less attention has been paid to how the retry should be prompted once an answer is flagged. This matters because a retry can also turn a correct answer into a wrong one, and any practical detector flags some correct answers. We compare a targeted retry, which names a predicted type of error, with a generic retry on the same flagged questions, for Qwen3.5-2B and Qwen3.5-4B on GSM8K-Platinum and GSM-Symbolic. Both retries correct a similar number of wrong answers, but the targeted retry breaks nearly twice as many correct ones (68 against 37). A control experiment, in which every question is retried, shows that this extra damage occurs whether the named error type is the predicted one or a random one, and that it does not come from telling the model that its answer is wrong. Earlier studies found that feedback helps when it identifies the error correctly. We show that targeted feedback also has a cost on the correct answers that a detector flags by mistake, and that this cost can outweigh its benefit. The models studied are small, and whether the effect holds at larger scale remains open.",
+    "publishedAt": "2026-12-15",
+    "author": "Vaidehi Hegde",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

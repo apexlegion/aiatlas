@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2612.21287v1",
+  "fetchedAt": "2026-12-15T21:30:11.394Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2612.21287v1",
+    "title": "KC-Kit: Refining Knowledge Components with Testable Natural-Language Rules",
+    "link": "https://arxiv.org/abs/2612.21287",
+    "description": "arXiv:2612.21287v1 Announce Type: new Abstract: Fitting knowledge-component (KC) models to learning records reveals where students struggle. Human expertise is required to understand how these KC models label tasks with KCs, how to fix them when they fit data poorly, and how insights from these fixes can improve instruction. We test whether large language models (LLMs) can help. We present KC-Kit, an LLM agent that improves these models and writes plain-language rules explaining which tasks require each skill. It tests proposed changes for fit to student responses and checks whether a separate evaluator can use the rules to reproduce the task labels. We call this test attribution quality, a measure of executable interpretability. Across two datasets, we ran three searches for each of three initial KC models. All nine models improved fit and six improved fit beyond an existing approach (Learning Factors Analysis). For learning analytics, generated KC rules demonstrate interpretability by largely replicating human labeling. An ambitious goal for KC-Kit is to replicate prior human expert discoveries that led to KC model improvements. We demonstrate progress toward this goal on an example from literature. These results support automated model refinement with explanations that can be tested and reviewed to inform instruction.",
+    "publishedAt": "2026-12-15",
+    "author": "Alex Archebasov, Eason Chen, Ayush Sehgal, Gautam Yadav, Ken Koedinger",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

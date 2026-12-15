@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2612.21793v1",
+  "fetchedAt": "2026-12-15T21:30:11.394Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2612.21793v1",
+    "title": "Optuna GPSampler: Fast yet High-Performing Gaussian Process-Based Bayesian Optimization",
+    "link": "https://arxiv.org/abs/2612.21793",
+    "description": "arXiv:2612.21793v1 Announce Type: cross Abstract: Gaussian process-based Bayesian optimization (GPBO) is a widely used approach to expensive black-box optimization (BBO). Although Optuna is broadly adopted for BBO, its native BO functionality has historically centered on the tree-structured Parzen estimator. We introduce GPSampler, a GPBO sampler stable since Optuna 5.0 that supports single- and multi-objective optimization, outcome constraints, and batch suggestion. GPSampler follows a convention-over-configuration (CoC) design where Optuna provides a fixed GPBO pipeline while OptunaHub offers configurable alternatives. This design eliminates dependencies on GP and GPBO frameworks, enabling implementation-level optimization tailored to the fixed pipeline and keeping Optuna's maintenance surface small. Experiments on representative problems show 10--100x speedups over a conventional GPBO pipeline while retaining competitive performance under their respective default configurations.",
+    "publishedAt": "2026-12-15",
+    "author": "Shuhei Watanabe, Kaito Baba, Eri Sawada, Yunzhuo Wang, Yoshihiko Ozaki, Masashi Shibata",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

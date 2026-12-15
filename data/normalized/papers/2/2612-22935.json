@@ -1,0 +1,39 @@
+{
+  "type": "paper",
+  "slug": "2612-22935",
+  "name": "BigRabbit: Concurrent Local MoE Serving with Dynamic Right-Sized Batching",
+  "summary": "Self-hosted mixture-of-experts (MoE) models on consumer GPUs increasingly serve concurrent users and parallel agents. Because their weights exceed GPU memory, local engines keep only an expert cach...",
+  "description": "Self-hosted mixture-of-experts (MoE) models on consumer GPUs increasingly serve concurrent users and parallel agents. Because their weights exceed GPU memory, local engines keep only an expert cache on the GPU, where it competes with request state for memory. Decode throughput therefore peaks at an interior batch size that shrinks as contexts grow, and existing engines miss it: serial execution forfeits up to 6.35x decode throughput, and datacenter-style continuous batching loses up to 1.86x. We present BigRabbit, an offloaded MoE serving engine that keeps the batch right-sized throughout s...",
+  "tags": [
+    "arxiv",
+    "cs.AI"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv abstract",
+      "href": "https://arxiv.org/abs/2612.22935v1"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-14",
+      "type": "paper",
+      "title": "Published on arXiv",
+      "description": "Listed in category cs.AI.",
+      "href": "https://arxiv.org/abs/2612.22935v1"
+    }
+  ],
+  "authors": [
+    "Nengneng Yu",
+    "Peiqing Chen",
+    "Yuchen You",
+    "Sixian Xiong",
+    "Yibo Zhao",
+    "Lin Yang",
+    "Zaoxing Liu"
+  ],
+  "paperId": "2612.22935",
+  "category": "cs.AI",
+  "publishedAt": "2026-12-14",
+  "abstract": "Self-hosted mixture-of-experts (MoE) models on consumer GPUs increasingly serve concurrent users and parallel agents. Because their weights exceed GPU memory, local engines keep only an expert cache on the GPU, where it competes with request state for memory. Decode throughput therefore peaks at an interior batch size that shrinks as contexts grow, and existing engines miss it: serial execution forfeits up to 6.35x decode throughput, and datacenter-style continuous batching loses up to 1.86x. We present BigRabbit, an offloaded MoE serving engine that keeps the batch right-sized throughout s..."
+}

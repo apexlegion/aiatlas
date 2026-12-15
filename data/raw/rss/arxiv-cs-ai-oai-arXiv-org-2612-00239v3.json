@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2612.00239v3",
+  "fetchedAt": "2026-12-15T21:30:11.394Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2612.00239v3",
+    "title": "ScaleShift: Base-Two Wire Lower Bounds for Threshold Circuits",
+    "link": "https://arxiv.org/abs/2612.00239",
+    "description": "arXiv:2612.00239v3 Announce Type: replace Abstract: Computing parity in constant-depth linear threshold circuits with real weights exhibits an exponential gap in wire scaling across depth. Layered constructions by Paturi and Saks achieve excess wire exponents decaying at golden-ratio base 1.618, whereas multi-layer lower bounds since Impagliazzo, Paturi, and Saks have stalled at base 2.414. We introduce ScaleShift, a multiscale random restriction lowering the wire decay base to 2 for arbitrary real weights and unrestricted skip connections. Instead of orienting inputs monotonically or normalizing gates in Euclidean norm, ScaleShift splits fixed weights into disjoint dyadic buckets, normalizes each bucket in infinity norm, and applies independent fractional shifts before product rounding without discarding variables. Combining ScaleShift with skip-wire cancellation and hypercube edge slicing yields wire exponent 32/19 at depth two, super-linear wires up to doubly logarithmic depth, a 4/3 boost in gate exponents, and polynomial separation of threshold formulas from circuits from depth five onward. Finally, our single-step square-root degree rate is optimal for constant-margin interior product rounding, and any sharper rate would improve hypercube edge slicing.",
+    "publishedAt": "2026-12-15",
+    "author": "Hanchao Zhou, Jialei Li",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

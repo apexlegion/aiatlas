@@ -1,0 +1,30 @@
+{
+  "type": "news",
+  "slug": "arxiv-cs-ai-oai-arxiv-org-2606-03280v3",
+  "name": "Auditing Answer Containment under Cross-Model Activation Replacement: A Pythia Case Study",
+  "summary": "arXiv:2606.03280v3 Announce Type: replace Abstract: Can a single linear layer translate hidden states between models while preserving answer containment? We audit archived generations from a Pythia...",
+  "description": "arXiv:2606.03280v3 Announce Type: replace Abstract: Can a single linear layer translate hidden states between models while preserving answer containment? We audit archived generations from a Pythia-160M sender and a frozen Pythia-410M receiver on 396 multi-hop prompts. We count a hit when the output contains the gold answer at word boundaries. Incidental mentions count, and normalized exact mat...",
+  "tags": [
+    "news",
+    "arxiv-cs-ai"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv cs.AI",
+      "href": "https://arxiv.org/abs/2606.03280"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-15",
+      "type": "milestone",
+      "title": "Published",
+      "description": "Posted by arXiv cs.AI.",
+      "href": "https://arxiv.org/abs/2606.03280"
+    }
+  ],
+  "source": "arXiv cs.AI",
+  "publishedAt": "2026-12-15",
+  "expiryAt": "2027-01-14T00:00:00.000Z",
+  "author": "Peiyan Zhang, Jason Xin"
+}

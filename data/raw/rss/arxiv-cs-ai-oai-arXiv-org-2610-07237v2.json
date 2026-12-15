@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2610.07237v2",
+  "fetchedAt": "2026-12-15T21:30:11.394Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2610.07237v2",
+    "title": "What Does Key-Value Steering Change in Recursive Self-Distillation?",
+    "link": "https://arxiv.org/abs/2610.07237",
+    "description": "arXiv:2610.07237v2 Announce Type: replace Abstract: Recursive self-distillation (RSD) aims to improve generative models by repeatedly training them on their own outputs. Using code generation, we study how temporary generation-time key-value interventions change the correctness frequency and structural distribution of successful outputs in subsequent native students. We introduce KV-RSD, a framework that steers K/V activations during generation, removes the intervention before supervised fine-tuning, and repeats with the updated model. We compare reference-oriented and random directions, isotropic scaling, and proximal, preset, and learned gains. The learned variant fits directional gains on reference answers under a KL budget while freezing the current model and direction basis. Our evaluation combines correctness, correct-structure coverage, matched-success comparisons, and finite candidate budgets. In a ten-round 7B study, Reference + Learned produces 12.0% more correct AST classes than Plain SD at the final round, with Pass@1 of 56.30% and 56.40%, respectively. Structural differences persist at matched success counts, and the all-task coverage-difference intervals are positive at candidate budgets of 32 and 64. At 1.5B, preset random and isotropic operators provide broader coverage at lower accuracy than Reference + Learned, while Random + Learned has the highest observed accuracy among the five gain configurations. Across those configurations, improved Pass@1 coexists with reduced task and structural coverage relative to the initial pools. These findings connect intervention construction to the distribution of successful outputs and show how candidate budgets determine which structural differences become accessible.",
+    "publishedAt": "2026-12-15",
+    "author": "Yunbo Long, Jiaquan Zhang, WenJie Chen, Guangya Hao, Zihang Zeng, Pengze Li, Xi Chen",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

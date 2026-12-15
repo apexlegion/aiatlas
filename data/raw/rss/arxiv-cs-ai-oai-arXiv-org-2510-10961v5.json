@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2510.10961v5",
+  "fetchedAt": "2026-12-15T21:30:11.394Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2510.10961v5",
+    "title": "A Unified Benchmark for Detecting, Recovering and Detoxifying Obfuscated Korean Toxicity",
+    "link": "https://arxiv.org/abs/2510.10961",
+    "description": "arXiv:2510.10961v5 Announce Type: replace-cross Abstract: Text obfuscation poses a challenge to toxicity detection and detoxification because language models must interpret altered expressions to identify and mitigate harmful content. Prior studies primarily examined detection robustness and devoted less attention to text recovery and detoxification under obfuscation. We investigate language-specific obfuscation using Korean as a case study. We establish a linguistically grounded taxonomy and define 17 transformation rules across five categories through the analysis of naturally occurring obfuscated text. We introduce KOTOX, a dataset of 6,882 instances that align original neutral and toxic texts with their obfuscated counterparts. We also provide a transformation package that implements the proposed rules. We evaluate toxicity classification, neutral text deobfuscation, and obfuscated toxic text sanitization. Human deobfuscation results support the interpretability of the generated texts. Fine-tuning on KOTOX improves classification robustness to obfuscation while maintaining comparable performance on original texts. Fine-tuning also improves text recovery and sanitization over prompting baselines. The benefits of obfuscation-aware supervision extend to naturally occurring obfuscated texts. Our rule-wise analysis reveals differences in the linguistic information that toxicity detection and text recovery require. Our sanitization results further show that improvements in text reconstruction do not necessarily correspond to reductions in toxicity scores. These findings highlight the importance of linguistically grounded obfuscation and the joint evaluation of toxicity recognition, text recovery, and toxicity reduction.",
+    "publishedAt": "2026-12-15",
+    "author": "Yejin Lee, Su-Hyeon Kim, Hyundong Jin, Dayoung Kim, Yeonsoo Kim, Yo-Sub Han",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

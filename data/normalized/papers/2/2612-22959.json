@@ -1,0 +1,38 @@
+{
+  "type": "paper",
+  "slug": "2612-22959",
+  "name": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots",
+  "summary": "Agentic robots have rapidly gained traction in robot manipulation. An LLM agent perceives the scene through tools and controls the arm with analytic primitives, often with a frozen vision-language-...",
+  "description": "Agentic robots have rapidly gained traction in robot manipulation. An LLM agent perceives the scene through tools and controls the arm with analytic primitives, often with a frozen vision-language-action model (VLA) as one more primitive. Such systems are robust where end-to-end policies are not. However, this robustness comes from calling the LLM at every step, which makes them expensive and slow. We ask whether the LLM is actually needed at every step. To answer this, we split a task into atomic actions (atoms), short motions with one checkable effect. We find that executing an atom requi...",
+  "tags": [
+    "arxiv",
+    "cs.RO"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv abstract",
+      "href": "https://arxiv.org/abs/2612.22959v1"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-14",
+      "type": "paper",
+      "title": "Published on arXiv",
+      "description": "Listed in category cs.RO.",
+      "href": "https://arxiv.org/abs/2612.22959v1"
+    }
+  ],
+  "authors": [
+    "Wenrui Bao",
+    "Anh Dao",
+    "Chetan Choudhary",
+    "Huanrui Yang",
+    "Di Wu",
+    "Yuzhang Shang"
+  ],
+  "paperId": "2612.22959",
+  "category": "cs.RO",
+  "publishedAt": "2026-12-14",
+  "abstract": "Agentic robots have rapidly gained traction in robot manipulation. An LLM agent perceives the scene through tools and controls the arm with analytic primitives, often with a frozen vision-language-action model (VLA) as one more primitive. Such systems are robust where end-to-end policies are not. However, this robustness comes from calling the LLM at every step, which makes them expensive and slow. We ask whether the LLM is actually needed at every step. To answer this, we split a task into atomic actions (atoms), short motions with one checkable effect. We find that executing an atom requi..."
+}

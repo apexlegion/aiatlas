@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2612.20649v1",
+  "fetchedAt": "2026-12-15T21:30:11.394Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2612.20649v1",
+    "title": "Safety Verification of Additive Tree Ensemble Policies via Symbolic Search",
+    "link": "https://arxiv.org/abs/2612.20649",
+    "description": "arXiv:2612.20649v1 Announce Type: new Abstract: Decision-tree ensembles are a powerful alternative to neural networks for learning policies in non-deterministic planning. Compared to neural policies, they are more amenable to formal safety verification, but scalability remains a major bottleneck. We present a novel tree-ensemble policy verification algorithm based on a compact BDD-based symbolic representation of the policy-reachable states. Our key insight is that this representation can be computed efficiently by constructing BDD representations of the policy's decision regions, which can then be married with established symbolic search techniques. Experiments on standard benchmarks show that interleaving symbolic search with an incremental policy-region construction constrained by the search frontier yields a tree-ensemble policy verification approach that outperforms the current state of the art on discrete planning tasks.",
+    "publishedAt": "2026-12-15",
+    "author": "Marcel Schubert, Marcel Steinmetz, Daniel H\\\"oller",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

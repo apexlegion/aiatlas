@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2612.21529v1",
+  "fetchedAt": "2026-12-15T21:30:11.394Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2612.21529v1",
+    "title": "SteerNavy: A Small Navigator That Learns When to Accept and How to Repair LLM Reasoning",
+    "link": "https://arxiv.org/abs/2612.21529",
+    "description": "arXiv:2612.21529v1 Announce Type: new Abstract: Existing approaches often improve a fixed LLM using reasoning procedures designed or optimized before inference. Without online control over the evolving reasoning state, these procedures may continue after a satisfactory solution has been reached or fail to provide targeted guidance when errors arise. We therefore recast reasoning improvement as learning to navigate an evolving reasoning trajectory. We introduce SteerNavy, a framework that pairs a small navigator (e.g., 2B parameters) with a fixed LLM executor. From the visible reasoning history, the navigator learns when to accept the current attempt and, otherwise, how to guide its repair. During training, a verifier evaluates each navigation outcome, yielding four types of training signals: correct stops, repair supervision, false stops, and missed stops. An adaptive data loop reinforces successful decisions while correcting the remaining navigation failures. Across mathematical reasoning, code generation, and tool-use tasks, SteerNavy outperforms strong prompting, refinement, test-time search, and workflow-learning baselines while achieving a better performance-inference-cost trade-off. The learned navigator also generalizes across tasks and transfers across executor models, showing consistent benefits for both proprietary and open-weight LLMs. These results demonstrate that reasoning navigation can be learned as a lightweight, reusable policy without modifying the executor.",
+    "publishedAt": "2026-12-15",
+    "author": "Jiaxiang chen, Zhuo Wang, Yuxuan Ye, Zenglin Xu",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2607.20379v3",
+  "fetchedAt": "2026-12-15T21:30:11.394Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2607.20379v3",
+    "title": "Train the Model, Not the Reader: Decodability Supervision for Verifiable Activation Explanations",
+    "link": "https://arxiv.org/abs/2607.20379",
+    "description": "arXiv:2607.20379v3 Announce Type: replace Abstract: Natural-language autoencoders score explanations of hidden activations by reconstruction. The test is structurally insensitive to individual false claims. Flipping one to a false alternative often leaves the reconstruction unchanged, so the error goes unpenalized. We show the test can be passed without faithfulness, in two ways. On a released Qwen-2.5-7B verbalizer, explanations reconstruct well above chance while only ~2%, a lower bound, of their specific claims are ones the reconstruction depends on. The score therefore tracks the input's gist, not its specific facts. Under exact synthetic ground truth, standard training consistently develops co-adapted private codes, false wording the reconstruction depends on. Fixes that leave the target model unchanged do not help. We contribute two audit protocols (grounding versus truth, and an independent-evaluator swap) and RECAP (Readable Encodings via Co-trained Auxiliary Predictors), linear heads trained alongside the target model to keep designated content decodable. On RECAP-trained sandbox models, fresh verbalizers state the designated content truly and the codes vanish, at a +0.001-nat cost. On pretrained Pythia-160M and 410M, with a class-balanced head loss, the content becomes reliably decodable by a probe, and a fresh verbalizer states it truly at 0.44 and 0.78 against a near-zero control. For AI safety, RECAP makes designated content checkable against probes rather than taken on trust from verbalizer prose a model can game. On both Pythia models, an independent probe scores the verbalizer's true claims above its false ones (AUC 0.95-0.97 and 0.98, versus 0.73-0.82 and 0.64 without RECAP). On Pythia-160M, an adversary that edits explanations into score-maximizing false claims suppresses 87-94% of the false-claim penalty, yet the RECAP probe still flags them at AUC 0.95 while the control probe falls to near chance at 0.51-0.56.",
+    "publishedAt": "2026-12-15",
+    "author": "Hiskias Dingeto",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

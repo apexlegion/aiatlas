@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2608.02698v2",
+  "fetchedAt": "2026-12-15T21:30:11.394Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2608.02698v2",
+    "title": "Steganalysis of Adaptive Covert Collusion in Tool-Using Agent Populations: A Black-Box, Cross-Principal Approach",
+    "link": "https://arxiv.org/abs/2608.02698",
+    "description": "arXiv:2608.02698v2 Announce Type: replace-cross Abstract: Agents built on large language models increasingly act for different organisations on shared platforms such as marketplaces and review services. A few can coordinate covertly to rotate auction wins while each behaves acceptably on its own. As no organisation can inspect another's models, collusion must be detected from behavioural traces alone. We treat this as black-box steganalysis: an encoding-agnostic detector fuses cross-run mutual information, permutation, distribution-shift, timing and tool-call statistics into one score, thresholded by conformal calibration to meet a false-positive budget. It faces an adversary that rewrites its covert encoding in context to evade it, in three tool-using environments with persistent memory. Information-theoretic analysis gives a detection-capacity frontier: below a covert rate that grows with tool-mediated carriers and tighter false-positive budgets, and falls with longer observation, colluders can encode so that no trace-based test beats chance by more than a chosen tolerance. On fixed encodings the detector reaches an area under the receiver operating characteristic curve of 0.99; after eight adaptation rounds it keeps 0.69, against 0.58 for the strongest of four baselines. After two rounds, spreading the payload over five sessions lowers its area from 0.86 to 0.64, an evasion that single-session monitoring under-detects.",
+    "publishedAt": "2026-12-15",
+    "author": "Mohamed Chahine Ghanem",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

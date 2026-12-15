@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2612.21590v1",
+  "fetchedAt": "2026-12-15T21:30:11.394Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2612.21590v1",
+    "title": "Toward Robust EEG-Based Speech Detection Using Vowel-Specific Temporal and Spectral Features",
+    "link": "https://arxiv.org/abs/2612.21590",
+    "description": "arXiv:2612.21590v1 Announce Type: new Abstract: Conventional automatic speech recognition systems suffer substantial performance degradation in noisy environments or under impaired speech conditions and are inapplicable to individuals unable to vocalize. Electroencephalogram (EEG)-based speech decoding offers a promising alternative; however, in phoneme-level tasks, difficulty in localizing phoneme onset and variability in phoneme duration destabilize signal alignment, making time-axis-sensitive representations vulnerable. We compared temporal-domain EEG representations with spectral representations based on mel-frequency cepstral coefficients for detecting the presence of vowels during whispered speech tasks and assessed their stability under practical low-channel settings with limited spatial information. Spectral-domain features generally outperformed temporal-domain features for most vowels and maintained stable vowel detection performance as the number of EEG channels decreased. These findings suggest that spectral representations are practical for EEG-based vowel detection and support their potential for robust and accessible neural communication for individuals who have lost, or are progressively losing, the ability to speak.",
+    "publishedAt": "2026-12-15",
+    "author": "Seung-Han Kim, Seo-Hyun Lee",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

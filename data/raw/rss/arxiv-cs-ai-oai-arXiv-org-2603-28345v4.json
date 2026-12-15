@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2603.28345v4",
+  "fetchedAt": "2026-12-15T21:30:11.394Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2603.28345v4",
+    "title": "Reachability Across the NL/PL Boundary: A Taxonomy-Driven Dataflow Model for LLM-Integrated Applications",
+    "link": "https://arxiv.org/abs/2603.28345",
+    "description": "arXiv:2603.28345v4 Announce Type: replace-cross Abstract: LLM API calls are now a ubiquitous programming construct, yet they introduce a program boundary that defeats conventional dataflow analysis. A runtime value enters a natural-language prompt through a template variable, or placeholder, is transformed opaquely inside the LLM, and re-emerges as code, JSON, or text that the program consumes. Analyses such as taint analysis and program slicing need a dataflow summary of how a callee turns input into output, but the LLM call provides none, which breaks them at what we call the NL/PL boundary. We propose PRISM, the first reachability model for this boundary. It models the missing dataflow summary of an LLM call as placeholder-to-output reachability. Since the transformation logic of LLMs is opaque, the only signal available is the input-output relationship, which is an unbounded spectrum. A finite abstraction is therefore unavoidable, which leads naturally to a taxonomy. Grounded in quantitative information flow theory, PRISM classifies placeholder-output behavior into 25 labels along two dimensions, information preservation and output modality. Each label yields a reachability predicate for a placeholder. The resulting reachability summary is sound relative to its labeling, with the residual error measured empirically. PRISM is both reliable and effective. Independent models and human experts apply its labels consistently (Fleiss' kappa &gt;= 0.72), and the labels achieve complete empirical coverage across 8,119 real-world pairs (no pair unclassifiable, Good-Turing discovery probability 0.09%). In taint analysis, it clearly beats both the conservative baseline and a direct LLM baseline, reaching F1 = 80.4%. A case study on six real OpenClaw vulnerabilities illustrates the labels. For backward slicing, it prunes roughly a quarter of the slice in the files it affects without losing a single real dependency.",
+    "publishedAt": "2026-12-15",
+    "author": "Zihao Xu, Xiao Cheng, Ruijie Meng, Yuekang Li",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2607.04242v2",
+  "fetchedAt": "2026-12-15T21:30:11.394Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2607.04242v2",
+    "title": "Progress- and Reliability-Oriented Group Policy Optimization for Agentic Reinforcement Learning",
+    "link": "https://arxiv.org/abs/2607.04242",
+    "description": "arXiv:2607.04242v2 Announce Type: replace Abstract: Group-based reinforcement learning (RL) has become an effective paradigm for improving large language model agents on long-horizon interactive tasks. Recent step-level variants group intermediate decisions within a rollout batch, giving denser updates than traditional trajectory-level optimization. However, the reliability of the peers used for relative advantage estimation remains a crucial bottleneck: grouping by the current observation provides enough peers but can mix incompatible histories, whereas exact history matching restores comparability but often leaves no nonzero peer signal. We propose Progress- and Reliability-Oriented Group Policy Optimization (ProGPO), a context-consistent step-level method that supplies dense progress signals with reliability-aware weighting, without training a parametric critic or collecting additional rollouts. ProGPO derives transition-aware advantages from prefix-consistent rollout evidence through a reliability-calibrated progress estimator that aggregates evidence across history resolutions and selectively expands under-supported groups with task-conditioned semantic neighbors. Our experiments on ALFWorld and WebShop show that ProGPO improves over matched agentic RL baselines.",
+    "publishedAt": "2026-12-15",
+    "author": "Mingxuan Fan, Peiyang Liu",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}
