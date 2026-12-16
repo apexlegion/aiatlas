@@ -1,0 +1,30 @@
+{
+  "type": "news",
+  "slug": "arxiv-cs-ai-oai-arxiv-org-2612-23532v1",
+  "name": "CoKV: Accelerating Multi-Agent Serving with KV Page Ownership",
+  "summary": "arXiv:2612.23532v1 Announce Type: cross Abstract: Coding agents are a fast-growing LLM serving workload. Each agent repeatedly invokes model calls over an accumulating context reusing much of the K...",
+  "description": "arXiv:2612.23532v1 Announce Type: cross Abstract: Coding agents are a fast-growing LLM serving workload. Each agent repeatedly invokes model calls over an accumulating context reusing much of the KVCache state. Serving instances typically scale throughput through data-parallel attention. However, each data-parallel rank manages private KVCache, making KVCache access expensive and non-uniform: p...",
+  "tags": [
+    "news",
+    "arxiv-cs-ai"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv cs.AI",
+      "href": "https://arxiv.org/abs/2612.23532"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-16",
+      "type": "milestone",
+      "title": "Published",
+      "description": "Posted by arXiv cs.AI.",
+      "href": "https://arxiv.org/abs/2612.23532"
+    }
+  ],
+  "source": "arXiv cs.AI",
+  "publishedAt": "2026-12-16",
+  "expiryAt": "2027-01-15T00:00:00.000Z",
+  "author": "Zezhou Wang, Chenxingyu Zhao, Xiangyu Gao, Arvind Krishnamurthy"
+}

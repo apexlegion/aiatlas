@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2612.25088v1",
+  "fetchedAt": "2026-12-16T13:22:43.978Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2612.25088v1",
+    "title": "Computing, or Even Approximating, Planning Width Is Hard, Really",
+    "link": "https://arxiv.org/abs/2612.25088",
+    "description": "arXiv:2612.25088v1 Announce Type: new Abstract: Given an instance of a STRIPS planning problem, one can capture its difficulty for width-based search in a single number, its planning width. Recently, Song et al. (ICAPS 2026) showed that deciding whether an instance has width at most $\\omega$ is PSPACE-complete in general, and coNP-complete for every fixed $\\omega$. Yet they leave open whether instances closer to practice are easier, and specifically call for identifying islands of computational tractability and for algorithms that approximate width. We answer this call on both fronts. First, we use parameterized complexity to determine how hard computing width is under every combination of natural restrictions, such as bounds on the optimal plan length, the number of goal atoms, and the sizes of preconditions and effects. Second, we study how well width can be approximated. With few exceptions, neither approach overcomes the problem's intractability. In short, computing planning width is hard, really.",
+    "publishedAt": "2026-12-16",
+    "author": "Andrzej Kaczmarczyk, \\v{S}imon Schierreich",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

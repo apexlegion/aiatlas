@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2604.19657v4",
+  "fetchedAt": "2026-12-16T13:22:43.978Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2604.19657v4",
+    "title": "An AI Agent Execution Environment to Safeguard User Data",
+    "link": "https://arxiv.org/abs/2604.19657",
+    "description": "arXiv:2604.19657v4 Announce Type: replace-cross Abstract: AI agents promise to serve as general-purpose personal assistants for their users, which requires them to have access to private user data. This poses a serious privacy risk: an AI model may hallucinate or make mistakes, and adversaries may attack it (e.g., via prompt injection) to exfiltrate user data. This paper presents GAAP (Guaranteed Accounting for Agent Privacy), an execution environment for AI agents that guarantees confidentiality for private user data. GAAP's goal is to support personalized, per-user policies while keeping the required amount of user interaction low, and it achieves that by developing a permissions database that persistently stores allowed data disclosures (i.e., which data items can be disclosed to external parties). To make this permissions database usable, GAAP precisely tracks and identifies data disclosures, introducing a planning language with a selective disclosure multi-shot capability, a framework to capture tool call data disclosure properties, and a disclosure log that enables tracking indirect data flows through external services. Our evaluation confirms that GAAP blocks all data disclosure attacks from a broad suite, including those that make other state-of-the-art systems such as Codex and Conseca disclose private user data to untrusted parties, with only up to a 5% drop in task completion.",
+    "publishedAt": "2026-12-16",
+    "author": "Robert Sorab Stanley, Avi Verma, Lillian Tsai, Konstantinos Kallas, Sam Kumar",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

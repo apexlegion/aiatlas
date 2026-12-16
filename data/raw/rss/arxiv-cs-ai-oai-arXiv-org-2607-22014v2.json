@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2607.22014v2",
+  "fetchedAt": "2026-12-16T13:22:43.978Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2607.22014v2",
+    "title": "Zero-Shot Mission-Level Evaluation for Aerial MLLM Agents",
+    "link": "https://arxiv.org/abs/2607.22014",
+    "description": "arXiv:2607.22014v2 Announce Type: replace Abstract: Multimodal Large Language Models (MLLMs) are emerging as core reasoning modules for embodied agents, yet it remains unclear how well general-purpose models can solve long-horizon embodied tasks from a single high-level instruction. We introduce MissionBench, a benchmark for mission-level evaluation of MLLMs in aerial 3D environments. It comprises 150 missions across six types of simulation environments and four task families. Agents must autonomously plan, navigate, and report outcomes using only egocentric observations and their action history, without aerial-specific fine-tuning. Among the 26 open- and closed-weight MLLMs evaluated, most complete fewer than 10% of the test missions, but the strongest reach a success rate of up to 58.9%, compared to 91.1% human performance. Despite large variations between model families, performance grows with parameter count within the dense Qwen 3.5 family, and newer generations generally outperform their predecessors. Our analysis shows that mission-level competence requires coordinating multiple capabilities beyond spatial perception, including multi-step planning and adaptive reasoning. This motivates closed-loop evaluation of general-purpose models as embodied agents.",
+    "publishedAt": "2026-12-16",
+    "author": "Suman Navaratnarajah, Taehyoung Kim, Jona Ruthardt, Ishaan Bhimwal, Ryousuke Yamada, Yannik Blei, Wolfram Burgard, Yuki M Asano",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

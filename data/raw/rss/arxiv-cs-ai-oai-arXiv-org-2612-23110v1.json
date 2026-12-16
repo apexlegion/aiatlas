@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2612.23110v1",
+  "fetchedAt": "2026-12-16T13:22:43.978Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2612.23110v1",
+    "title": "EDMA: An On-device Dynamic Neural Network Mapping Engine for Extreme-edge Accelerators",
+    "link": "https://arxiv.org/abs/2612.23110",
+    "description": "arXiv:2612.23110v1 Announce Type: cross Abstract: Current deployment frameworks for extreme-edge hardware accelerators generate mapping schedules tailored to fixed Deep Neural Network (DNN) architectures and input dimensions. Unfortunately, these approaches cannot support the runtime computational variability of emerging adaptive AI applications, where tensor shapes and operator parameters change dynamically. To address this challenge, we present Edge Dynamic Mapper (EDMA), a lightweight on-device mapping engine that generates execution schedules for dynamic DNN operators on extreme-edge accelerators. Given runtime tensor dimensions, EDMA first determines a memory-feasible main tile with a throughput-driven greedy search guided by a learned cost model, occupying only \\SI{116}{\\byte} of memory. In a second stage, the engine optimizes tile order to maximize data reuse and minimize memory transfers. We evaluate EDMA on an extreme-edge platform comprising an 8-core RISC-V accelerator with \\SI{256}{\\kilo \\byte} of scratchpad memory. Across convolutional workloads, EDMA identifies schedules with throughput comparable to exhaustive and state-of-the-art search methods while requiring $6$--$12\\times$ fewer schedule evaluations. On end-to-end dynamic DNN inference, it outperforms state-of-the-art dynamic mappers by $1.65$--$5.81\\times$ while remaining within $10.9\\%$ of static deployments, incurring only $4.3\\%$ runtime overhead.",
+    "publishedAt": "2026-12-16",
+    "author": "Davide Nadalini, Manuele Rusci",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

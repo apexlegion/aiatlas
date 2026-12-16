@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2612.25075v1",
+  "fetchedAt": "2026-12-16T13:22:43.978Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2612.25075v1",
+    "title": "Theta: A Foundation Model of Neural Networks",
+    "link": "https://arxiv.org/abs/2612.25075",
+    "description": "arXiv:2612.25075v1 Announce Type: cross Abstract: Today's neural networks learn from text, images, or code. We introduce Theta, a foundation model that learns from neural networks themselves by encoding and decoding their weights directly. Theta is a family of transformer autoencoders (200M, 1B, and 3B parameters), each pretrained without labels on 170B weight tokens from 50,000 open-weight models, which we curate from a pool of more than 3.2 million models on Hugging Face. It compresses the weights of an arbitrary network 2x into a smooth, differentiable latent space and decodes latents back into functional weights. Although Theta is only pretrained with a reconstruction objective, it shows several capabilities out of the box: (i) Embedding, (ii) Reconstruction and refinement, and (iii) Latent optimization. Larger Theta models are better on most tasks, and at equal compute a larger model helps more than more training tokens.",
+    "publishedAt": "2026-12-16",
+    "author": "Boris Knyazev, Urban Lutz, Damian Falk, David Jin, Aron Asefaw, L\\'eo Meynent, Moritz Gr\\\"avinghoff, Tobias Ettling, Konstantinos Tzevelekakis, Rico St\\\"adeli, Damian Borth",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

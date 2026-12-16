@@ -1,0 +1,37 @@
+{
+  "type": "paper",
+  "slug": "2612-25148",
+  "name": "ReSight: Agentic Tracking for Referring Video Object Segmentation",
+  "summary": "Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target's identity through motion, disappearance, an...",
+  "description": "Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target's identity through motion, disappearance, and interactions with similar objects, since a mistaken association can persist across many frames. We present a training-free agentic framework that equips a multimodal large language model with tools to look, track, and reconsider. The agent combines visual inspection, point-based mask editing, track propagation, and editable written memory to follow the original referring expression. Current pred...",
+  "tags": [
+    "arxiv",
+    "cs.CV"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv abstract",
+      "href": "https://arxiv.org/abs/2612.25148v1"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-15",
+      "type": "paper",
+      "title": "Published on arXiv",
+      "description": "Listed in category cs.CV.",
+      "href": "https://arxiv.org/abs/2612.25148v1"
+    }
+  ],
+  "authors": [
+    "Ardalan Aryashad",
+    "Parsa Razmara",
+    "Tina Khezresmaeilzadeh",
+    "Sajjad Ghiasvand",
+    "Seyedarmin Azizi"
+  ],
+  "paperId": "2612.25148",
+  "category": "cs.CV",
+  "publishedAt": "2026-12-15",
+  "abstract": "Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target's identity through motion, disappearance, and interactions with similar objects, since a mistaken association can persist across many frames. We present a training-free agentic framework that equips a multimodal large language model with tools to look, track, and reconsider. The agent combines visual inspection, point-based mask editing, track propagation, and editable written memory to follow the original referring expression. Current pred..."
+}

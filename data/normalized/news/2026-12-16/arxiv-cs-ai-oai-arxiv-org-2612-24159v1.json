@@ -1,0 +1,30 @@
+{
+  "type": "news",
+  "slug": "arxiv-cs-ai-oai-arxiv-org-2612-24159v1",
+  "name": "The Compression Tax: An Audit of How Post-Training Quantization Redistributes Safety and Fairness Failures in Open Language Models",
+  "summary": "arXiv:2612.24159v1 Announce Type: cross Abstract: Post-training quantization is the default route to deploying open language models cheaply: a model is released in full precision, and downstream us...",
+  "description": "arXiv:2612.24159v1 Announce Type: cross Abstract: Post-training quantization is the default route to deploying open language models cheaply: a model is released in full precision, and downstream users run it at 8-bit or 4-bit precision to fit commodity hardware. Release-time safety and fairness evaluations are almost always reported at full precision, and later evaluations of quantized models r...",
+  "tags": [
+    "news",
+    "arxiv-cs-ai"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv cs.AI",
+      "href": "https://arxiv.org/abs/2612.24159"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-16",
+      "type": "milestone",
+      "title": "Published",
+      "description": "Posted by arXiv cs.AI.",
+      "href": "https://arxiv.org/abs/2612.24159"
+    }
+  ],
+  "source": "arXiv cs.AI",
+  "publishedAt": "2026-12-16",
+  "expiryAt": "2027-01-15T00:00:00.000Z",
+  "author": "Amit Sagtani, Saloni Garg"
+}

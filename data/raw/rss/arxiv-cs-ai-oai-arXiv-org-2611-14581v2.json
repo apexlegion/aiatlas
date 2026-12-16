@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2611.14581v2",
+  "fetchedAt": "2026-12-16T13:22:43.978Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2611.14581v2",
+    "title": "When Evaluators of AI Agents Disagree: An Empirical Study of Native Scoring, LLM Judges, and Commit-Boundary Checks on tau2-bench",
+    "link": "https://arxiv.org/abs/2611.14581",
+    "description": "arXiv:2611.14581v2 Announce Type: replace-cross Abstract: Agentic workflows, in which a large language model (LLM) calls tools to read and write data, are evaluated in two ways. Benchmarks compare the final state against a gold answer. Deployed services usually have none, so teams often use an LLM judge that reads the transcript. This paper measures whether the two are interchangeable. We ran 2,160 episodes in tau2-bench's airline and retail domains and recorded every database write. We scored each episode four ways: native scoring against gold state, an LLM judge, that judge given the policy document, and the boundary evaluator, a minimal rule-based check of whether a write was expected against whether one occurred in the trace. Two annotators independently labeled 120 episodes for task correctness, policy compliance, and commitment correctness. The judge repeated its verdict 98.1% of the time but agreed with native scoring on 56.2%. Of 13 labeled episodes that the boundary evaluator flagged for an unexpected write, annotators judged the commitment wrong in 11. Across policy and input-length settings, the gpt-4.1-mini judge passed 10 or 11 of these; gpt-5.6 Sol, without the policy, passed 6. No judge matched the human task and commitment labels significantly better than the boundary evaluator. Without gates, 11.1% of episodes contained an unexpected write. Verification, correction, and safe-termination gates did not reduce this rate significantly. Separately, the traces show that the gates' evidence digest dropped order status and customer authentication, so valid requests were rejected. The choice of evaluator decides the conclusion. Traces, code, prompts, and labels are released.",
+    "publishedAt": "2026-12-16",
+    "author": "Sungbin Im",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

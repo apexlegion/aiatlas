@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2609.37104v2",
+  "fetchedAt": "2026-12-16T13:22:43.978Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2609.37104v2",
+    "title": "What Does Post-Training Change in Multilingual Reasoning?",
+    "link": "https://arxiv.org/abs/2609.37104",
+    "description": "arXiv:2609.37104v2 Announce Type: replace-cross Abstract: Visible chains of thought (CoTs) help developers and users monitor model behavior, identify safety risks, and understand how models arrive at their answers. However, models that answer questions in many languages may still reason mainly in English, limiting transparency and safety oversight for other language communities. We evaluate three model families across diverse reasoning tasks in up to eleven languages spanning different resource levels, including all six official UN languages. Some models show this gap even when answer accuracy is high. We investigate whether post-training can narrow this gap while preserving accuracy and efficiency. Within the Qwen3 family, we conduct controlled experiments involving multilingual supervised fine-tuning (SFT) across model scales, monolingual SFT controls, and reinforcement learning (RL) with different reward designs. Multilingual SFT substantially improves models' ability to reason in the user's language but reduces answer accuracy and often induces repetition loops in non-English reasoning. Similar accuracy losses under monolingual SFT suggest that this degradation is not specific to multilingual training. RL largely eliminates repetition loops across reward designs. However, rewarding correctness alone encourages models to revert to English, whereas incorporating language rewards preserves target-language reasoning and substantially shortens reasoning traces. This enables models to solve considerably more problems correctly in the user's language under practical token budgets. After accounting for cross-lingual differences in tokenization, reasoning efficiency approaches that of English. These findings highlight the potential of post-training to make reasoning more accessible, transparent, and efficient across linguistic communities.",
+    "publishedAt": "2026-12-16",
+    "author": "Hongyang Li, Xiao Li, Caesar Wu, Gr\\'egoire Danoy, Pascal Bouvry",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}
