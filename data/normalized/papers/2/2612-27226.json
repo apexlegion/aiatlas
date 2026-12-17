@@ -1,0 +1,44 @@
+{
+  "type": "paper",
+  "slug": "2612-27226",
+  "name": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
+  "summary": "Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a robot collects experience before recei...",
+  "description": "Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a robot collects experience before receiving its task instruction. In this setting, the current observation alone is insufficient, and only a task-dependent part of history is useful. Existing memory policies typically process the full history, yet more history is not better. Irrelevant past events distract execution while driving up GPU memory use and latency. To this end, prior methods commonly compress the entire history, which is lo...",
+  "tags": [
+    "arxiv",
+    "cs.RO"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv abstract",
+      "href": "https://arxiv.org/abs/2612.27226v1"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-16",
+      "type": "paper",
+      "title": "Published on arXiv",
+      "description": "Listed in category cs.RO.",
+      "href": "https://arxiv.org/abs/2612.27226v1"
+    }
+  ],
+  "authors": [
+    "Tingyi Yang",
+    "Yinghua Zhou",
+    "Hao Gu",
+    "Hao Dong",
+    "Maulik Bhatt",
+    "Thang Vu",
+    "Charles Ochoa",
+    "Rowan McAllister",
+    "Igor Vasiljevic",
+    "Vitor Guizilini",
+    "Junjie Ye",
+    "Yue Wang"
+  ],
+  "paperId": "2612.27226",
+  "category": "cs.RO",
+  "publishedAt": "2026-12-16",
+  "abstract": "Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a robot collects experience before receiving its task instruction. In this setting, the current observation alone is insufficient, and only a task-dependent part of history is useful. Existing memory policies typically process the full history, yet more history is not better. Irrelevant past events distract execution while driving up GPU memory use and latency. To this end, prior methods commonly compress the entire history, which is lo..."
+}

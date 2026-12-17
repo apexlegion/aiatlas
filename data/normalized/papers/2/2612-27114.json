@@ -1,0 +1,38 @@
+{
+  "type": "paper",
+  "slug": "2612-27114",
+  "name": "CARI: Chain-Aware Recursive Induction Towards Coherent Multi-Step Visual Reasoning",
+  "summary": "Prevailing Abstract Visual Reasoning (AVR) benchmarks rely on single-step dependencies, often reducing to superficial pattern matching. To address this, we introduce Chain-of-Abstract Visual Reason...",
+  "description": "Prevailing Abstract Visual Reasoning (AVR) benchmarks rely on single-step dependencies, often reducing to superficial pattern matching. To address this, we introduce Chain-of-Abstract Visual Reasoning (CAVR), a new benchmark structuring AVR problems into interdependent chains requiring rule propagation across steps, including masked suffixes without ground-truth. Correspondingly, we propose Chain-Aware Recursive Induction (CARI), an end-to-end framework that reuses the same reasoning model across all steps via shared-parameter recurrent reasoning, operating within a learned rule space. The...",
+  "tags": [
+    "arxiv",
+    "cs.CV"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv abstract",
+      "href": "https://arxiv.org/abs/2612.27114v1"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-16",
+      "type": "paper",
+      "title": "Published on arXiv",
+      "description": "Listed in category cs.CV.",
+      "href": "https://arxiv.org/abs/2612.27114v1"
+    }
+  ],
+  "authors": [
+    "Chengtai Li",
+    "Huiwen Chen",
+    "Jianfeng Ren",
+    "Ruibin Bai",
+    "Yitian Zhao",
+    "Xudong Jiang"
+  ],
+  "paperId": "2612.27114",
+  "category": "cs.CV",
+  "publishedAt": "2026-12-16",
+  "abstract": "Prevailing Abstract Visual Reasoning (AVR) benchmarks rely on single-step dependencies, often reducing to superficial pattern matching. To address this, we introduce Chain-of-Abstract Visual Reasoning (CAVR), a new benchmark structuring AVR problems into interdependent chains requiring rule propagation across steps, including masked suffixes without ground-truth. Correspondingly, we propose Chain-Aware Recursive Induction (CARI), an end-to-end framework that reuses the same reasoning model across all steps via shared-parameter recurrent reasoning, operating within a learned rule space. The..."
+}

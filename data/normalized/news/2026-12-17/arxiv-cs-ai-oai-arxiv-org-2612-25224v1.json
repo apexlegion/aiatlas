@@ -1,0 +1,30 @@
+{
+  "type": "news",
+  "slug": "arxiv-cs-ai-oai-arxiv-org-2612-25224v1",
+  "name": "Wenbo: Scaling Agent Reasoning via Dynamic DAG Scheduling",
+  "summary": "arXiv:2612.25224v1 Announce Type: cross Abstract: Large-scale LLM agent serving suffers from resource fragmentation because existing systems assign each task a fixed bundle of GPU and CPU resources...",
+  "description": "arXiv:2612.25224v1 Announce Type: cross Abstract: Large-scale LLM agent serving suffers from resource fragmentation because existing systems assign each task a fixed bundle of GPU and CPU resources. We present Wenbo, a DAG-centric execution system that builds executable DAGs from agent reasoning graphs and dynamically schedules their computation nodes across shared GPUs and CPUs through a Direc...",
+  "tags": [
+    "news",
+    "arxiv-cs-ai"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv cs.AI",
+      "href": "https://arxiv.org/abs/2612.25224"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-17",
+      "type": "milestone",
+      "title": "Published",
+      "description": "Posted by arXiv cs.AI.",
+      "href": "https://arxiv.org/abs/2612.25224"
+    }
+  ],
+  "source": "arXiv cs.AI",
+  "publishedAt": "2026-12-17",
+  "expiryAt": "2027-01-16T00:00:00.000Z",
+  "author": "Feiyang Chen, Junqing Yang, Wentao Zhang, Zheng Wang, Li Pan, Jianhua Li"
+}

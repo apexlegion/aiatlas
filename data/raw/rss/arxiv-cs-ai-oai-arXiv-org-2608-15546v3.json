@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2608.15546v3",
+  "fetchedAt": "2026-12-17T08:17:32.499Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2608.15546v3",
+    "title": "ATLAS: Scaffold-Free Algorithm Synthesis by LLMs via Embedding-Guided Quality-Diversity Search",
+    "link": "https://arxiv.org/abs/2608.15546",
+    "description": "arXiv:2608.15546v3 Announce Type: replace Abstract: Most LLM-based automated algorithm design methods optimize a component within a human-specified scaffold, leaving the algorithmic organization and component interactions fixed. We present ATLAS, an embedding-guided quality-diversity framework for scaffold-free full-algorithm synthesis in combinatorial optimization. ATLAS requires only a problem specification together with a minimal I/O interface defining instance and solution formats. Beyond these requirements, the LLM is free to design the complete algorithm, choosing and restructuring components, interactions, and control flow. This freedom substantially expands the space of algorithm designs. This, however, increases the risk of premature convergence and invalid candidate generation. ATLAS addresses these challenges by independently detecting execution, interface, and feasibility failures, recomputing objective values, and applying error-conditioned repair, while preserving diverse algorithms across embedding-space regions through similarity-based archive management. ATLAS's three-layer search strategy intensifies refinement around the current best design, allocates dedicated exploration and improvement opportunities to other promising regions, and performs cross-region synthesis. Across four problems, ATLAS outperforms greedy-construction component-synthesis and full-synthesis baselines while remaining competitive with strong human-designed algorithms. A single ATLAS run retains multiple high-performing algorithms from distinct embedding-space regions rather than converging to a single design. Inspection of these algorithms reveals structurally different multi-component designs with distinct construction heuristics and global-search backbones. Source code is available at [https://github.com/Danial-Yazdani/ATLAS]",
+    "publishedAt": "2026-12-17",
+    "author": "Danial Yazdani, Mohammad Nabi Omidvar, Yuan Sun, Maksud Ibrahimov, Xiaodong Li",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2511.20418v3",
+  "fetchedAt": "2026-12-17T08:17:32.499Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2511.20418v3",
+    "title": "StableTrack: Stabilizing Multi-Object Tracking on Low-Frequency Detections",
+    "link": "https://arxiv.org/abs/2511.20418",
+    "description": "arXiv:2511.20418v3 Announce Type: replace-cross Abstract: Multi-object tracking (MOT) requires detecting objects and consistently associating them across video frames. Most existing approaches assume high-frequency detections and perform association directly between consecutive frames, which limits their applicability in resource-constrained scenarios. We propose StableTrack, a MOT framework that reformulates cross-frame association for low-frequency detections. Instead of direct frame-to-frame matching, StableTrack performs association on intermediate frames without detections by projecting tracklets and detections using visual tracking and the Kalman Filter, enabling reliable matching under large temporal gaps. Based on this formulation, we design a robust two-stage matching strategy that leverages both visual and spatial information. We further introduce Bbox-Based Distance (BBD) for candidate filtering and integrate visual tracking to refine Kalman Filter predictions. Our method outperforms current state-of-the-art trackers in the case of low-frequency detections, achieving $11.2\\%$ HOTA improvement at $1$ Hz on DanceTrack-val, while keeping up with the best approaches on the standard MOT benchmarks with full-frequency detections. End-to-end pipeline latency is 167.4 ms per iteration, corresponding to a $20.5\\times$ reduction in computational cost relative to dense execution at the native frame rate.",
+    "publishedAt": "2026-12-17",
+    "author": "Matvei Shelukhan, Timur Mamedov, Karina Kvanchiani",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

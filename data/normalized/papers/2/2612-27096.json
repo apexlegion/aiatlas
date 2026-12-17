@@ -1,0 +1,38 @@
+{
+  "type": "paper",
+  "slug": "2612-27096",
+  "name": "CyberMaze: Automatically Crafting Multi-Host CTF Scenarios for AI Agents",
+  "summary": "Single-target benchmarks offer limited insight into how LLM-based penetration testing agents combine exploration and exploitation across hosts. We present CyberMaze, a framework that automatically...",
+  "description": "Single-target benchmarks offer limited insight into how LLM-based penetration testing agents combine exploration and exploitation across hosts. We present CyberMaze, a framework that automatically converts existing vulnerable environments into reusable capture-the-flag (CTF) challenges. It assembles them into multi-host scenarios with configurable topologies and access dependencies and collects execution traces from both the agent and its environment. We use CyberMaze with DeepSeek V4.1 Flash to generate CTF challenges from 50 vulnerable environments. We then evaluate OpenCode with the same...",
+  "tags": [
+    "arxiv",
+    "cs.AI"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv abstract",
+      "href": "https://arxiv.org/abs/2612.27096v1"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-16",
+      "type": "paper",
+      "title": "Published on arXiv",
+      "description": "Listed in category cs.AI.",
+      "href": "https://arxiv.org/abs/2612.27096v1"
+    }
+  ],
+  "authors": [
+    "Giovanni Dettori",
+    "Matteo Boffa",
+    "Danilo Giordano",
+    "Marco Mellia",
+    "Than Bui Minh",
+    "Dario Rossi"
+  ],
+  "paperId": "2612.27096",
+  "category": "cs.AI",
+  "publishedAt": "2026-12-16",
+  "abstract": "Single-target benchmarks offer limited insight into how LLM-based penetration testing agents combine exploration and exploitation across hosts. We present CyberMaze, a framework that automatically converts existing vulnerable environments into reusable capture-the-flag (CTF) challenges. It assembles them into multi-host scenarios with configurable topologies and access dependencies and collects execution traces from both the agent and its environment. We use CyberMaze with DeepSeek V4.1 Flash to generate CTF challenges from 50 vulnerable environments. We then evaluate OpenCode with the same..."
+}
