@@ -1,0 +1,38 @@
+{
+  "type": "paper",
+  "slug": "2612-29375",
+  "name": "WAMology: What Matters in World Action Modeling",
+  "summary": "World action models (WAMs) jointly predict future video and actions, typically building on pretrained language-conditioned video models to yield generalist robot policies. Because WAMs are expensiv...",
+  "description": "World action models (WAMs) jointly predict future video and actions, typically building on pretrained language-conditioned video models to yield generalist robot policies. Because WAMs are expensive to train, their numerous design choices remain largely under-studied, and new models often inherit them from prior work. We perform a large-scale study of WAMs, training over 200 policies and running over 3 million closed-loop trials on four benchmarks: LIBERO-based suites, RoboDojo, RoboLab, and MolmoSpaces. We first disentangle the three components that define WAMs: video pretraining, the join...",
+  "tags": [
+    "arxiv",
+    "cs.RO"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv abstract",
+      "href": "https://arxiv.org/abs/2612.29375v1"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-17",
+      "type": "paper",
+      "title": "Published on arXiv",
+      "description": "Listed in category cs.RO.",
+      "href": "https://arxiv.org/abs/2612.29375v1"
+    }
+  ],
+  "authors": [
+    "Elie Aljalbout",
+    "Moritz Reuss",
+    "Alperen Degirmenci",
+    "Jenai Xuning Yang",
+    "Yashraj Narang",
+    "Fabio Ramos"
+  ],
+  "paperId": "2612.29375",
+  "category": "cs.RO",
+  "publishedAt": "2026-12-17",
+  "abstract": "World action models (WAMs) jointly predict future video and actions, typically building on pretrained language-conditioned video models to yield generalist robot policies. Because WAMs are expensive to train, their numerous design choices remain largely under-studied, and new models often inherit them from prior work. We perform a large-scale study of WAMs, training over 200 policies and running over 3 million closed-loop trials on four benchmarks: LIBERO-based suites, RoboDojo, RoboLab, and MolmoSpaces. We first disentangle the three components that define WAMs: video pretraining, the join..."
+}

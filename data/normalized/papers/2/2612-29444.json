@@ -1,0 +1,38 @@
+{
+  "type": "paper",
+  "slug": "2612-29444",
+  "name": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
+  "summary": "Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its err...",
+  "description": "Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error is unobservable precisely when the evaluation is skipped. We introduce the Defect-Adaptive Reanchoring Controller (DARC), a training-free method that uses every fresh evaluation twice: as an anchor for predicting complete model outputs, and as feedback on the forecast it replaces. DARC predicts outputs from recent anchors using latent-state and timestep geometry, calibrates this predictor from...",
+  "tags": [
+    "arxiv",
+    "cs.CV"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv abstract",
+      "href": "https://arxiv.org/abs/2612.29444v1"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-17",
+      "type": "paper",
+      "title": "Published on arXiv",
+      "description": "Listed in category cs.CV.",
+      "href": "https://arxiv.org/abs/2612.29444v1"
+    }
+  ],
+  "authors": [
+    "Umair Nawaz",
+    "Ufaq Khan",
+    "Abdelrahman M. Shaker",
+    "Muhammad Haris Khan",
+    "Salman Khan",
+    "Fahad Shahbaz Khan"
+  ],
+  "paperId": "2612.29444",
+  "category": "cs.CV",
+  "publishedAt": "2026-12-17",
+  "abstract": "Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error is unobservable precisely when the evaluation is skipped. We introduce the Defect-Adaptive Reanchoring Controller (DARC), a training-free method that uses every fresh evaluation twice: as an anchor for predicting complete model outputs, and as feedback on the forecast it replaces. DARC predicts outputs from recent anchors using latent-state and timestep geometry, calibrates this predictor from..."
+}

@@ -1,0 +1,35 @@
+{
+  "type": "paper",
+  "slug": "2612-29399",
+  "name": "CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulness",
+  "summary": "Intervention-based measures assess chain-of-thought faithfulness by supplying a modified reasoning chain to a model and recording the answer change. The answer change is interpretable only where a...",
+  "description": "Intervention-based measures assess chain-of-thought faithfulness by supplying a modified reasoning chain to a model and recording the answer change. The answer change is interpretable only where a teacher-forced replay of the model's unmodified chain reproduces its answer under free generation and the intervention changes what the chain implies. Neither assumption is usually tested. We introduce CRISP, a Controlled Reasoning Intervention with a Style-matched Perturbation. One generator writes a semantics-preserving control and a targeted semantic perturbation at approximately matched length...",
+  "tags": [
+    "arxiv",
+    "cs.CL"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv abstract",
+      "href": "https://arxiv.org/abs/2612.29399v1"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-17",
+      "type": "paper",
+      "title": "Published on arXiv",
+      "description": "Listed in category cs.CL.",
+      "href": "https://arxiv.org/abs/2612.29399v1"
+    }
+  ],
+  "authors": [
+    "Soroosh Tayebi Arasteh",
+    "Andreas Maier",
+    "Daniel Truhn"
+  ],
+  "paperId": "2612.29399",
+  "category": "cs.CL",
+  "publishedAt": "2026-12-17",
+  "abstract": "Intervention-based measures assess chain-of-thought faithfulness by supplying a modified reasoning chain to a model and recording the answer change. The answer change is interpretable only where a teacher-forced replay of the model's unmodified chain reproduces its answer under free generation and the intervention changes what the chain implies. Neither assumption is usually tested. We introduce CRISP, a Controlled Reasoning Intervention with a Style-matched Perturbation. One generator writes a semantics-preserving control and a targeted semantic perturbation at approximately matched length..."
+}

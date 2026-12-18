@@ -1,0 +1,36 @@
+{
+  "type": "paper",
+  "slug": "2612-29384",
+  "name": "Self-Induced Livelock in LLM Agent Harnesses",
+  "summary": "A coding agent can read the right files yet never see them together. Its harness calls the language model and runs its tools. To shorten the conversation, the harness replaces older messages with a...",
+  "description": "A coding agent can read the right files yet never see them together. Its harness calls the language model and runs its tools. To shorten the conversation, the harness replaces older messages with a summary. This compaction can discard a file the model needs. Reading it again can trigger another compaction that discards a different file. We replaced the model with a script that reads missing files and acts as soon as they are present. We call a cycle that traps even this script a self-induced livelock. Our analysis shows when a summary's list of completed steps leaves too little space for th...",
+  "tags": [
+    "arxiv",
+    "cs.SE"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv abstract",
+      "href": "https://arxiv.org/abs/2612.29384v1"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-17",
+      "type": "paper",
+      "title": "Published on arXiv",
+      "description": "Listed in category cs.SE.",
+      "href": "https://arxiv.org/abs/2612.29384v1"
+    }
+  ],
+  "authors": [
+    "Xin Xu",
+    "Yuxiang Liu",
+    "Yang Liu",
+    "Jiayu Lu"
+  ],
+  "paperId": "2612.29384",
+  "category": "cs.SE",
+  "publishedAt": "2026-12-17",
+  "abstract": "A coding agent can read the right files yet never see them together. Its harness calls the language model and runs its tools. To shorten the conversation, the harness replaces older messages with a summary. This compaction can discard a file the model needs. Reading it again can trigger another compaction that discards a different file. We replaced the model with a script that reads missing files and acts as soon as they are present. We call a cycle that traps even this script a self-induced livelock. Our analysis shows when a summary's list of completed steps leaves too little space for th..."
+}

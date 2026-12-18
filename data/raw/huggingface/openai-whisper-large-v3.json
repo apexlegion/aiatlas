@@ -1,7 +1,7 @@
 {
   "source": "huggingface",
   "sourceId": "openai/whisper-large-v3",
-  "fetchedAt": "2026-12-17T08:17:31.267Z",
+  "fetchedAt": "2026-12-18T07:58:43.402Z",
   "data": {
     "_id": "654a84cadff2f49007ce6c37",
     "id": "openai/whisper-large-v3",
@@ -124,8 +124,8 @@
       "deploy:azure",
       "region:us"
     ],
-    "downloads": 3169822,
-    "likes": 6567,
+    "downloads": 3143725,
+    "likes": 6573,
     "modelId": "openai/whisper-large-v3",
     "author": "openai",
     "sha": "06f233fe06e710322aca913c1bc4249a0d71fce1",
@@ -407,7 +407,7 @@
       "victor/openai-whisper-large-v3",
       "yangzhang33/GreekMMLU-Leaderboard",
       "build-small-hackathon/afri_farm_ai",
-      "hugging-apps/ex-omni-talking-avatar",
+      "lemonade666/ex-omni-talking-avatar",
       "Metric-AI/ArmBench-ASR",
       "Dhshshd/Ninqggoai",
       "micknikolic/speech-to-text",
@@ -452,7 +452,8 @@
       "parameters": {
         "F16": 1543490560
       },
-      "total": 1543490560
+      "total": 1543490560,
+      "totalFileSize": 3087130976
     },
     "inference": "warm",
     "usedStorage": 31658039844,

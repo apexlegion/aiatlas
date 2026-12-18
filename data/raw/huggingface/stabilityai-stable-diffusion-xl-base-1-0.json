@@ -1,7 +1,7 @@
 {
   "source": "huggingface",
   "sourceId": "stabilityai/stable-diffusion-xl-base-1.0",
-  "fetchedAt": "2026-12-17T08:17:31.017Z",
+  "fetchedAt": "2026-12-18T07:58:43.157Z",
   "data": {
     "_id": "64bfcd5ff462a99a04fd1ec8",
     "id": "stabilityai/stable-diffusion-xl-base-1.0",
@@ -25,8 +25,8 @@
       "deploy:azure",
       "region:us"
     ],
-    "downloads": 4758020,
-    "likes": 8471,
+    "downloads": 4770765,
+    "likes": 8474,
     "modelId": "stabilityai/stable-diffusion-xl-base-1.0",
     "author": "stabilityai",
     "sha": "462165984030d82259a11f4367a4eed129e94a7b",
@@ -222,23 +222,22 @@
     "spaces": [
       "RioShiina/ImageGen",
       "fastgpu/vram-and-gpu-cost-calculator",
-      "InstantX/InstantID",
       "tencent/Hunyuan3D-2mv",
       "frogleo/Image-to-3D",
-      "VAST-AI/TripoSG",
+      "kandinskylab/Kandinsky-6.0-Pro-distill-5s",
       "multimodalart/lora-ease",
       "Nymbo/Serverless-ImgGen-Hub",
       "hysts/SDXL",
-      "frogleo/AI-Clothes-Changer",
       "haodongli/DVD",
       "tonyassi/IP-Adapter-Playground",
-      "kandinskylab/Kandinsky-6.0-Pro-distill-5s",
-      "Gertie2013/dalle-mini-reboot",
+      "Yupip111/UniGen",
       "StrangerInAStrangeLand/hunyuan3d-2mv",
-      "BoobyBoobs/Flux_Lustly_AI_Uncensored_NSFW_V1",
       "packyyy/ltx-uncensored-studio",
+      "BoobyBoobs/Flux_Lustly_AI_Uncensored_NSFW_V1",
+      "InstantX/InstantID",
       "yisol/IDM-VTON",
       "yanze/PuLID-FLUX",
+      "VAST-AI/TripoSG",
       "lllyasviel/Omost",
       "radames/Real-Time-Latent-Consistency-Model",
       "radames/Real-Time-Text-to-Image-SDXL-Lightning",
@@ -285,6 +284,7 @@
       "aiqtech/kofaceid",
       "ymzhang319/FoleyCrafter",
       "turboedit/turbo_edit",
+      "frogleo/AI-Clothes-Changer",
       "multimodalart/one-step-comparison",
       "xingpng/CSGO",
       "ginipick/time-machine",
@@ -326,7 +326,8 @@
       "parameters": {
         "F32": 2567463684
       },
-      "total": 2567463684
+      "total": 2567463684,
+      "totalFileSize": 10270077736
     },
     "inference": "warm",
     "usedStorage": 77597919230,

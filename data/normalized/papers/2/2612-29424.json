@@ -1,0 +1,55 @@
+{
+  "type": "paper",
+  "slug": "2612-29424",
+  "name": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
+  "summary": "Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks,...",
+  "description": "Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks, however, isolate visual subtasks, short-clip diffusion edits, or text-only proxies. We introduce FrontierCutBench, an end-to-end benchmark of 225 real-world tasks across 9 categories spanning everyday post-production on short-to-long audiovisual footage alongside frontier Code2Video and programmatic creation, with editable project delivery and an analyzable evaluation protocol. Tasks are organize...",
+  "tags": [
+    "arxiv",
+    "cs.AI"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv abstract",
+      "href": "https://arxiv.org/abs/2612.29424v1"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-17",
+      "type": "paper",
+      "title": "Published on arXiv",
+      "description": "Listed in category cs.AI.",
+      "href": "https://arxiv.org/abs/2612.29424v1"
+    }
+  ],
+  "authors": [
+    "Qingle Liu",
+    "Chunyu Liu",
+    "Wenyi Li",
+    "Deyao Hong",
+    "Yong Yan",
+    "Kaicheng Yang",
+    "Kaituo Feng",
+    "Mingju Gao",
+    "Zheng Jiang",
+    "Yizhe Chi",
+    "Youjie Zheng",
+    "Zhikai Wang",
+    "Jinxi Li",
+    "Cheng Qian",
+    "Shulin Tian",
+    "Bingxiang He",
+    "Xiangyang Wang",
+    "Lang Feng",
+    "Siqi Zhong",
+    "Qiran Liu",
+    "Calvin Xiao",
+    "Kaisen Yang",
+    "Huan-ang Gao"
+  ],
+  "paperId": "2612.29424",
+  "category": "cs.AI",
+  "publishedAt": "2026-12-17",
+  "abstract": "Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks, however, isolate visual subtasks, short-clip diffusion edits, or text-only proxies. We introduce FrontierCutBench, an end-to-end benchmark of 225 real-world tasks across 9 categories spanning everyday post-production on short-to-long audiovisual footage alongside frontier Code2Video and programmatic creation, with editable project delivery and an analyzable evaluation protocol. Tasks are organize..."
+}

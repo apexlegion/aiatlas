@@ -1,0 +1,39 @@
+{
+  "type": "paper",
+  "slug": "2612-29385",
+  "name": "Understanding Deep One-Class Classification: A Training-Dynamics Viewpoint",
+  "summary": "Deep one-class classification (DOCC) maps normal samples toward a fixed center, yet at test time it must distinguish unseen normal and anomalous inputs. How DOCC training shapes representations of...",
+  "description": "Deep one-class classification (DOCC) maps normal samples toward a fixed center, yet at test time it must distinguish unseen normal and anomalous inputs. How DOCC training shapes representations of inputs that never appear in the training objective remains poorly understood. We study the training dynamics of DOCC under gradient descent and derive a finite-time first-order description of the representation change of an unseen input. We show that its movement is determined by cumulative normal-sample updates transferred through gradient coupling, while the representations of normal training sa...",
+  "tags": [
+    "arxiv",
+    "cs.LG"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv abstract",
+      "href": "https://arxiv.org/abs/2612.29385v1"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-17",
+      "type": "paper",
+      "title": "Published on arXiv",
+      "description": "Listed in category cs.LG.",
+      "href": "https://arxiv.org/abs/2612.29385v1"
+    }
+  ],
+  "authors": [
+    "Puyu Wang",
+    "Marcio Monteiro",
+    "Dennis Wagner",
+    "Junyu Zhou",
+    "Boris Ndjia Njike",
+    "Sophie Fellenz",
+    "Marius Kloft"
+  ],
+  "paperId": "2612.29385",
+  "category": "cs.LG",
+  "publishedAt": "2026-12-17",
+  "abstract": "Deep one-class classification (DOCC) maps normal samples toward a fixed center, yet at test time it must distinguish unseen normal and anomalous inputs. How DOCC training shapes representations of inputs that never appear in the training objective remains poorly understood. We study the training dynamics of DOCC under gradient descent and derive a finite-time first-order description of the representation change of an unseen input. We show that its movement is determined by cumulative normal-sample updates transferred through gradient coupling, while the representations of normal training sa..."
+}

@@ -1,7 +1,7 @@
 {
   "source": "huggingface",
   "sourceId": "mistralai/Mistral-7B-v0.1",
-  "fetchedAt": "2026-12-17T08:17:30.768Z",
+  "fetchedAt": "2026-12-18T07:58:42.902Z",
   "data": {
     "_id": "650aedb6238a644cb93a52c3",
     "id": "mistralai/Mistral-7B-v0.1",
@@ -24,7 +24,7 @@
       "deploy:sagemaker",
       "region:us"
     ],
-    "downloads": 200527,
+    "downloads": 199871,
     "likes": 4155,
     "modelId": "mistralai/Mistral-7B-v0.1",
     "author": "mistralai",
@@ -229,7 +229,8 @@
       "parameters": {
         "BF16": 7241732096
       },
-      "total": 7241732096
+      "total": 7241732096,
+      "totalFileSize": 14483523165
     },
     "inference": "warm",
     "usedStorage": 44007786287,
