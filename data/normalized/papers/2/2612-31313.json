@@ -1,0 +1,40 @@
+{
+  "type": "paper",
+  "slug": "2612-31313",
+  "name": "DispatchEvolve: Autonomous Policy Evolution for Industrial Ride-Hailing Dispatch Engines with Multi-Objective Constraints",
+  "summary": "Ride-hailing dispatch engines must continually adapt to changing demand, supply, and driver behavior while protecting multiple coupled business objectives. Remaining gains are concentrated in speci...",
+  "description": "Ride-hailing dispatch engines must continually adapt to changing demand, supply, and driver behavior while protecting multiple coupled business objectives. Remaining gains are concentrated in specific operating scenarios, yet which scenarios and policies to modify are unknown, and locally promising edits often conflict when integrated. We formulate this task as constrained multiobjective dispatch engine evolution and propose DispatchEvolve. In each round, Trace-Grounded Local Policy Evolution discovers scenario-specific opportunities from decision traces and replay outcomes, filters them wi...",
+  "tags": [
+    "arxiv",
+    "cs.AI"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv abstract",
+      "href": "https://arxiv.org/abs/2612.31313v1"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-18",
+      "type": "paper",
+      "title": "Published on arXiv",
+      "description": "Listed in category cs.AI.",
+      "href": "https://arxiv.org/abs/2612.31313v1"
+    }
+  ],
+  "authors": [
+    "Zirui Yuan",
+    "Tongfei Lyu",
+    "Kai Wan",
+    "Xu Liu",
+    "Zhui Sun",
+    "Zihao Lu",
+    "Li Ma",
+    "Hao Liu"
+  ],
+  "paperId": "2612.31313",
+  "category": "cs.AI",
+  "publishedAt": "2026-12-18",
+  "abstract": "Ride-hailing dispatch engines must continually adapt to changing demand, supply, and driver behavior while protecting multiple coupled business objectives. Remaining gains are concentrated in specific operating scenarios, yet which scenarios and policies to modify are unknown, and locally promising edits often conflict when integrated. We formulate this task as constrained multiobjective dispatch engine evolution and propose DispatchEvolve. In each round, Trace-Grounded Local Policy Evolution discovers scenario-specific opportunities from decision traces and replay outcomes, filters them wi..."
+}

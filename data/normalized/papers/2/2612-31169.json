@@ -1,0 +1,35 @@
+{
+  "type": "paper",
+  "slug": "2612-31169",
+  "name": "Thaw: A Continuous-Time World for Cooperative AI Research",
+  "summary": "While a language model on a team is reasoning, its teammates keep acting and the world keeps changing. Existing environments either pause the world while an agent thinks or are built for trained po...",
+  "description": "While a language model on a team is reasoning, its teammates keep acting and the world keeps changing. Existing environments either pause the world while an agent thinks or are built for trained policies acting at a fixed rate, so the cost of deliberation and the demands of cooperation are rarely studied together, and seldom with humans on the same team. We introduce Thaw, an open, deterministic, continuous-time world in which a team of scientists keeps a remote outpost supplied. A scenario file sets the world, and a clock mode sets how much time passes while each agent decides. Task modifi...",
+  "tags": [
+    "arxiv",
+    "cs.AI"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv abstract",
+      "href": "https://arxiv.org/abs/2612.31169v1"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-18",
+      "type": "paper",
+      "title": "Published on arXiv",
+      "description": "Listed in category cs.AI.",
+      "href": "https://arxiv.org/abs/2612.31169v1"
+    }
+  ],
+  "authors": [
+    "Jeffrey Kent",
+    "Robert Ronan",
+    "Gerasimos Lampouras"
+  ],
+  "paperId": "2612.31169",
+  "category": "cs.AI",
+  "publishedAt": "2026-12-18",
+  "abstract": "While a language model on a team is reasoning, its teammates keep acting and the world keeps changing. Existing environments either pause the world while an agent thinks or are built for trained policies acting at a fixed rate, so the cost of deliberation and the demands of cooperation are rarely studied together, and seldom with humans on the same team. We introduce Thaw, an open, deterministic, continuous-time world in which a team of scientists keeps a remote outpost supplied. A scenario file sets the world, and a clock mode sets how much time passes while each agent decides. Task modifi..."
+}

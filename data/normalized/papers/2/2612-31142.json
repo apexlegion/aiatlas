@@ -1,0 +1,38 @@
+{
+  "type": "paper",
+  "slug": "2612-31142",
+  "name": "Evidence-Guided Scientific Agents for Molecular Photophysics",
+  "summary": "LLM agents are increasingly used to explain molecular behavior, but they are typically judged on whether their predictions match reference answers, not on whether their evidence supports them. We s...",
+  "description": "LLM agents are increasingly used to explain molecular behavior, but they are typically judged on whether their predictions match reference answers, not on whether their evidence supports them. We study this gap in molecular photophysics, where multiple mechanisms often coexist and a structural motif can make a mechanism plausible without establishing it. We introduce PhotoMechBench, 120 human-verified cases in which a system receives only a SMILES string, ranks three of 11 mechanism families, and justifies each with evidence. Mechanism recovery is scored against source-reported annotations,...",
+  "tags": [
+    "arxiv",
+    "cs.AI"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv abstract",
+      "href": "https://arxiv.org/abs/2612.31142v1"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-18",
+      "type": "paper",
+      "title": "Published on arXiv",
+      "description": "Listed in category cs.AI.",
+      "href": "https://arxiv.org/abs/2612.31142v1"
+    }
+  ],
+  "authors": [
+    "Kuo-cheng Wu",
+    "Zexin Wei",
+    "Zijie Qiu",
+    "Tan Lee",
+    "Shuquan Ye",
+    "Zhihui Wang"
+  ],
+  "paperId": "2612.31142",
+  "category": "cs.AI",
+  "publishedAt": "2026-12-18",
+  "abstract": "LLM agents are increasingly used to explain molecular behavior, but they are typically judged on whether their predictions match reference answers, not on whether their evidence supports them. We study this gap in molecular photophysics, where multiple mechanisms often coexist and a structural motif can make a mechanism plausible without establishing it. We introduce PhotoMechBench, 120 human-verified cases in which a system receives only a SMILES string, ranks three of 11 mechanism families, and justifies each with evidence. Mechanism recovery is scored against source-reported annotations,..."
+}
