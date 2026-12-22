@@ -1,0 +1,40 @@
+{
+  "type": "paper",
+  "slug": "2612-35248",
+  "name": "EVERA: Data-Free Self-Evolution of Unified Multimodal Models through Verifiable Experience",
+  "summary": "Unified multimodal models can learn from tasks, images, and solutions they generate themselves. Many self-evolution methods select these examples using uncertainty or response agreement. A central...",
+  "description": "Unified multimodal models can learn from tasks, images, and solutions they generate themselves. Many self-evolution methods select these examples using uncertainty or response agreement. A central question is whether training on the selected examples improves performance on independent problems. We introduce EVERA, a data-free self-evolution framework driven by externally verified experience. Starting from a single frozen backbone, EVERA coordinates four roles across three adapters -- a Proposer, a visual Generator, a generative Solver, and a JEV Decision Solver that ranks a finite set of c...",
+  "tags": [
+    "arxiv",
+    "cs.AI"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv abstract",
+      "href": "https://arxiv.org/abs/2612.35248v1"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-21",
+      "type": "paper",
+      "title": "Published on arXiv",
+      "description": "Listed in category cs.AI.",
+      "href": "https://arxiv.org/abs/2612.35248v1"
+    }
+  ],
+  "authors": [
+    "Junming Liu",
+    "Wentao Wang",
+    "Tianyi Tan",
+    "Binghang Lu",
+    "Yirong Chen",
+    "Changhong Mou",
+    "Ding Wang",
+    "Guang Lin"
+  ],
+  "paperId": "2612.35248",
+  "category": "cs.AI",
+  "publishedAt": "2026-12-21",
+  "abstract": "Unified multimodal models can learn from tasks, images, and solutions they generate themselves. Many self-evolution methods select these examples using uncertainty or response agreement. A central question is whether training on the selected examples improves performance on independent problems. We introduce EVERA, a data-free self-evolution framework driven by externally verified experience. Starting from a single frozen backbone, EVERA coordinates four roles across three adapters -- a Proposer, a visual Generator, a generative Solver, and a JEV Decision Solver that ranks a finite set of c..."
+}

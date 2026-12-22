@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T08:42:22.385Z",
+  "generatedAt": "2026-12-22T08:42:11.727Z",
   "entries": {
     "automatic1111-stable-diffusion-webui": {
       "slug": "automatic1111-stable-diffusion-webui",
@@ -176,224 +176,312 @@
         "python"
       ]
     },
-    "2612-31117": {
-      "slug": "2612-31117",
-      "typedId": "paper/2612-31117",
-      "name": "Hardware-Aware Language Model Quantization for a Many-Core AI Inference Accelerator",
+    "2612-35217": {
+      "slug": "2612-35217",
+      "typedId": "paper/2612-35217",
+      "name": "Embodied Agents of Chaos: Characterizing Interaction Vulnerabilities in Foundation-Model-Driven Robots through Situated Red Teaming",
       "type": "paper",
-      "summary": "Edge accelerators for ML/AI workloads are designed around trade-offs between peak performance, memory capacity and bandwidth, power, and cost, with vendor economics driven by volume rather than per...",
+      "summary": "Multimodal foundation models enable open-ended human-robot interaction, yet their sensitivity to conversational, perceptual, and environmental cues can expose interaction vulnerabilities with physi...",
+      "tags": [
+        "arxiv",
+        "cs.RO"
+      ]
+    },
+    "2612-35219": {
+      "slug": "2612-35219",
+      "typedId": "paper/2612-35219",
+      "name": "Testing the Test Oracles of Enterprise Agents: An Execution-Grounded Audit of EnterpriseOps-Gym",
+      "type": "paper",
+      "summary": "Do the SQL checks in EnterpriseOps-Gym capture what enterprise users ask agents to do, and how do errors in those checks affect reported scores? We investigate all 649 public tasks through mechanic...",
       "tags": [
         "arxiv",
         "cs.AI"
       ]
     },
-    "2612-31123": {
-      "slug": "2612-31123",
-      "typedId": "paper/2612-31123",
-      "name": "A scalable architecture for learning economic world models",
+    "2612-35224": {
+      "slug": "2612-35224",
+      "typedId": "paper/2612-35224",
+      "name": "Monitoring Reward Hacking in Preference Training and Coding RL",
       "type": "paper",
-      "summary": "The economy is an evolving self-organized complex adaptive system for which improvements in prediction and control would enable better public policy, business, and financial decisions. Despite this...",
+      "summary": "We study whether language-model monitors can distinguish policies trained with misaligned rewards from controls in two settings. In preference training, we reward longer answers, positive sentiment...",
       "tags": [
         "arxiv",
         "cs.AI"
       ]
     },
-    "2612-31127": {
-      "slug": "2612-31127",
-      "typedId": "paper/2612-31127",
-      "name": "CulturalSynth: Bridging the WEIRD Gap for More Equitable Cross-Cultural Opinion Predictions",
+    "2612-35234": {
+      "slug": "2612-35234",
+      "typedId": "paper/2612-35234",
+      "name": "Keep Moving, Robot",
       "type": "paper",
-      "summary": "As large language models become global infrastructure, predicting balanced cross-cultural human opinion distributions is critical for equitable social simulation. However, current LLMs underperform...",
+      "summary": "Vision-language models (VLMs) have emerged as native robot-use agents (RUAs). Given camera views, robot states, and a language instruction, an RUA can directly generate one end-effector (EEF) comma...",
+      "tags": [
+        "arxiv",
+        "cs.RO"
+      ]
+    },
+    "2612-35246": {
+      "slug": "2612-35246",
+      "typedId": "paper/2612-35246",
+      "name": "NetPilot: A Tool-Augmented LLM Agent for Gate-Level Netlist Analysis and Transformation",
+      "type": "paper",
+      "summary": "Large language models (LLMs) have demonstrated considerable potential in automating complex engineering tasks through natural language interaction and tool-assisted reasoning. However, applying LLM...",
       "tags": [
         "arxiv",
         "cs.AI"
       ]
     },
-    "2612-31136": {
-      "slug": "2612-31136",
-      "typedId": "paper/2612-31136",
-      "name": "Designing JEPAs for Control: Spectral Geometry and Controllable Affine Dynamics",
+    "2612-35248": {
+      "slug": "2612-35248",
+      "typedId": "paper/2612-35248",
+      "name": "EVERA: Data-Free Self-Evolution of Unified Multimodal Models through Verifiable Experience",
       "type": "paper",
-      "summary": "Joint-embedding predictive world models learn visual representations and latent dynamics without reconstructing observations, offering a compact space for planning and optimal control. However, the...",
+      "summary": "Unified multimodal models can learn from tasks, images, and solutions they generate themselves. Many self-evolution methods select these examples using uncertainty or response agreement. A central...",
       "tags": [
         "arxiv",
         "cs.AI"
       ]
     },
-    "2612-31142": {
-      "slug": "2612-31142",
-      "typedId": "paper/2612-31142",
-      "name": "Evidence-Guided Scientific Agents for Molecular Photophysics",
+    "2612-35255": {
+      "slug": "2612-35255",
+      "typedId": "paper/2612-35255",
+      "name": "From Imagining Questions to Imagining Tools: Building Executable World Models for Simulation Question Answering",
       "type": "paper",
-      "summary": "LLM agents are increasingly used to explain molecular behavior, but they are typically judged on whether their predictions match reference answers, not on whether their evidence supports them. We s...",
+      "summary": "Simulation question answering (QA) tests which properties of a simulated outcome an agent can predict from partial observations. Which computations should an agent prepare if it can acquire only a...",
       "tags": [
         "arxiv",
         "cs.AI"
       ]
     },
-    "2612-31144": {
-      "slug": "2612-31144",
-      "typedId": "paper/2612-31144",
-      "name": "Certified Taps: Private White-Box Monitoring for Agentic Supply Chains",
+    "2612-35256": {
+      "slug": "2612-35256",
+      "typedId": "paper/2612-35256",
+      "name": "Evaluating Direct and Latent Fallback Predictors in Budget-Constrained, Anticipatory Tool-Based Simulation Question Answering",
       "type": "paper",
-      "summary": "Frontier machine learning (ML) labs today increasingly rely on white-box monitoring mechanisms for runtime safety interventions. Such mechanisms introspect into the internals of a model, allowing f...",
+      "summary": "Simulation question answering (QA) tests how accurately a method predicts future states, object interactions, and counterfactual outcomes. Specialized tools compute exact target dynamics. Yet allow...",
       "tags": [
         "arxiv",
-        "cs.CR"
+        "cs.AI"
       ]
     },
-    "2612-31152": {
-      "slug": "2612-31152",
-      "typedId": "paper/2612-31152",
-      "name": "Villanova-2B: European Open Multilingual and Multimodal Language Models",
+    "2612-35267": {
+      "slug": "2612-35267",
+      "typedId": "paper/2612-35267",
+      "name": "Getting It Right, Under Constraint: Evaluating and Improving LLM Creativity",
       "type": "paper",
-      "summary": "The rapid progress of large language models has been concentrated in English-centric, often closed systems, leaving many European languages underserved and limiting the transparency, sovereignty, a...",
+      "summary": "One psychological account defines creativity as constrained problem solving, shaped by five situational factors: pressure, pleasure, opportunity, prototypes (earlier works to imitate and transform)...",
       "tags": [
         "arxiv",
         "cs.CL"
       ]
     },
-    "2612-31168": {
-      "slug": "2612-31168",
-      "typedId": "paper/2612-31168",
-      "name": "AI Negotiators on eBay: Market Data versus General Intelligence",
+    "2612-35269": {
+      "slug": "2612-35269",
+      "typedId": "paper/2612-35269",
+      "name": "LoopSync: Kinematics-Aligned Retrieval and Zero-Leakage KV Attention for Persistent Video World Models",
       "type": "paper",
-      "summary": "We build AI negotiators for a real market, eBay's Best Offer platform, and measure them against the humans who trade there. Using millions of negotiations, we first fine-tune a language model to re...",
-      "tags": [
-        "arxiv",
-        "econ.GN"
-      ]
-    },
-    "2612-31169": {
-      "slug": "2612-31169",
-      "typedId": "paper/2612-31169",
-      "name": "Thaw: A Continuous-Time World for Cooperative AI Research",
-      "type": "paper",
-      "summary": "While a language model on a team is reasoning, its teammates keep acting and the world keeps changing. Existing environments either pause the world while an agent thinks or are built for trained po...",
+      "summary": "Interactive video world models generate long 3D scenes chunk by chunk from camera or keyboard inputs. However, when the camera turns away and returns, frozen models often forget the scene or snap a...",
       "tags": [
         "arxiv",
         "cs.AI"
       ]
     },
-    "2612-31172": {
-      "slug": "2612-31172",
-      "typedId": "paper/2612-31172",
-      "name": "Decision Certificates Without a Shared Snapshot: Budgeted Evidence Planning for Tool-Using Agents",
+    "2612-35284": {
+      "slug": "2612-35284",
+      "typedId": "paper/2612-35284",
+      "name": "Autonomous Agentic Learning of Manipulation Skills from a Single Teleoperation Demonstration",
       "type": "paper",
-      "summary": "Tool-using agents often face a decision after reading independent systems at different times. When those systems expose only aggregates, the agent must decide which additional counts to request and...",
+      "summary": "Agentic manipulation policies (AMP), in which a frontier model stays in the control loop and commands the robot through code and tools, have recently achieved strong results, and with a persistent...",
+      "tags": [
+        "arxiv",
+        "cs.RO"
+      ]
+    },
+    "2612-35294": {
+      "slug": "2612-35294",
+      "typedId": "paper/2612-35294",
+      "name": "Many Model Thinkers: Evaluating LLM Decision-Making using Multiple Points of View",
+      "type": "paper",
+      "summary": "Complex decision-making requires weighing trade-offs from multiple perspectives. While recent Large Language Models (LLMs) have shown impressive reasoning capabilities, it remains unclear whether t...",
       "tags": [
         "arxiv",
         "cs.AI"
       ]
     },
-    "2612-31191": {
-      "slug": "2612-31191",
-      "typedId": "paper/2612-31191",
-      "name": "Paper2ALE: Synthesizing Verifiable Long-Horizon Agents' Last Exam-Style Tasks from Research Papers",
+    "2612-35297": {
+      "slug": "2612-35297",
+      "typedId": "paper/2612-35297",
+      "name": "CloudOpsBench: Evaluating AI Agents on Real-World Cloud Operations Tasks",
       "type": "paper",
-      "summary": "Agents' Last Exam (ALE) evaluates AI agents on realistic, expert-level workflows with verifiable outcomes, but its reliance on experts for task construction limits scalability. We propose Paper2ALE...",
+      "summary": "AI agents excel at programming tasks, but whether they can perform DevOps engineering, a coding-adjacent task, remains unclear. We present CloudOpsBench, a benchmark of 45 cloud operations tasks ra...",
       "tags": [
         "arxiv",
         "cs.AI"
       ]
     },
-    "2612-31206": {
-      "slug": "2612-31206",
-      "typedId": "paper/2612-31206",
-      "name": "LLM as a Privacy Agent: Investigating Interdependent Privacy Decisions",
+    "2612-35304": {
+      "slug": "2612-35304",
+      "typedId": "paper/2612-35304",
+      "name": "Do World Models Simulate Time Internally?",
       "type": "paper",
-      "summary": "Large language models (LLMs) are increasingly being considered to be used as privacy agents, making data-sharing decisions on behalf of their owners. However, in many cases, data subjects may inclu...",
-      "tags": [
-        "arxiv",
-        "cs.CR"
-      ]
-    },
-    "2612-31237": {
-      "slug": "2612-31237",
-      "typedId": "paper/2612-31237",
-      "name": "Discovery of Adversarial Endgame Chess Positions",
-      "type": "paper",
-      "summary": "Modern chess engines are widely treated as ground-truth oracles, yet in specific adversarial positions they choose moves that change the game-theoretic outcome. Because the state space is vast and...",
+      "summary": "A world model can predict the outcome of an entire plan in one call. Does it simulate the plan step by step? In transformers trained to predict the final orientation of a rotating object, we find e...",
       "tags": [
         "arxiv",
         "cs.AI"
       ]
     },
-    "2612-31262": {
-      "slug": "2612-31262",
-      "typedId": "paper/2612-31262",
-      "name": "PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?",
+    "2612-35309": {
+      "slug": "2612-35309",
+      "typedId": "paper/2612-35309",
+      "name": "Classifying Dark Ships in Sentinel-1 Imagery: How Much Does the Image Add Beyond Length, and Does It Hold in New Waters?",
       "type": "paper",
-      "summary": "While autonomous agents increasingly master software code and symbolic reasoning, synthesizing physical hardware remains an uncrossed chasm. Real-world printed circuit boards (PCBs) require agents...",
+      "summary": "Ships that switch off their AIS transponder (\"dark\" ships) can only be typed from the image. We ask how much a Sentinel-1 image adds to the one cue that can be measured from it with no AIS at all:...",
       "tags": [
         "arxiv",
         "cs.AI"
       ]
     },
-    "2612-31265": {
-      "slug": "2612-31265",
-      "typedId": "paper/2612-31265",
-      "name": "Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?",
+    "2612-35310": {
+      "slug": "2612-35310",
+      "typedId": "paper/2612-35310",
+      "name": "Instance Reweighting for Adversarial Training Helps Only Against the Training Attack",
       "type": "paper",
-      "summary": "Agent swarms promise to scale inference-time compute through parallel exploration, mutual verification, and cumulative collaboration. Yet it remains unclear when swarms outperform individual agents...",
-      "tags": [
-        "arxiv",
-        "cs.AI"
-      ]
-    },
-    "2612-31275": {
-      "slug": "2612-31275",
-      "typedId": "paper/2612-31275",
-      "name": "QuotaAccept: Exact and Optimal Sequential Verification for Multi-Candidate Speculative Decoding",
-      "type": "paper",
-      "summary": "Autoregressive decoding generates one token at a time, limiting the speed of language model inference. In speculative decoding, a smaller model drafts tokens, and the target model verifies them in...",
-      "tags": [
-        "arxiv",
-        "cs.AI"
-      ]
-    },
-    "2612-31309": {
-      "slug": "2612-31309",
-      "typedId": "paper/2612-31309",
-      "name": "Can Misalignment Spiral out of Control in AI Agent Teams?",
-      "type": "paper",
-      "summary": "Modern systems routinely use teams of AI agents to solve complex tasks. However, recent work including the Hugging Face incident [GCW26] highlights how agents in these teams can learn potentially h...",
-      "tags": [
-        "arxiv",
-        "cs.AI"
-      ]
-    },
-    "2612-31313": {
-      "slug": "2612-31313",
-      "typedId": "paper/2612-31313",
-      "name": "DispatchEvolve: Autonomous Policy Evolution for Industrial Ride-Hailing Dispatch Engines with Multi-Objective Constraints",
-      "type": "paper",
-      "summary": "Ride-hailing dispatch engines must continually adapt to changing demand, supply, and driver behavior while protecting multiple coupled business objectives. Remaining gains are concentrated in speci...",
-      "tags": [
-        "arxiv",
-        "cs.AI"
-      ]
-    },
-    "2612-31328": {
-      "slug": "2612-31328",
-      "typedId": "paper/2612-31328",
-      "name": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions",
-      "type": "paper",
-      "summary": "Online reinforcement learning (RL) has driven progress in large language model (LLM) agents, but building and running RL environments that faithfully simulate real-world workflows has become a bott...",
+      "summary": "Adversarial training is one of the most effective defenses against adversarial examples, but it is computationally expensive due to the repeated generation of adversarial samples. In practice, effi...",
       "tags": [
         "arxiv",
         "cs.LG"
       ]
     },
-    "2612-31345": {
-      "slug": "2612-31345",
-      "typedId": "paper/2612-31345",
-      "name": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
+    "2612-35320": {
+      "slug": "2612-35320",
+      "typedId": "paper/2612-35320",
+      "name": "Fusion.BiTab: Scalable Integration of Bi-dimensional Tables",
       "type": "paper",
-      "summary": "While proprietary vision-language models (VLMs) have demonstrated remarkable performance in robot manipulation, the recipe for training a corresponding open-source robot-use agent remains an open q...",
+      "summary": "Data Fusion, a fundamental challenge in Data Management, aims to reconcile heterogeneous information representations across data sources to enable unified access to both schema-level and instance-l...",
       "tags": [
         "arxiv",
-        "cs.RO"
+        "cs.AI"
+      ]
+    },
+    "2612-35324": {
+      "slug": "2612-35324",
+      "typedId": "paper/2612-35324",
+      "name": "When Does the Prediction Goal Change the Next Intervention?",
+      "type": "paper",
+      "summary": "When does an experimenter need to clarify which outputs matter? For Gaussian responses on a known causal graph, we give a finite test for whether one intervention maximizes predictive information a...",
+      "tags": [
+        "arxiv",
+        "cs.AI"
+      ]
+    },
+    "2612-35332": {
+      "slug": "2612-35332",
+      "typedId": "paper/2612-35332",
+      "name": "Language-Reasoning JEPA: A Latent World Model for Planning over Language",
+      "type": "paper",
+      "summary": "Language models solve reasoning problems by generating one step after another, each according to its likelihood, without an explicit prediction of what a step would lead to before it is taken. In v...",
+      "tags": [
+        "arxiv",
+        "cs.LG"
+      ]
+    },
+    "2612-35337": {
+      "slug": "2612-35337",
+      "typedId": "paper/2612-35337",
+      "name": "Verification Loops in Agentic Workflows: When They Help, When They Hurt, and Where to Place Them",
+      "type": "paper",
+      "summary": "Verifier-gated loops can repair errors or damage correct work in agentic workflows. We establish conditions under which locally non-harmful loops jointly preserve final accuracy relative to one-pas...",
+      "tags": [
+        "arxiv",
+        "cs.AI"
+      ]
+    },
+    "google-ai-blog-https-blog-google-innovation-and-ai-technology-ai-google-ai-tips-2026": {
+      "slug": "google-ai-blog-https-blog-google-innovation-and-ai-technology-ai-google-ai-tips-2026",
+      "typedId": "news/google-ai-blog-https-blog-google-innovation-and-ai-technology-ai-google-ai-tips-2026",
+      "name": "70 of our most helpful tips and prompts of 2026",
+      "type": "news",
+      "summary": "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/tips-2026-social-share-helpful-.max-600x600.format-webp.webp\"&gt;Here are 70 of Google's most helpful AI tips and prompt...",
+      "tags": [
+        "news",
+        "google-ai-blog"
+      ]
+    },
+    "huggingface-blog-https-huggingface-co-blog-liquidai-lfm3-dflash2": {
+      "slug": "huggingface-blog-https-huggingface-co-blog-liquidai-lfm3-dflash2",
+      "typedId": "news/huggingface-blog-https-huggingface-co-blog-liquidai-lfm3-dflash2",
+      "name": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "type": "news",
+      "summary": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "tags": [
+        "news",
+        "huggingface-blog"
+      ]
+    },
+    "huggingface-blog-https-huggingface-co-blog-nvidia-from-prompt-to-action-agentic-control-of-microduck": {
+      "slug": "huggingface-blog-https-huggingface-co-blog-nvidia-from-prompt-to-action-agentic-control-of-microduck",
+      "typedId": "news/huggingface-blog-https-huggingface-co-blog-nvidia-from-prompt-to-action-agentic-control-of-microduck",
+      "name": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "type": "news",
+      "summary": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "tags": [
+        "news",
+        "huggingface-blog"
+      ]
+    },
+    "openai-blog-https-openai-com-business-customer-stories-hebbia-gpt-6-3-astra": {
+      "slug": "openai-blog-https-openai-com-business-customer-stories-hebbia-gpt-6-3-astra",
+      "typedId": "news/openai-blog-https-openai-com-business-customer-stories-hebbia-gpt-6-3-astra",
+      "name": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "type": "news",
+      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "tags": [
+        "news",
+        "openai-blog"
+      ]
+    },
+    "openai-blog-https-openai-com-index-gpt-ada-physics": {
+      "slug": "openai-blog-https-openai-com-index-gpt-ada-physics",
+      "typedId": "news/openai-blog-https-openai-com-index-gpt-ada-physics",
+      "name": "GPT-Ada helps physicists make progress on decades-old problems",
+      "type": "news",
+      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "tags": [
+        "news",
+        "openai-blog"
+      ]
+    },
+    "openai-blog-https-openai-com-index-introducing-gpt-6-2-cyber": {
+      "slug": "openai-blog-https-openai-com-index-introducing-gpt-6-2-cyber",
+      "typedId": "news/openai-blog-https-openai-com-index-introducing-gpt-6-2-cyber",
+      "name": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "type": "news",
+      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "tags": [
+        "news",
+        "openai-blog"
+      ]
+    },
+    "openai-blog-https-openai-com-index-next-generation-game-development": {
+      "slug": "openai-blog-https-openai-com-index-next-generation-game-development",
+      "typedId": "news/openai-blog-https-openai-com-index-next-generation-game-development",
+      "name": "The next generation of game development",
+      "type": "news",
+      "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "tags": [
+        "news",
+        "openai-blog"
+      ]
+    },
+    "openai-blog-https-openai-com-index-voyager": {
+      "slug": "openai-blog-https-openai-com-index-voyager",
+      "typedId": "news/openai-blog-https-openai-com-index-voyager",
+      "name": "Introducing OpenAI Voyager",
+      "type": "news",
+      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "tags": [
+        "news",
+        "openai-blog"
       ]
     },
     "google-ai-blog-https-blog-google-innovation-and-ai-technology-ai-2026-google-year-in-review": {
@@ -405,17 +493,6 @@
       "tags": [
         "news",
         "google-ai-blog"
-      ]
-    },
-    "huggingface-blog-https-huggingface-co-blog-nvidia-nemotron-transcribe-arabic-prompts": {
-      "slug": "huggingface-blog-https-huggingface-co-blog-nvidia-nemotron-transcribe-arabic-prompts",
-      "typedId": "news/huggingface-blog-https-huggingface-co-blog-nvidia-nemotron-transcribe-arabic-prompts",
-      "name": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "type": "news",
-      "summary": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "tags": [
-        "news",
-        "huggingface-blog"
       ]
     },
     "huggingface-blog-https-huggingface-co-blog-qwen4-harness-adapters": {
@@ -1045,6 +1122,17 @@
         "mit-news-ai"
       ]
     },
+    "openai-blog-https-openai-com-business-learn-firmware-vulnerability-research-with-codex": {
+      "slug": "openai-blog-https-openai-com-business-learn-firmware-vulnerability-research-with-codex",
+      "typedId": "news/openai-blog-https-openai-com-business-learn-firmware-vulnerability-research-with-codex",
+      "name": "Firmware Vulnerability Research With Codex",
+      "type": "news",
+      "summary": "Learn how security teams use Codex to inspect firmware binaries, trace reachable attack paths, and validate findings on devices they’re authorized to test.",
+      "tags": [
+        "news",
+        "openai-blog"
+      ]
+    },
     "openai-blog-https-openai-com-index-honoring-human-rights-defenders": {
       "slug": "openai-blog-https-openai-com-index-honoring-human-rights-defenders",
       "typedId": "news/openai-blog-https-openai-com-index-honoring-human-rights-defenders",
@@ -1384,17 +1472,6 @@
       "tags": [
         "news",
         "openai-blog"
-      ]
-    },
-    "google-ai-blog-https-blog-google-innovation-and-ai-technology-ai-google-ai-updates-november-2026": {
-      "slug": "google-ai-blog-https-blog-google-innovation-and-ai-technology-ai-google-ai-updates-november-2026",
-      "typedId": "news/google-ai-blog-https-blog-google-innovation-and-ai-technology-ai-google-ai-updates-november-2026",
-      "name": "The latest AI news we announced in November 2026",
-      "type": "news",
-      "summary": "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp\"&gt;Here are Google’s latest AI updates from November 2026",
-      "tags": [
-        "news",
-        "google-ai-blog"
       ]
     },
     "google-ai-blog-https-blog-google-innovation-and-ai-technology-developers-tools-gemini-api-mid-conversation-updates": {
@@ -1865,17 +1942,6 @@
       "name": "OpenAI and Cisco introduce Shirudo",
       "type": "news",
       "summary": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.",
-      "tags": [
-        "news",
-        "openai-blog"
-      ]
-    },
-    "openai-blog-https-openai-com-index-perplexity-and-intelligence": {
-      "slug": "openai-blog-https-openai-com-index-perplexity-and-intelligence",
-      "typedId": "news/openai-blog-https-openai-com-index-perplexity-and-intelligence",
-      "name": "Perplexity and Intelligence",
-      "type": "news",
-      "summary": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.",
       "tags": [
         "news",
         "openai-blog"

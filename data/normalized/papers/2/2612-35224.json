@@ -1,0 +1,36 @@
+{
+  "type": "paper",
+  "slug": "2612-35224",
+  "name": "Monitoring Reward Hacking in Preference Training and Coding RL",
+  "summary": "We study whether language-model monitors can distinguish policies trained with misaligned rewards from controls in two settings. In preference training, we reward longer answers, positive sentiment...",
+  "description": "We study whether language-model monitors can distinguish policies trained with misaligned rewards from controls in two settings. In preference training, we reward longer answers, positive sentiment, or agreement with incorrect user corrections. A generic judge often flags both bonus-trained and base-model responses, and larger batches and emitted reasoning yield inconsistent gains. Base-model references help rank the length- and sentiment-trained policies, and behavior-specific rubrics reach 90% standalone balanced accuracy for both bonuses on Llama with eight responses per batch. Both appr...",
+  "tags": [
+    "arxiv",
+    "cs.AI"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv abstract",
+      "href": "https://arxiv.org/abs/2612.35224v1"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-21",
+      "type": "paper",
+      "title": "Published on arXiv",
+      "description": "Listed in category cs.AI.",
+      "href": "https://arxiv.org/abs/2612.35224v1"
+    }
+  ],
+  "authors": [
+    "Eric Ye",
+    "Tom Yan",
+    "Yining Zhao",
+    "Natasha Jaques"
+  ],
+  "paperId": "2612.35224",
+  "category": "cs.AI",
+  "publishedAt": "2026-12-21",
+  "abstract": "We study whether language-model monitors can distinguish policies trained with misaligned rewards from controls in two settings. In preference training, we reward longer answers, positive sentiment, or agreement with incorrect user corrections. A generic judge often flags both bonus-trained and base-model responses, and larger batches and emitted reasoning yield inconsistent gains. Base-model references help rank the length- and sentiment-trained policies, and behavior-specific rubrics reach 90% standalone balanced accuracy for both bonuses on Llama with eight responses per batch. Both appr..."
+}
