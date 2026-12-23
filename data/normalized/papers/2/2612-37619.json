@@ -1,0 +1,38 @@
+{
+  "type": "paper",
+  "slug": "2612-37619",
+  "name": "RAP: Resolution-Aware World-Model Planning via Error-Guided Early Stopping",
+  "summary": "World-model planners choose a robot's actions by refining candidate action sequences over a fixed number of search rounds, and each round evaluates every candidate with the world model. However, ad...",
+  "description": "World-model planners choose a robot's actions by refining candidate action sequences over a fixed number of search rounds, and each round evaluates every candidate with the world model. However, additional rounds can keep lowering the predicted goal cost while the executed plan gets worse. Choosing the number of rounds for a new task is difficult, because tuning it requires success labels or scene resets, and stopping rules that monitor the predicted cost keep searching as long as that cost falls. Through theoretical analysis and controlled error injections, we show that prediction errors t...",
+  "tags": [
+    "arxiv",
+    "cs.RO"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv abstract",
+      "href": "https://arxiv.org/abs/2612.37619v1"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-22",
+      "type": "paper",
+      "title": "Published on arXiv",
+      "description": "Listed in category cs.RO.",
+      "href": "https://arxiv.org/abs/2612.37619v1"
+    }
+  ],
+  "authors": [
+    "Bo Yan",
+    "Qianhong Zhao",
+    "Peng Wang",
+    "Chen Chen",
+    "Huiyuan Chen",
+    "Song Wang"
+  ],
+  "paperId": "2612.37619",
+  "category": "cs.RO",
+  "publishedAt": "2026-12-22",
+  "abstract": "World-model planners choose a robot's actions by refining candidate action sequences over a fixed number of search rounds, and each round evaluates every candidate with the world model. However, additional rounds can keep lowering the predicted goal cost while the executed plan gets worse. Choosing the number of rounds for a new task is difficult, because tuning it requires success labels or scene resets, and stopping rules that monitor the predicted cost keep searching as long as that cost falls. Through theoretical analysis and controlled error injections, we show that prediction errors t..."
+}

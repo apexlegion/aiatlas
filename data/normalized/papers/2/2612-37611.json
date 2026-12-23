@@ -1,0 +1,58 @@
+{
+  "type": "paper",
+  "slug": "2612-37611",
+  "name": "DeepSWE-Pro: Can Coding Agents Complete Long-Horizon Tasks with Interdependent Requirements?",
+  "summary": "We introduce DeepSWE-Pro, a long-horizon software engineering benchmark that extends DeepSWE with more demanding repository-level tasks centered on interdependent requirements. It comprises 227 ori...",
+  "description": "We introduce DeepSWE-Pro, a long-horizon software engineering benchmark that extends DeepSWE with more demanding repository-level tasks centered on interdependent requirements. It comprises 227 original tasks across 94 repositories and 22 programming languages. We study how coding agents' ability to satisfy these requirements varies with engineering demands and task structure, and which requirements remain unmet even when agents pass most functional checks. Our iterative pipeline combines automated generation, human review, and execution-based validation. Each task includes an original spec...",
+  "tags": [
+    "arxiv",
+    "cs.SE"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv abstract",
+      "href": "https://arxiv.org/abs/2612.37611v1"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-22",
+      "type": "paper",
+      "title": "Published on arXiv",
+      "description": "Listed in category cs.SE.",
+      "href": "https://arxiv.org/abs/2612.37611v1"
+    }
+  ],
+  "authors": [
+    "Yuanyi Wang",
+    "Xuhuan Li",
+    "Pengkai Wang",
+    "Yifan Yang",
+    "Botao Yang",
+    "Xijun Xiang",
+    "Congkai Xie",
+    "Fangwei Zuo",
+    "Guanghao Zhu",
+    "Jingwei Shi",
+    "Jingyi Li",
+    "Pengxiang Li",
+    "Qi Zhou",
+    "Songmiao Wang",
+    "Su Lu",
+    "Yanggan Gu",
+    "Yuhang Liu",
+    "Yuyang Cheng",
+    "Zeyu Liu",
+    "Zhen Hu",
+    "Zhen Li",
+    "Zheng Liu",
+    "Zhenquan Yao",
+    "Zhitian Hou",
+    "Jianmin Wu",
+    "Hongxia Yang†"
+  ],
+  "paperId": "2612.37611",
+  "category": "cs.SE",
+  "publishedAt": "2026-12-22",
+  "abstract": "We introduce DeepSWE-Pro, a long-horizon software engineering benchmark that extends DeepSWE with more demanding repository-level tasks centered on interdependent requirements. It comprises 227 original tasks across 94 repositories and 22 programming languages. We study how coding agents' ability to satisfy these requirements varies with engineering demands and task structure, and which requirements remain unmet even when agents pass most functional checks. Our iterative pipeline combines automated generation, human review, and execution-based validation. Each task includes an original spec..."
+}
