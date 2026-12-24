@@ -1,0 +1,58 @@
+{
+  "type": "paper",
+  "slug": "2612-39702",
+  "name": "ResearchTree: Measuring the Research Horizon of Language Models",
+  "summary": "How capable are language models at research? We measure how much of existing human research a model can reconstruct on its own, from a single step up to a whole paper. We introduce ResearchTree, wh...",
+  "description": "How capable are language models at research? We measure how much of existing human research a model can reconstruct on its own, from a single step up to a whole paper. We introduce ResearchTree, which turns a research paper into a tree of self-contained problems, from its main result down to atomic steps with solutions taken from the paper. The model under test answers every problem independently, and a judge scores each answer against the paper's derivation beneath it. Two measurements follow. The research horizon is the problem size, in atomic steps, at which a model's expected score fall...",
+  "tags": [
+    "arxiv",
+    "cs.AI"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv abstract",
+      "href": "https://arxiv.org/abs/2612.39702v1"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-23",
+      "type": "paper",
+      "title": "Published on arXiv",
+      "description": "Listed in category cs.AI.",
+      "href": "https://arxiv.org/abs/2612.39702v1"
+    }
+  ],
+  "authors": [
+    "Zechen Zhang",
+    "Yikun Ding",
+    "Junkai Wang",
+    "Junyuan Hong",
+    "Jingjia Peng",
+    "Takuma Akimoto",
+    "Fien Apers",
+    "Sk Ruhul Azgor",
+    "Andrea Crisanti",
+    "Emine Ertugrul",
+    "Zhen-Mu Hong",
+    "Tomoi Koide",
+    "Matthias Lanzinger",
+    "Yao Li",
+    "Juan Miguel Nieto García",
+    "Matteo Paoluzzi",
+    "Trifce Sandev",
+    "Zhanchun Tu",
+    "Antoine Vinciguerra",
+    "Pengcheng Wei",
+    "Kewen Wu",
+    "Yilin Ye",
+    "Xin Zheng",
+    "Yan Zhong",
+    "Hong Zhou",
+    "Dianzhuo Wang"
+  ],
+  "paperId": "2612.39702",
+  "category": "cs.AI",
+  "publishedAt": "2026-12-23",
+  "abstract": "How capable are language models at research? We measure how much of existing human research a model can reconstruct on its own, from a single step up to a whole paper. We introduce ResearchTree, which turns a research paper into a tree of self-contained problems, from its main result down to atomic steps with solutions taken from the paper. The model under test answers every problem independently, and a judge scores each answer against the paper's derivation beneath it. Two measurements follow. The research horizon is the problem size, in atomic steps, at which a model's expected score fall..."
+}

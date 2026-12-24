@@ -1,0 +1,36 @@
+{
+  "type": "paper",
+  "slug": "2612-39744",
+  "name": "Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses",
+  "summary": "We study purely tactile, goal-conditioned in-hand reorientation: a multi-fingered robotic hand manipulates an object to a desired goal pose using only joint position and torque measurements, withou...",
+  "description": "We study purely tactile, goal-conditioned in-hand reorientation: a multi-fingered robotic hand manipulates an object to a desired goal pose using only joint position and torque measurements, without vision. Unlike prior work, we give the agent no information about the initial object pose, so it must identify the pose through manipulation before it can reorient the object, all without dropping it. Our agent combines a learned particle-filter state estimator with a reinforcement learning policy conditioned on the full particle belief, both trained jointly from shared experience in simulation....",
+  "tags": [
+    "arxiv",
+    "cs.RO"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv abstract",
+      "href": "https://arxiv.org/abs/2612.39744v1"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-23",
+      "type": "paper",
+      "title": "Published on arXiv",
+      "description": "Listed in category cs.RO.",
+      "href": "https://arxiv.org/abs/2612.39744v1"
+    }
+  ],
+  "authors": [
+    "Lennart Röstel",
+    "Johannes Pitz",
+    "Leon Sievers",
+    "Berthold Bäuml"
+  ],
+  "paperId": "2612.39744",
+  "category": "cs.RO",
+  "publishedAt": "2026-12-23",
+  "abstract": "We study purely tactile, goal-conditioned in-hand reorientation: a multi-fingered robotic hand manipulates an object to a desired goal pose using only joint position and torque measurements, without vision. Unlike prior work, we give the agent no information about the initial object pose, so it must identify the pose through manipulation before it can reorient the object, all without dropping it. Our agent combines a learned particle-filter state estimator with a reinforcement learning policy conditioned on the full particle belief, both trained jointly from shared experience in simulation...."
+}

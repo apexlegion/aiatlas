@@ -1,7 +1,7 @@
 {
   "source": "huggingface",
   "sourceId": "stabilityai/stable-diffusion-xl-base-1.0",
-  "fetchedAt": "2026-12-23T08:37:43.365Z",
+  "fetchedAt": "2026-12-24T08:38:25.887Z",
   "data": {
     "_id": "64bfcd5ff462a99a04fd1ec8",
     "id": "stabilityai/stable-diffusion-xl-base-1.0",
@@ -24,7 +24,7 @@
       "deploy:sagemaker",
       "region:us"
     ],
-    "downloads": 4885436,
+    "downloads": 4917685,
     "likes": 8490,
     "modelId": "stabilityai/stable-diffusion-xl-base-1.0",
     "author": "stabilityai",
@@ -220,14 +220,14 @@
     ],
     "spaces": [
       "fastgpu/vram-and-gpu-cost-calculator",
+      "tencent/Hunyuan3D-2mv",
       "embedl/hfviewer",
       "InstantX/InstantID",
       "yisol/IDM-VTON",
-      "tencent/Hunyuan3D-2mv",
-      "RioShiina/ImageGen",
       "frogleo/Image-to-3D",
       "tonyassi/fashion-try-on",
       "briaai/BRIA-Eraser-API",
+      "baulab/SliderSpace",
       "kandinskylab/Kandinsky-6.0-Pro-distill-5s",
       "kandinskylab/kandinsky-6-lite-distill-5s",
       "Speedofmastery/orynxml-backend",
@@ -235,6 +235,7 @@
       "StrangerInAStrangeLand/hunyuan3d-2mv",
       "Yupip111/UniGen",
       "Kanameishi/ImageGen",
+      "Mazer33/kenneth-ai-image-lab",
       "Chris007696907/flux-abliterated-demo",
       "packyyy/ltx-uncensored-studio",
       "BoobyBoobs/Flux_Lustly_AI_Uncensored_NSFW_V1",
@@ -257,6 +258,7 @@
       "hysts/SDXL",
       "fffiloni/InstantIR",
       "jallenjia/Change-Clothes-AI",
+      "RioShiina/ImageGen",
       "Nymbo/Virtual-Try-On",
       "ByteDance/SDXL-Lightning",
       "radames/Enhance-This-DemoFusion-SDXL",
@@ -316,9 +318,7 @@
       "JOY-Huang/InstantIR",
       "baulab/ConceptSliders",
       "IP-composer/ip-composer",
-      "linoyts/scribble-sdxl",
-      "multimodalart/Boogu-Image",
-      "TIGER-Lab/AnyV2V"
+      "linoyts/scribble-sdxl"
     ],
     "createdAt": "2023-07-25T13:25:51.000Z",
     "safetensors": {
