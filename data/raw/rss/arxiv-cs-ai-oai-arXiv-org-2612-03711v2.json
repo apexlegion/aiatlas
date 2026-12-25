@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2612.03711v2",
+  "fetchedAt": "2026-12-25T08:51:23.420Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2612.03711v2",
+    "title": "How Far Should Unlearning Go? Reference-Calibrated Unlearning for Large Language Models",
+    "link": "https://arxiv.org/abs/2612.03711",
+    "description": "arXiv:2612.03711v2 Announce Type: replace-cross Abstract: Large language model unlearning aims to remove the influence of specific training data while preserving model utility. Continued updates can push target preferences below the retain-only model's level, causing distributional overshoot. We propose Reference-Calibrated Unlearning, which separates target behavior estimation from training control. The Reference Construction Layer uses the frozen base model (Base) as a proxy or adapts it on the retain set via LoRA Reference Construction (LRC). In the Process Control Layer, Reference-Guided Early Stopping (RGES) tracks the behavioral gap between the model and the proxy to select a checkpoint and decide when to stop. Reference-Guided Distillation (RGD) uses reference predictions to supervise updates directly. Without extra proxy training, Base-guided RGES improves mean Forget Quality over final checkpoints in four of six TOFU settings. In our timing runs, default LRC used less than half the GPU-hours of full retraining. In all eight main comparisons on TOFU and MUSE-News, LRC-selected checkpoints outperform Base-selected and final checkpoints on mean forget-set scores but trail final checkpoints in mean utility on TOFU.",
+    "publishedAt": "2026-12-25",
+    "author": "Ran Chen, Xinyang Deng, Qianli Zhou, Wen Jiang, Yubo Huang",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2609.35575v3",
+  "fetchedAt": "2026-12-25T08:51:23.420Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2609.35575v3",
+    "title": "F4R: Failure-Driven Recognition, Reconstruction, Refinement, and Redeployment for Continual Robot Self-Improvement",
+    "link": "https://arxiv.org/abs/2609.35575",
+    "description": "arXiv:2609.35575v3 Announce Type: replace-cross Abstract: The real-world performance of current vision-language-action models is constrained by the limited coverage of expert demonstrations and their insufficient understanding of physical interactions. A common remedy is to collect additional real-world demonstrations of newly encountered failures. However, this process is costly, potentially unsafe, and difficult to scale. To address this challenge, we propose Failure for Rising (F4R), a failure-driven real-to-sim-to-real closed-loop learning framework that converts real-world failures into targeted policy improvement. F4R first uses a vision-language agent to detect and diagnose failures from rollouts. It then reconstructs each failure as an interactive, object-centric tabletop environment that preserves the task-relevant spatial and physical conditions. The policy is refined through failure-conditioned sim-real co-training followed by targeted reinforcement learning in the reconstructed environments. The improved policy is then redeployed, and newly observed failures drive the next reconstruction and learning cycle. After a one-time workspace capture, the loop runs without human intervention. In real-world evaluations on four manipulation tasks, F4R reaches 93.75% in-distribution success and 90.0% success on held-out configurations of the observed failure modes. On these configurations, it outperforms a targeted behavior cloning (Targeted BC) baseline with equal data-preparation time by 18.75 percentage points (71.25% to 90.0%), without collecting additional real-world corrective demonstrations.",
+    "publishedAt": "2026-12-25",
+    "author": "Zhuoyuan Yu, Jiacheng Wang, Tianle Liu, Yihua Ren, Peng Yu, Chen Bai, Ziheng Zhang, Yufei Jia, Jindou Jia, Yuhang Zhang, Xinrui Zhang, Yujing Shang, Yuxiang Chen, Chuhao Zhou, Tiancai Wang, Jianfei Yang",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

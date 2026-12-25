@@ -1,0 +1,30 @@
+{
+  "type": "news",
+  "slug": "arxiv-cs-ai-oai-arxiv-org-2612-39343v1",
+  "name": "FlashAdapter-KV: Post-Training Cross-Layer Latent Indexing for SSD-Based Sparse Attention Serving",
+  "summary": "arXiv:2612.39343v1 Announce Type: cross Abstract: Serving long-context agents and multi-thousand-step reasoning models requires offloading historical KV caches beyond GPU HBM, yet same-layer (d=0)...",
+  "description": "arXiv:2612.39343v1 Announce Type: cross Abstract: Serving long-context agents and multi-thousand-step reasoning models requires offloading historical KV caches beyond GPU HBM, yet same-layer (d=0) sparse selectors leave physical NVMe SSD random-read latency fully exposed on the decode critical path. While continued pre-training systems hide SSD latency via a 1.5-layer post-attention (2-M) looka...",
+  "tags": [
+    "news",
+    "arxiv-cs-ai"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv cs.AI",
+      "href": "https://arxiv.org/abs/2612.39343"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-25",
+      "type": "milestone",
+      "title": "Published",
+      "description": "Posted by arXiv cs.AI.",
+      "href": "https://arxiv.org/abs/2612.39343"
+    }
+  ],
+  "source": "arXiv cs.AI",
+  "publishedAt": "2026-12-25",
+  "expiryAt": "2027-01-24T00:00:00.000Z",
+  "author": "YongShun Wang, Yong Ma"
+}

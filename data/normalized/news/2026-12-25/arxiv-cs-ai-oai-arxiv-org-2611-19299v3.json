@@ -1,0 +1,30 @@
+{
+  "type": "news",
+  "slug": "arxiv-cs-ai-oai-arxiv-org-2611-19299v3",
+  "name": "Adding Tasks to Distilled LLM Workflows",
+  "summary": "arXiv:2611.19299v3 Announce Type: replace Abstract: Intermediate messages in a language model workflow can support tasks that were unspecified when the workflow was built. Distillation can eliminat...",
+  "description": "arXiv:2611.19299v3 Announce Type: replace Abstract: Intermediate messages in a language model workflow can support tasks that were unspecified when the workflow was built. Distillation can eliminate the cost of generating these messages, but it also removes the input a new module would read. We train a student to predict the embedding of each message. A developer can then train classifiers on a...",
+  "tags": [
+    "news",
+    "arxiv-cs-ai"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv cs.AI",
+      "href": "https://arxiv.org/abs/2611.19299"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-25",
+      "type": "milestone",
+      "title": "Published",
+      "description": "Posted by arXiv cs.AI.",
+      "href": "https://arxiv.org/abs/2611.19299"
+    }
+  ],
+  "source": "arXiv cs.AI",
+  "publishedAt": "2026-12-25",
+  "expiryAt": "2027-01-24T00:00:00.000Z",
+  "author": "Zhiyang Niu, Huayuan Shen, Chuanjie Li, Mengmeng Zhao, Jiajia Zhang"
+}

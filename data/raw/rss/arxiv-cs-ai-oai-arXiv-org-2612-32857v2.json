@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2612.32857v2",
+  "fetchedAt": "2026-12-25T08:51:23.420Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2612.32857v2",
+    "title": "Linear-Time Generative Inference in Neural Probabilistic Circuits",
+    "link": "https://arxiv.org/abs/2612.32857",
+    "description": "arXiv:2612.32857v2 Announce Type: replace-cross Abstract: Neural Probabilistic Circuits (NPCs) combine a neural attribute recognizer with a probabilistic circuit that models attributes and class labels jointly. The original NPC predictor averages the circuit's class conditional probabilities under the recognizer's attribute distribution. Evaluating this average by enumeration takes time exponential in the number of attributes. We propose generative inference, which averages the circuit's joint scores under the same attribute distribution and normalizes across classes. This approximates the original NPC predictor. We identify the resulting computation as a factorized soft-evidence query, which smooth and decomposable circuits can evaluate exactly in time linear in circuit size. One forward and one backward pass recover all class probabilities. The same differentiable computation supports training both the recognizer and circuit. We evaluate on six image benchmarks with 2 to 112 attribute groups, training and testing each method with its corresponding inference rule. On the four benchmarks where enumeration is feasible, our accuracy differs from enumerated NPC inference by at most 2.29 percentage points. On datasets with large attribute sets, such as CUB-200 and SUN, our method supports classification without enumeration and uses less circuit inference time than sampled discriminative inference.",
+    "publishedAt": "2026-12-25",
+    "author": "Ashutosh Sharma, Tianbai Yu, Weixin Chen, Han Zhao",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

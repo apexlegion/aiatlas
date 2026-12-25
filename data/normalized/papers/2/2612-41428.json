@@ -1,0 +1,35 @@
+{
+  "type": "paper",
+  "slug": "2612-41428",
+  "name": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
+  "summary": "Large language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement. Recent approaches such as GEPA use natural-language reflecti...",
+  "description": "Large language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement. Recent approaches such as GEPA use natural-language reflection to diagnose failures and propose prompt mutations. However, practical optimization often involves competing objectives, such as maximizing task accuracy while minimizing inference cost. We propose Multi-Objective GEPA (MO-GEPA), which extends GEPA's Pareto-based optimization with Pareto-aware candidate selection and a diversity-aware archive to discover and retain distinct accuracy--cost trade-...",
+  "tags": [
+    "arxiv",
+    "cs.AI"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv abstract",
+      "href": "https://arxiv.org/abs/2612.41428v1"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-24",
+      "type": "paper",
+      "title": "Published on arXiv",
+      "description": "Listed in category cs.AI.",
+      "href": "https://arxiv.org/abs/2612.41428v1"
+    }
+  ],
+  "authors": [
+    "Shabnam Hassani",
+    "Amin Nikanjam",
+    "Soroosh Shahtalebi"
+  ],
+  "paperId": "2612.41428",
+  "category": "cs.AI",
+  "publishedAt": "2026-12-24",
+  "abstract": "Large language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement. Recent approaches such as GEPA use natural-language reflection to diagnose failures and propose prompt mutations. However, practical optimization often involves competing objectives, such as maximizing task accuracy while minimizing inference cost. We propose Multi-Objective GEPA (MO-GEPA), which extends GEPA's Pareto-based optimization with Pareto-aware candidate selection and a diversity-aware archive to discover and retain distinct accuracy--cost trade-..."
+}

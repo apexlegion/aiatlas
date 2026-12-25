@@ -1,0 +1,30 @@
+{
+  "type": "news",
+  "slug": "arxiv-cs-ai-oai-arxiv-org-2612-39449v1",
+  "name": "BatonKV: Full-FOV Visual KV Group Selection for Unseen Multi-Turn Queries in Vision-Language Models",
+  "summary": "arXiv:2612.39449v1 Announce Type: cross Abstract: Compressing a vision-language model's visual key-value (KV) cache before subsequent questions arrive can discard fine-grained details needed in lat...",
+  "description": "arXiv:2612.39449v1 Announce Type: cross Abstract: Compressing a vision-language model's visual key-value (KV) cache before subsequent questions arrive can discard fine-grained details needed in later turns. BatonKV allocates visual KV along the grouped-query attention (GQA) head dimension: a static binary mask retains every visual position on selected KV groups and four uniform spatial anchors...",
+  "tags": [
+    "news",
+    "arxiv-cs-ai"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv cs.AI",
+      "href": "https://arxiv.org/abs/2612.39449"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-25",
+      "type": "milestone",
+      "title": "Published",
+      "description": "Posted by arXiv cs.AI.",
+      "href": "https://arxiv.org/abs/2612.39449"
+    }
+  ],
+  "source": "arXiv cs.AI",
+  "publishedAt": "2026-12-25",
+  "expiryAt": "2027-01-24T00:00:00.000Z",
+  "author": "Xiyao Wang, Peijiang Yuan, Haoran Wang, Feng Su"
+}

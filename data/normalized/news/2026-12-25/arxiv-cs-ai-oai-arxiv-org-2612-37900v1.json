@@ -1,0 +1,30 @@
+{
+  "type": "news",
+  "slug": "arxiv-cs-ai-oai-arxiv-org-2612-37900v1",
+  "name": "Spectral Latent World Models for Cadence-Flexible Planning",
+  "summary": "arXiv:2612.37900v1 Announce Type: cross Abstract: Latent world models for planning are grid-locked in time: an autoregressive predictor trained at frameskip 5 emits latents only on its 5-frame grid...",
+  "description": "arXiv:2612.37900v1 Announce Type: cross Abstract: Latent world models for planning are grid-locked in time: an autoregressive predictor trained at frameskip 5 emits latents only on its 5-frame grid, and predicting all action-prefix latents in one parallel pass lands them on the same block boundaries, so a controller replanning on a finer clock must round or interpolate. We present Spectral WM,...",
+  "tags": [
+    "news",
+    "arxiv-cs-ai"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv cs.AI",
+      "href": "https://arxiv.org/abs/2612.37900"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-25",
+      "type": "milestone",
+      "title": "Published",
+      "description": "Posted by arXiv cs.AI.",
+      "href": "https://arxiv.org/abs/2612.37900"
+    }
+  ],
+  "source": "arXiv cs.AI",
+  "publishedAt": "2026-12-25",
+  "expiryAt": "2027-01-24T00:00:00.000Z",
+  "author": "Manoj Alwani, Baishali Chaudhury, Himanshu Sharma, Chun-Hao Liu, Jae Oh Woo, Sungmin Hong, Divya Bhargavi"
+}

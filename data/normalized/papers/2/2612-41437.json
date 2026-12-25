@@ -1,0 +1,63 @@
+{
+  "type": "paper",
+  "slug": "2612-41437",
+  "name": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+  "summary": "Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. Yet scaling tasks wi...",
+  "description": "Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. Yet scaling tasks within a single simulator still shares one physical model; training across simulators introduces variations in appearance, dynamics, and embodiment that complicate exploration and training, but can improve generalization. We introduce RUA-R1, a generalist RUA trained from Qwen3.8-27B via online RL alone across 13,890 scenarios spanning seven simulators, five physics engines, and ten robot embodiment...",
+  "tags": [
+    "arxiv",
+    "cs.RO"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv abstract",
+      "href": "https://arxiv.org/abs/2612.41437v1"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-24",
+      "type": "paper",
+      "title": "Published on arXiv",
+      "description": "Listed in category cs.RO.",
+      "href": "https://arxiv.org/abs/2612.41437v1"
+    }
+  ],
+  "authors": [
+    "Zhexuan Xu",
+    "Yuchen Yan",
+    "Zuojun Li",
+    "Ke Cheng",
+    "Changwei Peng",
+    "Hao Lin",
+    "Chunyang Zhu",
+    "Zhen Guo",
+    "Zhanpeng Huang",
+    "Ranwen Jia",
+    "Caizimu Shen",
+    "Jialin Zhang",
+    "Xu Fu",
+    "Lei Ke",
+    "Zhijun Chen",
+    "Yanghao Li",
+    "Wenhao Tang",
+    "Wenbo Li",
+    "Yinuo Chen",
+    "Qi Yao",
+    "Ke Yang",
+    "Weiyang Wang",
+    "Shengbang Liu",
+    "Yufan Chen",
+    "Haoyang Yu",
+    "Tianlin Li",
+    "Quanlu Zhang",
+    "Boxun Li",
+    "Feng Gao",
+    "Chao Yu",
+    "Yu Wang"
+  ],
+  "paperId": "2612.41437",
+  "category": "cs.RO",
+  "publishedAt": "2026-12-24",
+  "abstract": "Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. Yet scaling tasks within a single simulator still shares one physical model; training across simulators introduces variations in appearance, dynamics, and embodiment that complicate exploration and training, but can improve generalization. We introduce RUA-R1, a generalist RUA trained from Qwen3.8-27B via online RL alone across 13,890 scenarios spanning seven simulators, five physics engines, and ten robot embodiment..."
+}

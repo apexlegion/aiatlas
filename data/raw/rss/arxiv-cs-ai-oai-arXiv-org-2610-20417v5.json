@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2610.20417v5",
+  "fetchedAt": "2026-12-25T08:51:23.420Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2610.20417v5",
+    "title": "Evaluating Confidence Scores for LLM Entity Extraction from Cyber Threat Reports",
+    "link": "https://arxiv.org/abs/2610.20417",
+    "description": "arXiv:2610.20417v5 Announce Type: replace-cross Abstract: When a threat report names several groups that used the same exploit, a language model may confidently extract all of them. An analyst reviewing a single campaign needs to know which names belong in that campaign's record. We evaluated three models against records for 93 campaigns drawn from 73 documents. For two models, two of the authors independently audited 360 predictions and ranked all predictions by how often they recurred across repeated calls. For actors, vulnerabilities and initial access techniques, precision in the top 30% exceeded overall precision by at least ten percentage points. The gain for vulnerabilities fell below that threshold when we excluded a catalog of attack signatures that we had mistakenly linked to one campaign. The catalog alone accounted for 80-87% of each model's false positives for vulnerabilities. Both primary models also routinely listed an unrelated vulnerability when we inserted a sentence linking it to the incident. A narrower prompt reduced these listings to 16-24% of valid outputs, yet the remaining entries still received high scores. A binding-level check rejected 44-45 of 45 misattributed vulnerabilities that an event-relevance question accepted, at lower recall. Extraction frequency can guide an analyst's review, while attribution requires independent evidence.",
+    "publishedAt": "2026-12-25",
+    "author": "Jiahong Qian, Mingzhe Du, Jiayu Qian, Moming Duan",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

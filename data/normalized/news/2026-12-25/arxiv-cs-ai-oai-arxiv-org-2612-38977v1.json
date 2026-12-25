@@ -1,0 +1,30 @@
+{
+  "type": "news",
+  "slug": "arxiv-cs-ai-oai-arxiv-org-2612-38977v1",
+  "name": "CalibFlow: Self-Calibrated Spectral Flow for Training-Free Model Merging",
+  "summary": "arXiv:2612.38977v1 Announce Type: cross Abstract: When specialist models share a pretrained checkpoint, their weights reveal what changed but rarely which inputs depend on each change. Naive parame...",
+  "description": "arXiv:2612.38977v1 Announce Type: cross Abstract: When specialist models share a pretrained checkpoint, their weights reveal what changed but rarely which inputs depend on each change. Naive parameter averaging and weight-only objectives struggle when specialist updates overlap across domains and vary widely in norm, while activation-only regressions risk amplifying drift along poorly sampled d...",
+  "tags": [
+    "news",
+    "arxiv-cs-ai"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv cs.AI",
+      "href": "https://arxiv.org/abs/2612.38977"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-25",
+      "type": "milestone",
+      "title": "Published",
+      "description": "Posted by arXiv cs.AI.",
+      "href": "https://arxiv.org/abs/2612.38977"
+    }
+  ],
+  "source": "arXiv cs.AI",
+  "publishedAt": "2026-12-25",
+  "expiryAt": "2027-01-24T00:00:00.000Z",
+  "author": "Yan Hong, Ziheng Peng, Yujie Zhou, Zhihao Chen, Jun Lan, Huijia Zhu, Weiqiang Wang, Jianfu Zhang"
+}

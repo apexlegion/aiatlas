@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2612.38778v1",
+  "fetchedAt": "2026-12-25T08:51:23.420Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2612.38778v1",
+    "title": "Biomimetic Dual-modality Tactile Simulation Bridging Cross-Sensor Tactile Perception",
+    "link": "https://arxiv.org/abs/2612.38778",
+    "description": "arXiv:2612.38778v1 Announce Type: cross Abstract: Touch serves as a critical gateway to the physical environment, driving rapid advances in tactile sensing. However, heterogeneity in sensing mechanisms, taxel layouts, spatial resolutions, and sampling rates prevents standardized signal acquisition, hindering unified tactile representations and widespread application. Here, we present \\textbf{TacDuo}, a cross-sensor bimodal framework that synchronously simulates force- and vision-based tactile signals, mirroring the fast- and slow-adapting mechanoreceptors of human skin. TacDuo reproduces real-world tactile signals with high fidelity and scales to 16,000 parallel environments on a single GPU, improving throughput by 4--35x over prior simulators. Using synchronized force--vision data, we further develop TacSR, a generative model that achieves 320x super-resolution from sparse force inputs. Across a six-task benchmark, we show that vision-based signals excel at appearance-related tasks, force-based signals favor contact dynamics, while multimodal tactile fusion provides full benefits in contact-rich tasks. This work establishes a scalable path toward standardized tactile intelligence across diverse hardware.",
+    "publishedAt": "2026-12-25",
+    "author": "Zhengxue Cheng, Keyu Wang, Ying Liang, Yunhao Zeng, Hengdi Zhang, Li Song, Zhengchun Peng, Wenjun Zhang",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

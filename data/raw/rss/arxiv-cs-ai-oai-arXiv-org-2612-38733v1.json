@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2612.38733v1",
+  "fetchedAt": "2026-12-25T08:51:23.420Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2612.38733v1",
+    "title": "Sound and Complete Proof Certification of Constraint Programming Solvers",
+    "link": "https://arxiv.org/abs/2612.38733",
+    "description": "arXiv:2612.38733v1 Announce Type: cross Abstract: Constraint programming (CP) solvers combine search with constraint propagation to solve combinatorial optimisation problems. An error in any component can lead a solver to incorrectly claim that a problem is infeasible or that a solution is optimal. Proof logging addresses this: the solver emits a proof of its claim, which a formally verified checker validates. However, existing verified checkers for combinatorial solvers are proved sound but not complete: the proofs they accept are defined by their code, so a rejection does not imply that a proof is incorrect. Completeness requires a formal specification of the proofs a checker must accept, which is challenging for CP, since reasoning about a single constraint is NP-hard for many constraints. Moreover, existing approaches for CP either slow solvers down considerably or support only some constraints and techniques. In contrast, we define the proof system formally and separately from the checker, over a formal semantics of FlatZinc, and prove the checker sound and complete with respect to it. Our approach has two key ideas. First, our conflict rules specify the inferences a propagator must make, independently of its algorithm, as conditions that can be decided efficiently. Second, the checker is structured in four layers: an abstract proof system, a concrete proof system over integer variables and views that refines it, a checker specification, and a decision layer proved to meet it. Conflict rules also enable a new guarantee, retention: a propagator at a fixpoint missed no inference. Our checker, croc, is the first for combinatorial solvers proved sound and complete; it supports almost all techniques of the state-of-the-art CP solvers Pumpkin and Huub, and the presolver PaPILO on general integer programs, and our retention checking reveals defects in four of Pumpkin's propagators that other verification approaches cannot detect.",
+    "publishedAt": "2026-12-25",
+    "author": "Emir Demirovi\\'{c}, Maarten Flippo, Imko Marijnissen, Cl\\'{e}ment Pit-Claudel",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2612.34841v2",
+  "fetchedAt": "2026-12-25T08:51:23.420Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2612.34841v2",
+    "title": "Confirming a Known Fact Can Cost Language Models Correct Answers Elsewhere",
+    "link": "https://arxiv.org/abs/2612.34841",
+    "description": "arXiv:2612.34841v2 Announce Type: replace-cross Abstract: When a language model has one query to spend across four two-step questions, it can lose correct answers by confirming a fact it already knows. We tested Gemma, Qwen and GLM on 32 items each; Gemma and Qwen often sought confirmation when the prompt already supplied the second fact, whereas GLM did so less often. After confirmation, Gemma and Qwen always answered the corresponding question correctly, yet lost correct answers on the other three, which shared no entities or answers with it. In a controlled follow-up supplying replies directly, confirmation reduced accuracy on those three questions relative to no reply by 8.33 percentage points for Gemma and 9.38 for Qwen: Gemma abstained in 35 of its 37 losses, whereas Qwen gave wrong answers in 25 of its 44. We also showed models a list of questions they judged answerable unaided, visible only when choosing a query. Asked to maximize the total number correct, Gemma and Qwen each gained about 0.30 correct answers per item with the list. The two questions neither query addressed accounted for 28.2\\% of Gemma's gain and 31.6\\% of Qwen's; a post hoc comparison with no reply showed that switching queries largely restored unaided accuracy on those two questions.",
+    "publishedAt": "2026-12-25",
+    "author": "Bintao Liu, Liyan Xu",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

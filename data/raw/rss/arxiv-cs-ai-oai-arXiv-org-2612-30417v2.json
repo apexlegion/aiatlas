@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2612.30417v2",
+  "fetchedAt": "2026-12-25T08:51:23.420Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2612.30417v2",
+    "title": "DiffAR: Intra-Block Autoregressive Decoding for Efficient Diffusion Language Models",
+    "link": "https://arxiv.org/abs/2612.30417",
+    "description": "arXiv:2612.30417v2 Announce Type: replace-cross Abstract: Masked diffusion language models parallelize generation across positions, yet trail autoregressive (AR) models at equal training tokens and degrade when emitting multiple tokens per step. Both costs stem from known properties: masked-diffusion training averages the AR loss over all decoding orders, and parallel emission errs by at least its conditional multi-information. We introduce DiffAR to separate encoding from emission within an AR architecture. A bidirectional encoder represents each masked block in parallel, and a causal decoder emits tokens sequentially under a dual-stream objective pairing denoising with exact next-token supervision. At 1B, DiffAR matches GPT-1B on a six-task average while decoding 1.97x faster under block refresh, and token refresh on the same weights outperforms GPT-1B. At 16B and equal tokens, this lead transfers across pretraining and midtraining. Midtraining closes the MMLU gap and brings block refresh to six-task parity with AR. Separating parallel encoding from exact emission lets one model trade test-time compute for accuracy.",
+    "publishedAt": "2026-12-25",
+    "author": "Peng Xu, Jingwei Zhang, Jiacheng Sun",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

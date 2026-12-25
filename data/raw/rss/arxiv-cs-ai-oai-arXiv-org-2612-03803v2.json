@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2612.03803v2",
+  "fetchedAt": "2026-12-25T08:51:23.420Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2612.03803v2",
+    "title": "STEM: Active Abductive Reasoning for Long-Horizon Sparse State Evolution via Spatio-Temporal Episodic Memory",
+    "link": "https://arxiv.org/abs/2612.03803",
+    "description": "arXiv:2612.03803v2 Announce Type: replace Abstract: Existing multimodal memory frameworks often retrieve relevant frames yet still misidentify the target referent, misread endpoint states, or misjudge the temporal predicate when generating or verifying natural-language claims over sparse longitudinal observations---where acquisition shifts, shifted spatial references, and unobserved intervals constrain what a statement can entail. We introduce HASTE, a cross-domain benchmark that disentangles historical retrieval from linguistic and evidential comprehension across multi-domain trajectory reporting, claim-level verification, and minimal-pair contrasts over paraphrases, spatial referents, and temporal predicates. We further propose STEM, which checks acquisition and semantic compatibility, grounds each referent at individual visits, and tests temporal predicates against the observed states. Across seven backbones, STEM improves temporal accuracy and key-event coverage on HASTE-Report, outperforms the compared memory baselines on MemEye token F1 and ChronoBench OCM exact interval accuracy, and reduces spatial-reference and temporal-predicate errors.",
+    "publishedAt": "2026-12-25",
+    "author": "Han Wu, Hongyu Chen, Hongyan Zhang",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}
