@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2612.25230v2",
+  "fetchedAt": "2026-12-26T08:29:14.940Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2612.25230v2",
+    "title": "Model-agnostic calibration of deep reconstruction models for valid event-related potential inference from corrupted EEG",
+    "link": "https://arxiv.org/abs/2612.25230",
+    "description": "arXiv:2612.25230v2 Announce Type: replace-cross Abstract: Deep time-series imputers and electroencephalography (EEG) foundation models recover realistic waveforms from corrupted recordings, yet valid scientific measurement requires accurate individual inference beyond population fidelity. In event-related potential (ERP) studies, artifacts routinely contaminate epochs. Discarding trials inflates variance and attrition, whereas substituting reconstructed waveforms introduces cross-subject amortization bias because population models target cohort expectations while individual ERPs vary widely. Direct substitution shrinks contrasts toward cohort means ($\\beta = 0.83$), degrades interval coverage, and yields larger error than 25% trial rejection across 19/21 cognitive comparisons (7/9 with condition-labeled predictors). We introduce CalibEEG, a model-agnostic framework separating cross-subject prediction from finite-population inference across irregular three-dimensional masks. Evaluating any fixed predictor strictly outside the readout via covering shadow masks lets clean residuals cancel participant bias under mask exchangeability while exporting completed epochs whose average matches the calibrated ERP. Vectorized positive-semidefinite multi-block covariance provides finite-sample intervals paired with a common-support propensity gate. Across five benchmarks (63 unique participants; 123 participant-paradigm records), seven predictor families, and four regimes, CalibEEG cut bias 8-12-fold ($\\beta = 1.00$), reduced error up to 51.6% on temporal gaps and 72.6-78.4% on artifact-triggered and bad-channel masks, and achieved 93.8-99.6% median 95% coverage. On raw ERP CORE recordings (30 participants; 90 sessions), CalibEEG retained 99.7% of all epochs with up to $1.20\\times$ precision in high-loss N170 participants, while ablations verify an exact Euclidean phase cone ($\\rho &gt; r/2$) governing relative variance gains over a native baseline.",
+    "publishedAt": "2026-12-26",
+    "author": "Xiao Jia",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

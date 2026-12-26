@@ -1,0 +1,30 @@
+{
+  "type": "news",
+  "slug": "arxiv-cs-ai-oai-arxiv-org-2612-40172v1",
+  "name": "Recorded scores allow activation-based safety monitors to be maintained across language model updates",
+  "summary": "arXiv:2612.40172v1 Announce Type: new Abstract: Activation-based safety monitors use a language model's hidden states to assign each prompt a harmfulness score. Because fine-tuning and editing can...",
+  "description": "arXiv:2612.40172v1 Announce Type: new Abstract: Activation-based safety monitors use a language model's hidden states to assign each prompt a harmfulness score. Because fine-tuning and editing can alter these representations, deployed monitors may require adaptation. Prior studies explored retraining with labeled prompts and activation realignment using the original model or its stored activati...",
+  "tags": [
+    "news",
+    "arxiv-cs-ai"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv cs.AI",
+      "href": "https://arxiv.org/abs/2612.40172"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-26",
+      "type": "milestone",
+      "title": "Published",
+      "description": "Posted by arXiv cs.AI.",
+      "href": "https://arxiv.org/abs/2612.40172"
+    }
+  ],
+  "source": "arXiv cs.AI",
+  "publishedAt": "2026-12-26",
+  "expiryAt": "2027-01-25T00:00:00.000Z",
+  "author": "Woo Seob Sim, Yu Rang Park"
+}

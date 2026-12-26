@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2612.40531v1",
+  "fetchedAt": "2026-12-26T08:29:14.940Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2612.40531v1",
+    "title": "Constrained Chunking: Online Policy Optimization for Contact-Rich Manipulation via Inference-Time Refinement",
+    "link": "https://arxiv.org/abs/2612.40531",
+    "description": "arXiv:2612.40531v1 Announce Type: cross Abstract: Contact-rich manipulation is challenging for autonomous learning because complex contact dynamics can turn small pose errors into large interaction forces. Existing methods struggle to balance efficiency and safety: imitation learning depends on expert data and suffers from distribution shift; risk-neutral reinforcement learning (RL) can generate hardware-damaging forces; and safe RL can become unstable or over-conservative under non-convex contact constraints. We propose Constrained Chunking (CC), an online RL framework that decouples reward maximization from inference-time cost-aware action refinement. CC combines action chunking for efficient temporal modeling with a differentiable cost critic that refines action chunks with high predicted cumulative cost before execution. Across four real-robot tasks, CC reduces predicted cost-boundary exceedances and peak contact force while preserving task success, and converges about 1.5x faster than state-of-the-art baselines. By storing refined actions for policy updates, CC progressively internalizes lower-cost interaction behavior from imperfect demonstrations, providing a practical approach to autonomous contact-rich manipulation.",
+    "publishedAt": "2026-12-26",
+    "author": "Yuxing Qin, Shuai Tian, Yuhui Chen, Yupeng Zheng, Mingcai Zhou, Zhengtao Zhang, Haoran Li, Dongbin Zhao",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

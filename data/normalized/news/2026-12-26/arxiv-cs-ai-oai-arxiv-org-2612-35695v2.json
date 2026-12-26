@@ -1,0 +1,30 @@
+{
+  "type": "news",
+  "slug": "arxiv-cs-ai-oai-arxiv-org-2612-35695v2",
+  "name": "CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents",
+  "summary": "arXiv:2612.35695v2 Announce Type: replace Abstract: Running dozens or hundreds of stateful AI agents alongside a local open-weights LLM on a single tight-RAM Linux host exposes three concrete bottl...",
+  "description": "arXiv:2612.35695v2 Announce Type: replace Abstract: Running dozens or hundreds of stateful AI agents alongside a local open-weights LLM on a single tight-RAM Linux host exposes three concrete bottlenecks in stock Linux and stock vLLM 0.35.0. First, Linux swap keeps idle microVMs alive as host processes; inside a strict 5.0 GiB cgroup v2 cap, even 32 GiB of NVMe swap hits OOM at N=905 calibrated...",
+  "tags": [
+    "news",
+    "arxiv-cs-ai"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv cs.AI",
+      "href": "https://arxiv.org/abs/2612.35695"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-26",
+      "type": "milestone",
+      "title": "Published",
+      "description": "Posted by arXiv cs.AI.",
+      "href": "https://arxiv.org/abs/2612.35695"
+    }
+  ],
+  "source": "arXiv cs.AI",
+  "publishedAt": "2026-12-26",
+  "expiryAt": "2027-01-25T00:00:00.000Z",
+  "author": "Avinash Patnala, Sai Srinivas Somarouthu, Reetu Singh"
+}

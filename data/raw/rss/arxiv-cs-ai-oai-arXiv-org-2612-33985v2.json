@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2612.33985v2",
+  "fetchedAt": "2026-12-26T08:29:14.940Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2612.33985v2",
+    "title": "Improving MiniCPM5-1B Reasoning with Dual-Track Distillation, Tiny Giant, and Mosaic Decode",
+    "link": "https://arxiv.org/abs/2612.33985",
+    "description": "arXiv:2612.33985v2 Announce Type: replace Abstract: We train two MiniCPM5-1B students by on-policy distillation using offline reasoning traces from Claude Opus 4.7 and reference solutions from HanReason Mosaic 228K, respectively. Each student minimizes reverse KL divergence on its own prefixes. Fusing their LoRA updates raises accuracy on MMLU-ProX-Lite-zh from 24.32% to 30.44%. Our Tiny Giant harness rotates reasoning roles, weights votes by trace completion and verifiable evidence, and stops when the leading answer meets both a support threshold and a margin threshold. Tiny Giant achieves 36.90% accuracy, exceeding single-pass inference by 6.46 percentage points and SiftSC by 3.40 points. Our Mosaic Decode engine combines draft predictions and retrieved continuations in a tree that the main model verifies in parallel. A custom two-stage CUDA argmax kernel accelerates next-token selection. Mosaic Decode reaches a peak BF16 throughput of 319.79 tokens/s on an RTX 4060 Laptop GPU, 6.46 times the peak throughput of Transformers with SDPA.",
+    "publishedAt": "2026-12-26",
+    "author": "Haofeng Guo",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

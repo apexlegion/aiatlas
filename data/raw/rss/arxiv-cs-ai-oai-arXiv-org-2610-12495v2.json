@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2610.12495v2",
+  "fetchedAt": "2026-12-26T08:29:14.940Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2610.12495v2",
+    "title": "KairosFM: Toward a Byte-Level Foundation Model for Every Modality",
+    "link": "https://arxiv.org/abs/2610.12495",
+    "description": "arXiv:2610.12495v2 Announce Type: replace-cross Abstract: Language models usually rely on a subword tokenizer, which ties them to text. Kairos reads raw bytes from six modalities and lets a learned PyramidalCodec group them: it encodes the sequence into parallel views at several patch sizes, runs a Transformer-like backbone on them and decodes back to bytes. The backbone combines bidirectional gated-DeltaNet and window attention with sparse Mixture-of-Experts, and is trained by denoising. We ask whether this assembly optimizes before asking whether it is useful. Seeded memorization tests on one repeated sentence (2--8M parameters), then, on real rows (3.8M parameters), one-example memorization of each modality and a short multimodal training pilot. Codec variants, which also differ in size, give the largest differences: after 600 steps the mean minimum loss goes from 0.017 (patch, 4.9M parameters) to 0.273 (depthwise convolution, 2.0M). The hybrid attention is not separable from window attention alone. Short examples of every modality can be memorized (audio at one scale factor excepted). In the pilot, unseen rows stay near a unigram predictor. The implementation optimizes. These checks show neither generalization nor superiority over tokenizer-based models; the 200M/25M sizing is analytical. Code is available at https://github.com/fabienfrfr/Kairos . Python package at https://pypi.org/project/kairos-fm/ .",
+    "publishedAt": "2026-12-26",
+    "author": "Fabien Furfaro",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2603.21846v4",
+  "fetchedAt": "2026-12-26T08:29:14.940Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2603.21846v4",
+    "title": "Persona-conditioned reinforcement learning for knowledge graph path explanations in drug discovery",
+    "link": "https://arxiv.org/abs/2603.21846",
+    "description": "arXiv:2603.21846v4 Announce Type: replace Abstract: Knowledge graph explanation methods typically optimize a single, shared notion of explanation quality. Experts, however, differ in how they assess evidence, prioritize mechanisms, and judge relevance, meaning that a general-purpose explanation may not provide the evidence an expert finds most informative or convincing. We introduce a framework for generating perspective-conditioned explanations, in which a reinforcement learning agent searches a knowledge graph for explanatory paths and receives rewards from a large language model prompted with an epistemic persona. Personas are obtained by embedding and clustering the qualitative evaluations of experts and synthesizing each cluster into a profile of shared evaluative preferences. We instantiate the framework over a biomedical knowledge graph for drug discovery, deriving personas from expert judgments of drug repurposing and drug-target interaction explanations and evaluating the generated explanations in drug repurposing. Two expert studies, with 11 and 22 biomedical experts, show that the personas capture characteristic patterns of expert judgment, and that perspective-conditioned explanations are preferred over general-purpose explanations in 64.2-76.0% of comparisons and receive higher relevance and validity ratings without sacrificing predictive performance. These findings support the perspective-dependent nature of explanation quality and demonstrate the potential of expert-derived personas to guide knowledge graph explanation generation at scale.",
+    "publishedAt": "2026-12-26",
+    "author": "Susana Nunes, Tiago Guerreiro, Catia Pesquita",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

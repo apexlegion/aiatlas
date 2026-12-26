@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2611.18723v3",
+  "fetchedAt": "2026-12-26T08:29:14.940Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2611.18723v3",
+    "title": "Acting by Intent, Reacting by Sight: Visual Conditioned Reflexes for Real-Time VLM Agents",
+    "link": "https://arxiv.org/abs/2611.18723",
+    "description": "arXiv:2611.18723v3 Announce Type: replace-cross Abstract: Vision-language models (VLMs) offer strong visual reasoning, yet multi-second deliberation acts too late in real-time environments. Without extended thinking, VLM inference is fast, yet struggles to act reliably on a continuous observation stream. Alternatively, VLM-generated scripts run at frame rate, but fixed rules rarely accommodate diverse visual situations. Why not pair the two---using a script to catch the moments that matter and a fast VLM pass to handle the scene? Our insight is that deliberation can prepare both in advance without scripting every response. We present ViCoR (Visually Conditioned Reflexes), where an agent builds visual reflexes by writing concise guides and lightweight Python detectors that monitor every frame even while the planner deliberates. When a detector triggers, a minimal-thinking VLM pass chooses an action from the guide and a motion-annotated local view, turning continuous control into focused visual decisions. Across episodes, the agent compares pre-trigger and post-action frames to refine its detectors and guides without weight updates. Across 34 GameWorld games, ViCoR improves real-time completion and substantially cuts episode duration over VISTA, raising mean progress on the 20 hostile games by 5.5% with Qwen3.8-Flash-Next and 7.5% with GPT-6.2-Sol. We further evaluate visual reflexes across 3D games, turn-based reasoning, and simulated manipulation.",
+    "publishedAt": "2026-12-26",
+    "author": "Qiancheng Zhou, Wenhua Zhang",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

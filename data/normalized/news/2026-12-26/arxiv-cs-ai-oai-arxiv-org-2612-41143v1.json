@@ -1,0 +1,30 @@
+{
+  "type": "news",
+  "slug": "arxiv-cs-ai-oai-arxiv-org-2612-41143v1",
+  "name": "Good Readers Can Be Poor Writers: KV Cache Reuse in Looped Language Models",
+  "summary": "arXiv:2612.41143v1 Announce Type: cross Abstract: A looped Transformer reuses its layers across $R$ passes per token, writing new keys and values (KV) each pass. As each pass reads earlier KV and f...",
+  "description": "arXiv:2612.41143v1 Announce Type: cross Abstract: A looped Transformer reuses its layers across $R$ passes per token, writing new keys and values (KV) each pass. As each pass reads earlier KV and forwards its hidden state, even a discarded pass reshapes later writes, coupling how well a policy reads a cache with the cache it builds. Separating roles on frozen Ouro and ARLoop shows strong reader...",
+  "tags": [
+    "news",
+    "arxiv-cs-ai"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv cs.AI",
+      "href": "https://arxiv.org/abs/2612.41143"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-26",
+      "type": "milestone",
+      "title": "Published",
+      "description": "Posted by arXiv cs.AI.",
+      "href": "https://arxiv.org/abs/2612.41143"
+    }
+  ],
+  "source": "arXiv cs.AI",
+  "publishedAt": "2026-12-26",
+  "expiryAt": "2027-01-25T00:00:00.000Z",
+  "author": "Mengqi Li, Xiao Li"
+}

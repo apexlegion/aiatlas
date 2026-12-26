@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2610.21739v2",
+  "fetchedAt": "2026-12-26T08:29:14.940Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2610.21739v2",
+    "title": "Reliable Knowledge Acquisition for Continual Learning Agents",
+    "link": "https://arxiv.org/abs/2610.21739",
+    "description": "arXiv:2610.21739v2 Announce Type: replace-cross Abstract: Agents with fixed model parameters can learn from experience by reusing knowledge extracted from earlier tasks. Yet even plausible claims can hurt performance when the environment changes or the claims are applied outside their original scope. In a leave-one-entry-out evaluation of four systems on three task streams, harmful entry rates range from 11.7% to 32.7%. We propose RIKA (Reliable Knowledge Acquisition), which extracts factual, conceptual, procedural, and metacognitive knowledge hierarchically. Its Evidence-Based Knowledge Admission (EKA) mechanism uses feedback from the source trajectories and subsequent experience to decide which claims to make available to the agent. This requires no additional validation tasks. Across six task streams from Continual Learning Bench, RIKA achieves the highest aggregate score among the methods compared on each of four model backbones. We release the source code at https://github.com/RunRiotComeOn/RIKA.",
+    "publishedAt": "2026-12-26",
+    "author": "Yixu Huang, Jiaqi W. Ma",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

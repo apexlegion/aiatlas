@@ -1,0 +1,30 @@
+{
+  "type": "news",
+  "slug": "arxiv-cs-ai-oai-arxiv-org-2612-33985v2",
+  "name": "Improving MiniCPM5-1B Reasoning with Dual-Track Distillation, Tiny Giant, and Mosaic Decode",
+  "summary": "arXiv:2612.33985v2 Announce Type: replace Abstract: We train two MiniCPM5-1B students by on-policy distillation using offline reasoning traces from Claude Opus 4.7 and reference solutions from HanR...",
+  "description": "arXiv:2612.33985v2 Announce Type: replace Abstract: We train two MiniCPM5-1B students by on-policy distillation using offline reasoning traces from Claude Opus 4.7 and reference solutions from HanReason Mosaic 228K, respectively. Each student minimizes reverse KL divergence on its own prefixes. Fusing their LoRA updates raises accuracy on MMLU-ProX-Lite-zh from 24.32% to 30.44%. Our Tiny Giant...",
+  "tags": [
+    "news",
+    "arxiv-cs-ai"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv cs.AI",
+      "href": "https://arxiv.org/abs/2612.33985"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-26",
+      "type": "milestone",
+      "title": "Published",
+      "description": "Posted by arXiv cs.AI.",
+      "href": "https://arxiv.org/abs/2612.33985"
+    }
+  ],
+  "source": "arXiv cs.AI",
+  "publishedAt": "2026-12-26",
+  "expiryAt": "2027-01-25T00:00:00.000Z",
+  "author": "Haofeng Guo"
+}

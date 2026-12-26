@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2607.25082v3",
+  "fetchedAt": "2026-12-26T08:29:14.940Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2607.25082v3",
+    "title": "PLATO: Pointer Learner for Agent and Task Openness",
+    "link": "https://arxiv.org/abs/2607.25082",
+    "description": "arXiv:2607.25082v3 Announce Type: replace Abstract: Open agent systems (OASYS) are pervasive in the real world. In these systems, the sets of agents and tasks change over time. Such agent openness (AO) and task openness (TO) pose a fundamental challenge to multi-agent reinforcement learning, which typically assumes fixed state and action spaces. Existing methods address openness partially: padding and masking approaches introduce artificial bounds, while recent graph- or hypergraph-based methods handle one type of openness and make restrictive assumptions. In this paper, we introduce a pointer network-based actor combined with a centralized graph neural network (GNN) critic, trained with multi-agent proximal policy optimization under a centralized training and decentralized execution schema. In this method, which we refer to as Pointer Learner for Agent and Task Openness (PLATO), the pointer-based actor yields distributions directly over the current task set. This directly supports changing action spaces without masking or retraining. Our GNN critic encodes agent-task interactions as a graph that changes its topology with task and agent compositions. Together, these components reason about AO and TO while avoiding the boundedness of existing approaches. We formalize PLATO using a task- and agent-open Markov game (TaAgO-MG), generalizing prior task-open formalisms, and we prove that it is well defined over the resulting unbounded state and action spaces. We evaluate PLATO on the wildfire suppression domain available in the testbed Methods for Open Agent Systems Evaluation Initiative (MOASEI), a set of environments designed for open multi-agent system evaluation. We demonstrate strong performance and more consistent zero-shot generalization than state-of-the-art baselines for OASYS.",
+    "publishedAt": "2026-12-26",
+    "author": "Alireza Saleh Abadi, Leen-Kiat Soh, Daniel Alan Redder, Adam Eck, Prashant Doshi",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2612.39830v1",
+  "fetchedAt": "2026-12-26T08:29:14.940Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2612.39830v1",
+    "title": "RSE: Reasoning-Snapshot Multi-Embedding for E-Commerce Ad Video Representation",
+    "link": "https://arxiv.org/abs/2612.39830",
+    "description": "arXiv:2612.39830v1 Announce Type: cross Abstract: E-commerce advertising videos are organized around a selling intent rather than an event narrative, and their retrieval calls for cross-modal judgments at multiple granularities. This poses two challenges for multimodal representation learning. The first is a domain gap: the domain semantics and task forms of e-commerce ad retrieval extend beyond the coverage of general-purpose video representations. The second is a mismatch between hierarchical ad understanding and flat representation: understanding progresses from product evidence through content structure and commercial claim to an overall message, whereas existing embedders, including reasoning-augmented ones, supervise only the final global vector. To address both, we construct EAV-Bench, a domain-specific retrieval benchmark spanning four capability axes, nine sub-tasks and eleven dimensions, and propose RSE (Reasoning-Snapshot Multi-Embedding). RSE reads snapshot embeddings at the boundaries of a structured reasoning chain, gives each direct retrieval supervision, and lets an instruction-only router merge them into a single retrieval vector. Supervised routed snapshot training is followed by reward-driven retrieval-reward alignment, which aligns generation with the representation objective. On EAV-Bench, RSE achieves the best overall performance among the evaluated systems, exceeding Qwen3-VL-Embedding-8B in mean R@1 by $45.6\\%$ in relative terms. In an industrial short-video advertising system, it raises search-tag HitRate@5 by $4.6\\%$, while online test records $14.3\\%$ more clicks on newly added tags. Code and data will be released upon publication.",
+    "publishedAt": "2026-12-26",
+    "author": "Jiajun Chen, Congcong Li, Liang Wu, Yiman Hu, Jian Xu, Bo Zheng, Yangyang Wu, Xiaoye Miao",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

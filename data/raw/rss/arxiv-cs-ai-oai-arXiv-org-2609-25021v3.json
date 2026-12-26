@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2609.25021v3",
+  "fetchedAt": "2026-12-26T08:29:14.940Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2609.25021v3",
+    "title": "Addressed as an AI: The Input Format Decides Whether Language Models Describe Themselves as AI",
+    "link": "https://arxiv.org/abs/2609.25021",
+    "description": "arXiv:2609.25021v3 Announce Type: replace-cross Abstract: Benchmarks score what language models say about themselves, and research on introspection and model welfare treats these self-reports as evidence. We show that the most common self-report -- identifying as an AI and disclaiming inner states or abilities (\"As an AI, I don't have feelings\") -- depends on whether the input addresses the model as an AI. Across 16 open instruction-tuned models, the same 200 questions elicit disclaimers nearly as often in a plain User:/Assistant: dialogue as in the chat template (0.59 vs. 0.61), but far less often in an A:/B: dialogue (0.12), even among long, on-topic answers. The trigger is what the addressee's name denotes: Robot: and Computer:, which are not chat role labels, work as well as Assistant:, and AI-denoting names raise disclaimers over human names across all 16 models. Explicit framing is asymmetric: a framing line turns a neutral addressee into an AI far more easily than it turns an Assistant into a person, whereas a persona system prompt removes most disclaimers. Base models rarely exhibit this link; instead, supervised fine-tuning ties it to the chat template, and in controlled fine-tuning its strength scales with the share of examples where the assistant calls itself an AI rather than with style-matched refusal data. Evaluations inherit this sensitivity selectively: applying the chat template shifts a self-awareness benchmark by +0.14 -- even with the harness's answer cue held fixed -- and reorders 16 models (Kendall $\\tau = 0.48$), whereas situational-awareness accuracy and forced-choice agreement with welfare-relevant statements do not shift in the same way. Self-report studies should report and vary the input format.",
+    "publishedAt": "2026-12-26",
+    "author": "J\\k{e}drzej Maczan",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

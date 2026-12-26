@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2611.32884v3",
+  "fetchedAt": "2026-12-26T08:29:14.940Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2611.32884v3",
+    "title": "Lazy Agents Answer Too Early: Reinforcement Learning with Verifiable Beliefs Teaches Them to Gather Evidence First",
+    "link": "https://arxiv.org/abs/2611.32884",
+    "description": "arXiv:2611.32884v3 Announce Type: replace Abstract: AI agents on long-horizon tasks often commit to an answer before they have enough evidence, a behavior called laziness. They do so even when their stated belief allows several answers. On the same turn, a lucky guess earns the same outcome reward as a well-supported correct answer. We propose Reinforcement Learning with Verifiable Beliefs (RLVB), which uses the simulator's exact posterior only during training. RLVB rewards agents for gathering evidence while several answers remain possible and for committing once the evidence is sufficient. It needs no judge, critic, or reward model. We introduce Pro-Worlds, a visual puzzle benchmark where agents view a large world through a small window and must decide when they have seen enough. We evaluate four vision-language models on five benchmarks, four unseen in training. With standard move budgets on the three main benchmarks, RLVB improves all three smaller models in all nine settings. Mean gains over the base models are 17.1 percentage points with policy gradient and 11.0 with expectation maximization. With 150 moves, RLVB outperforms the base model with a belief line and PPO with an LLM-judged reward in all nine settings by 21.4 and 16.5 percentage points on average, respectively. Its mean Pro-Worlds accuracy rises from 30.2% to 50.6%. On Qwen3.8-27B, mean gains across the three main benchmarks are 8.6 points over the base model and 4.9 over the base model with a belief line. CodeARC accuracy rises from 66.3% to 82.9%. RLVB gains most when the base agent answers early and more moves can still reveal the answer. On Pro-Worlds with 150 moves, RLVB gives only 1 to 2% of its answers with moves left, insufficient evidence and no conclusion in its belief line, compared with 59 to 94% for the smaller base models with a belief line. With RLVB, agents learn to distinguish a plausible answer from one supported by sufficient evidence.",
+    "publishedAt": "2026-12-26",
+    "author": "Richmond Sin Jing Xuan, Peilin Feng, Wenbin Wang, Soujanya Poria",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

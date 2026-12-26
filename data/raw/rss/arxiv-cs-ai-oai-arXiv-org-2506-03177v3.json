@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2506.03177v3",
+  "fetchedAt": "2026-12-26T08:29:14.940Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2506.03177v3",
+    "title": "Deep Learning-Based Breast Cancer Detection in Mammography: A Multi-Center Validation Study in Thai Population",
+    "link": "https://arxiv.org/abs/2506.03177",
+    "description": "arXiv:2506.03177v3 Announce Type: replace-cross Abstract: This study presents a deep learning system for breast cancer detection in mammography, developed using a modified EfficientNetV2-S architecture with enhanced attention mechanisms. The model was trained on mammograms from a major Thai medical center and validated on three distinct datasets: an in-domain test set (9,421 cases), a biopsy-confirmed set (883 cases), and an out-of-domain generalizability set (761 cases) collected from two different hospital networks. The model achieved AUROCs of 0.89 for detecting radiologist-assessed suspicious findings in the in-domain set, 0.96 for biopsy-confirmed cancer, and 0.94 for the out-of-domain set; these reflect three different endpoints and case mixes rather than a performance progression. The system's lesion localization capability, evaluated using the Lesion Localization Fraction (LLF) and Non-Lesion Localization Fraction (NLF), demonstrated robust performance in identifying suspicious regions. Agreement with radiologists, measured by concordance tests, was substantial: 83.5% classification and 84.0% localization concordance for biopsy-confirmed cases, and 78.1% classification and 79.6% localization concordance for out-of-domain cases. The expert radiologists' acceptance rate (including auto-accepted concordant cases) averaged 96.7% for biopsy-confirmed cases and 89.3% for out-of-domain cases. The system achieved a System Usability Scale score of 74.17 at the source hospital and 69.20 at validation hospitals, indicating good usability at the source hospital and acceptable usability, near the scale average of roughly 68, at the validation hospitals. These results demonstrate strong standalone detection and localization performance and high radiologist acceptance, supporting the model's potential to assist mammogram interpretation and enhance breast cancer screening workflows, pending prospective reader studies.",
+    "publishedAt": "2026-12-26",
+    "author": "Isarun Chamveha, Supphanut Chaiyungyuen, Sasinun Worakriangkrai, Nuttawadee Prasawang, Warasinee Chaisangmongkon, Pornpim Korpraphong, Voraparee Suvannarerg, Shanigarn Thiravit, Chalermdej Kannawat, Kewalin Rungsinaporn, Suwara Issaragrisil, Payia Chadbunchachai, Pattiya Gatechumpol, Chawiporn Muktabhant, Patarachai Sereerat",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

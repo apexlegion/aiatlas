@@ -1,0 +1,30 @@
+{
+  "type": "news",
+  "slug": "arxiv-cs-ai-oai-arxiv-org-2604-00733v3",
+  "name": "Spectral Compact Training: Memory-Efficient Training via Permanent Truncated SVD and Stiefel QR Retraction, with Negative Results on Pretrained Models",
+  "summary": "arXiv:2604.00733v3 Announce Type: replace-cross Abstract: Spectral Compact Training (SCT) stores every weight matrix as permanent truncated SVD factors, W = U diag(s) V^T, never builds the dense ma...",
+  "description": "arXiv:2604.00733v3 Announce Type: replace-cross Abstract: Spectral Compact Training (SCT) stores every weight matrix as permanent truncated SVD factors, W = U diag(s) V^T, never builds the dense matrix, and retracts U and V onto the Stiefel manifold by QR after each optimizer step. This revision (v3) keeps the original memory benchmarks, corrects our earlier reading of the convergence gap, and...",
+  "tags": [
+    "news",
+    "arxiv-cs-ai"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv cs.AI",
+      "href": "https://arxiv.org/abs/2604.00733"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-26",
+      "type": "milestone",
+      "title": "Published",
+      "description": "Posted by arXiv cs.AI.",
+      "href": "https://arxiv.org/abs/2604.00733"
+    }
+  ],
+  "source": "arXiv cs.AI",
+  "publishedAt": "2026-12-26",
+  "expiryAt": "2027-01-25T00:00:00.000Z",
+  "author": "Bj\\\"orn Roman Kohlberger (EctoSpace, Dublin, Ireland)"
+}

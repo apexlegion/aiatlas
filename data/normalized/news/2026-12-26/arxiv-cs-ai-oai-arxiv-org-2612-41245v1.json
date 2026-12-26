@@ -1,0 +1,30 @@
+{
+  "type": "news",
+  "slug": "arxiv-cs-ai-oai-arxiv-org-2612-41245v1",
+  "name": "Reversing the Matthew Split in KV Retention",
+  "summary": "arXiv:2612.41245v1 Announce Type: new Abstract: KV pairs are evicted once the cache exceeds its budget--a common practice in long-context serving. Existing compression methods default to greedy evi...",
+  "description": "arXiv:2612.41245v1 Announce Type: new Abstract: KV pairs are evicted once the cache exceeds its budget--a common practice in long-context serving. Existing compression methods default to greedy eviction on a single metric (e.g., accumulated attention). We observe that this greedy rule produces a bipolar \"Matthew split\" quality distribution: some retain or even surpass the uncompressed baseline,...",
+  "tags": [
+    "news",
+    "arxiv-cs-ai"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv cs.AI",
+      "href": "https://arxiv.org/abs/2612.41245"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-26",
+      "type": "milestone",
+      "title": "Published",
+      "description": "Posted by arXiv cs.AI.",
+      "href": "https://arxiv.org/abs/2612.41245"
+    }
+  ],
+  "source": "arXiv cs.AI",
+  "publishedAt": "2026-12-26",
+  "expiryAt": "2027-01-25T00:00:00.000Z",
+  "author": "GuoLi Wu, Zeyi Wen"
+}

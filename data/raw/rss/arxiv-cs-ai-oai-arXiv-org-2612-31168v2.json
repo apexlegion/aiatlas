@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2612.31168v2",
+  "fetchedAt": "2026-12-26T08:29:14.940Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2612.31168v2",
+    "title": "General Intelligence versus Market Data in Agentic Commerce: Evidence from Bargaining on eBay",
+    "link": "https://arxiv.org/abs/2612.31168",
+    "description": "arXiv:2612.31168v2 Announce Type: replace-cross Abstract: In agentic commerce, AI agents make strategic decisions in markets on people's behalf. What makes an agent good at them: the general intelligence of a frontier model, or knowledge of the particular market? We study this question in bargaining on eBay's Best Offer platform. Using millions of bargaining sessions, we fine-tune a language model to clone how buyers and sellers bargain and what they write, and we use this clone of the market to bound traders' unobserved reservation prices, to put frontier large language models (LLMs) in the place of human traders, and to train a small bargaining agent of our own by reinforcement learning. Frontier LLMs bargain about as well as human sellers, and the strongest of them better than human buyers. Yet a small four-billion-parameter model trained against the clone outperforms every frontier LLM, and the human traders, on both sides of the market. Its edge is knowledge of the market, not tougher bargaining: as a seller, it closes more deals than human sellers and frontier models alike, and so raises the surplus of both sides rather than shifting it. Good AI bargaining is thus likely to be cheap and widespread, and a market's private data are likely to earn rents in the agentic economy that general intelligence does not compete away.",
+    "publishedAt": "2026-12-26",
+    "author": "Matt Backus, Dirk Bergemann, Soheil Ghili, Jianliang He, Xinyang Hu, Ralvi Isufaj, Nitzan Mekel-Bobrov, Alex Nus, Bruce Wen, Zhuoran Yang",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

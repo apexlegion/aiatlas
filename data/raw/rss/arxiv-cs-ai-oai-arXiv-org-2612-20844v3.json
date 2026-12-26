@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2612.20844v3",
+  "fetchedAt": "2026-12-26T08:29:14.940Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2612.20844v3",
+    "title": "Delta-Softmax Attention: Unbounded Recall with Key-Selective Erasure and Constant-Memory Scaling",
+    "link": "https://arxiv.org/abs/2612.20844",
+    "description": "arXiv:2612.20844v3 Announce Type: replace-cross Abstract: Long-context reasoning must keep persistent facts accessible while discarding overwritten states and closed drafts. Yet append-only attention grows memory linearly, fixed-size recurrences hit a strict rank ceiling, and decaying attention weakens persistent facts. We present Delta-Softmax Attention, making full attention key-selectively erasable. A thresholded cosine kernel gives exponential interference-free capacity with exact zero decay on co-aged facts. Page-aligned erasure and Survival-Time RoPE convert training decay into physical page removal, unlocking 0.0 B/tok 3:1 hybrids and doubling the test-time scaling log-slope in decoding cost. Delta-Softmax solves super-rank overwriting and preserves or lowers pretraining perplexity at reduced KV. On frozen Qwen3.5-9B (+0.38% parameters), Zero-LoRA and Reinforcement Learning for Selective Erasure (RLSE) beat full memory in a 2048 MB pool (54.87% vs. 53.28% on LongBench v2) and shrink 256K state 12.0x in a 640 MB attention pool at 0.0 B/tok.",
+    "publishedAt": "2026-12-26",
+    "author": "Ping Guo, Tiantian Zhang, Rui Zhang, Xiaotian Song, Xi Lin, Mingxuan Yuan",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

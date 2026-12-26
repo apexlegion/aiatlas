@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2610.27921v2",
+  "fetchedAt": "2026-12-26T08:29:14.940Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2610.27921v2",
+    "title": "Quantum-JEPA: Quantum Born Priors for Latent-Action JEPA World Models",
+    "link": "https://arxiv.org/abs/2610.27921",
+    "description": "arXiv:2610.27921v2 Announce Type: replace Abstract: Joint-Embedding Predictive Architectures (JEPAs) offer a promising approach to learning world models by predicting future states in representation space. However, modelling uncertainty remains challenging when multiple plausible futures are consistent with the same observation. Quantum circuit Born machines (QCBMs) offer an alternative approach to generative modelling, in which quantum interference shapes a probability distribution that can be sampled directly through measurement. We introduce Quantum-JEPA, a stochastic JEPA framework that incorporates a conditional QCBM as a generative prior over latent actions. Each sampled action guides a shared predictor towards a possible future representation. We develop a joint quantum-classical training scheme that optimizes the quantum prior through the predictive quality of its samples, without requiring latent-action supervision. Across two controlled multimodal prediction benchmarks, our experiments demonstrate that Quantum-JEPA learns diverse, context-dependent future distributions. The quantum prior achieves competitive predictive performance against classical generative priors, with fewer trainable parameters than several comparably accurate alternatives. We further demonstrate hybrid inference on a real quantum processor, retaining broad coverage of possible futures despite hardware-induced changes in their frequencies. These findings establish the feasibility of trainable quantum generative priors for world models and motivate further investigation of their potential for modelling complex future distributions.",
+    "publishedAt": "2026-12-26",
+    "author": "Zhiyuan Liu, Sicheng Liu, Haiyu Wu",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

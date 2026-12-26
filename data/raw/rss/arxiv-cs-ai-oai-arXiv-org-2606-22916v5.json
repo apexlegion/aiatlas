@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2606.22916v5",
+  "fetchedAt": "2026-12-26T08:29:14.940Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2606.22916v5",
+    "title": "Intent-Governed Tool Authorization for AI Agents",
+    "link": "https://arxiv.org/abs/2606.22916",
+    "description": "arXiv:2606.22916v5 Announce Type: replace Abstract: Intent-governed tool authorization constrains AI agents by deriving a certificate from the user's request, narrowing visible tools, and checking call arguments. We separate these components in AgentDojo with automatic approval and no human review. Payload bounds taken from the user's words lower attack success when added to AgentDojo's per-tool filter: on banking, gpt-oss-120b changes from 29/144 to 15/144 in one run and from 23/144 to 18/144 in a second; llama-3.3-70b-instruct changes from 20/144 to 10/144. Several paired comparisons are not significant, so the evidence rests on direction across runs and on rejected object-redirection calls. Intent-class narrowing provides no advantage over per-tool filtering and performs worse when one class exposes many tools. False denials from the bounds-only condition arise from certificate extraction errors. The working mechanism is in the same family as Progent and DRIFT, which already report benefits from task-derived argument constraints over tool filtering. Our contribution is to separate narrowing from bounds and identify which component helps and why it fails. We retain the formal static-policy non-expansion property and OpenPort mapping, correct v4's harness-dependent results, and repair a gate/executor parsing discrepancy. For a second built-in attack, overall paired differences are not significant, but bounds rejected four of the five named-object redirections that Tool filter allowed, with no false denials. The code, logs, and per-episode results are available from the authors on request.",
+    "publishedAt": "2026-12-26",
+    "author": "Genliang Zhu, Chu Wang, Ziyuan Wang, Xiaobo Chen",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

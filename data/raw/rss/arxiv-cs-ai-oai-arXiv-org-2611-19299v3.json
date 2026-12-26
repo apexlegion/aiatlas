@@ -1,13 +1,13 @@
 {
   "source": "rss",
   "sourceId": "arxiv-cs-ai:oai:arXiv.org:2611.19299v3",
-  "fetchedAt": "2026-12-25T08:51:23.420Z",
+  "fetchedAt": "2026-12-26T08:29:14.940Z",
   "data": {
     "guid": "arxiv-cs-ai:oai:arXiv.org:2611.19299v3",
     "title": "Adding Tasks to Distilled LLM Workflows",
     "link": "https://arxiv.org/abs/2611.19299",
     "description": "arXiv:2611.19299v3 Announce Type: replace Abstract: Intermediate messages in a language model workflow can support tasks that were unspecified when the workflow was built. Distillation can eliminate the cost of generating these messages, but it also removes the input a new module would read. We train a student to predict the embedding of each message. A developer can then train classifiers on a separate archive of labeled texts encoded in the same space and attach them unchanged to the frozen student. In a multilingual assistant, one set of classifiers trained on English MTOP requests transfers to five language-specific students trained on MASSIVE. What do the messages retain beyond the original service and intent scores? In an exploratory analysis, we keep only directions orthogonal to both original classifiers' weights. The new classifiers still identify which of two requests with the same intent contains a given slot with 77.05% mean ranking accuracy. These degrees of freedom also let us adjust the shared message for new tasks. Preserving every routing score, we improve new intent accuracy by 6.15 percentage points over the unadjusted message.",
-    "publishedAt": "2026-12-25",
+    "publishedAt": "2026-12-26",
     "author": "Zhiyang Niu, Huayuan Shen, Chuanjie Li, Mengmeng Zhao, Jiajia Zhang",
     "feedId": "arxiv-cs-ai",
     "source": "arXiv cs.AI"

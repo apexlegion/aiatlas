@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2612.27533v2",
+  "fetchedAt": "2026-12-26T08:29:14.940Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2612.27533v2",
+    "title": "The Information Cost of Finite-Alphabet Policy Evaluation",
+    "link": "https://arxiv.org/abs/2612.27533",
+    "description": "arXiv:2612.27533v2 Announce Type: replace Abstract: What must an experiment retain when outcomes arrive after the data used to choose actions have expired? We study policy comparisons from pooled counts of a finite label assigned before each binary outcome. A policy minimizing variance with complete records can force a larger alphabet than a policy designed for the available storage. We prove a one-bit lower bound for arbitrary measurable contexts and all estimators, including biased nonlinear rules. In a two-step experiment with 100,000 observations, the full-record optimum requires three labels at a scaled mean squared error ceiling of four. Equal allocation requires only two. At a tighter relative tolerance of $1/64$, a family with $b$ rare branches requires exactly $2b+3$ labels at sufficiently large finite samples, while moving at most $1/512$ of the occupancy mass reduces the minimum to five. We bound the frozen minimum to within two labels at every sample size. We also characterize unbiased identification under transition uncertainty and derive trace-risk rates for simultaneous comparisons at fixed rank. On over one million held-out recommendation impressions, allocating unused four-bit codes across item tiers reduced conditional encoding variance by about 75\\%. In six simulated environments, minimizing worst calibration regret improved protection on the specified model grid but could increase error outside it.",
+    "publishedAt": "2026-12-26",
+    "author": "Kourosh Shahnazari",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}
