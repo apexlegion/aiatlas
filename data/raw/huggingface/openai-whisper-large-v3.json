@@ -1,7 +1,7 @@
 {
   "source": "huggingface",
   "sourceId": "openai/whisper-large-v3",
-  "fetchedAt": "2026-12-26T08:29:13.173Z",
+  "fetchedAt": "2026-12-27T08:35:24.998Z",
   "data": {
     "_id": "654a84cadff2f49007ce6c37",
     "id": "openai/whisper-large-v3",
@@ -123,8 +123,8 @@
       "deploy:sagemaker",
       "region:us"
     ],
-    "downloads": 2973995,
-    "likes": 6588,
+    "downloads": 2946840,
+    "likes": 6591,
     "modelId": "openai/whisper-large-v3",
     "author": "openai",
     "sha": "06f233fe06e710322aca913c1bc4249a0d71fce1",
@@ -347,8 +347,9 @@
     "spaces": [
       "hf-audio/open_tts_leaderboard",
       "openai/whisper",
-      "hf-audio/whisper-large-v3",
       "fastgpu/vram-and-gpu-cost-calculator",
+      "hugging-apps/llm-jp-live-v1",
+      "hf-audio/whisper-large-v3",
       "embedl/hfviewer",
       "elmresearchcenter/open_universal_arabic_asr_leaderboard",
       "devilent2/whisper-v3-zero",
@@ -443,8 +444,7 @@
       "ajd12342/paraspeechcaps",
       "gopal7093/telugu-asr",
       "khoaliamle/Interview_AI",
-      "links-ads/multimodal_emotion_recognition",
-      "ganga4364/stt-tibetan"
+      "links-ads/multimodal_emotion_recognition"
     ],
     "createdAt": "2023-11-07T18:41:14.000Z",
     "safetensors": {
