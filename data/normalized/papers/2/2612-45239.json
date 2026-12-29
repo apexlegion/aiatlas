@@ -1,0 +1,39 @@
+{
+  "type": "paper",
+  "slug": "2612-45239",
+  "name": "OmniRUA: A Unified Model for Real-Time and Full-Duplex Robot-Use Agents",
+  "summary": "Multimodal foundation models still operate in a stop-and-wait, half-duplex cycle, staying blind and deaf between requests. Chaining separate speech, vision, and planning models fragments shared con...",
+  "description": "Multimodal foundation models still operate in a stop-and-wait, half-duplex cycle, staying blind and deaf between requests. Chaining separate speech, vision, and planning models fragments shared context and compounds noisy transcription errors, whereas running every layer on every frame is too slow and grows key-value (KV) caches linearly. Unifying continuous monitoring, native speech interruption, and bounded memory inside one model causes three failures: unstable speech training from mismatched modality scales, incomplete KV caches when early exit skips upper layers, and falsely claiming u...",
+  "tags": [
+    "arxiv",
+    "cs.RO"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv abstract",
+      "href": "https://arxiv.org/abs/2612.45239v1"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-28",
+      "type": "paper",
+      "title": "Published on arXiv",
+      "description": "Listed in category cs.RO.",
+      "href": "https://arxiv.org/abs/2612.45239v1"
+    }
+  ],
+  "authors": [
+    "Yixiang Zhu",
+    "Chenxi Xu",
+    "Jiangtao Xu",
+    "Yonghan Jiang",
+    "Ruilong Wu",
+    "Yusong Hu",
+    "Xinyu Chen"
+  ],
+  "paperId": "2612.45239",
+  "category": "cs.RO",
+  "publishedAt": "2026-12-28",
+  "abstract": "Multimodal foundation models still operate in a stop-and-wait, half-duplex cycle, staying blind and deaf between requests. Chaining separate speech, vision, and planning models fragments shared context and compounds noisy transcription errors, whereas running every layer on every frame is too slow and grows key-value (KV) caches linearly. Unifying continuous monitoring, native speech interruption, and bounded memory inside one model causes three failures: unstable speech training from mismatched modality scales, incomplete KV caches when early exit skips upper layers, and falsely claiming u..."
+}

@@ -1,0 +1,38 @@
+{
+  "type": "paper",
+  "slug": "2612-45385",
+  "name": "LexA: Scaling Language Model Adaptation Beyond GPU Memory",
+  "summary": "Parameter-efficient fine-tuning (PEFT) enables adaptation of pretrained language models, but scaling trainable capacity typically increases GPU memory costs. We introduce LexA, a CPU-backed lexical...",
+  "description": "Parameter-efficient fine-tuning (PEFT) enables adaptation of pretrained language models, but scaling trainable capacity typically increases GPU memory costs. We introduce LexA, a CPU-backed lexical adapter that scales post-training capacity through a CPU-resident embedding bank coupled with a compact GPU-resident module. LexA selects informative lexical patterns from the adaptation corpus and integrates their embeddings into the frozen backbone through context-dependent gating. Predictable lexical addressing enables early prefetching and fine-grained CPU-GPU transfers, while sparse access a...",
+  "tags": [
+    "arxiv",
+    "cs.CL"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv abstract",
+      "href": "https://arxiv.org/abs/2612.45385v1"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-28",
+      "type": "paper",
+      "title": "Published on arXiv",
+      "description": "Listed in category cs.CL.",
+      "href": "https://arxiv.org/abs/2612.45385v1"
+    }
+  ],
+  "authors": [
+    "Woomin Song",
+    "JB Kim",
+    "Daewon Choi",
+    "Saket Dingliwal",
+    "Jinwoo Shin",
+    "Aram Galstyan"
+  ],
+  "paperId": "2612.45385",
+  "category": "cs.CL",
+  "publishedAt": "2026-12-28",
+  "abstract": "Parameter-efficient fine-tuning (PEFT) enables adaptation of pretrained language models, but scaling trainable capacity typically increases GPU memory costs. We introduce LexA, a CPU-backed lexical adapter that scales post-training capacity through a CPU-resident embedding bank coupled with a compact GPU-resident module. LexA selects informative lexical patterns from the adaptation corpus and integrates their embeddings into the frozen backbone through context-dependent gating. Predictable lexical addressing enables early prefetching and fine-grained CPU-GPU transfers, while sparse access a..."
+}
