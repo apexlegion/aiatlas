@@ -1,0 +1,38 @@
+{
+  "type": "paper",
+  "slug": "2612-47157",
+  "name": "Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med",
+  "summary": "Automated multilabel thoracic disease classification has substantial clinical value, yet multimodal data and patient privacy constraints complicate AI deployment. We present a federated multimodal...",
+  "description": "Automated multilabel thoracic disease classification has substantial clinical value, yet multimodal data and patient privacy constraints complicate AI deployment. We present a federated multimodal learning framework for classifying 14 thoracic conditions using chest X-rays, free-text radiology reports, and structured patient metadata from MIMIC-CXR-JPG, MIMIC-CXR, and MIMIC-IV. We systematically benchmark two embedding pipelines across seven federated aggregation strategies (FedAvg, SCAFFOLD, FedProx, FedNova, FedAdam, FedYogi, and FedAdagrad): a baseline combining independent unimodal enco...",
+  "tags": [
+    "arxiv",
+    "cs.LG"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv abstract",
+      "href": "https://arxiv.org/abs/2612.47157v1"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-29",
+      "type": "paper",
+      "title": "Published on arXiv",
+      "description": "Listed in category cs.LG.",
+      "href": "https://arxiv.org/abs/2612.47157v1"
+    }
+  ],
+  "authors": [
+    "Deepti Gupta",
+    "Lulu Xie",
+    "Akshay Mhatre",
+    "Noujoud Nader",
+    "Lavanya Elluria",
+    "Jia Zou"
+  ],
+  "paperId": "2612.47157",
+  "category": "cs.LG",
+  "publishedAt": "2026-12-29",
+  "abstract": "Automated multilabel thoracic disease classification has substantial clinical value, yet multimodal data and patient privacy constraints complicate AI deployment. We present a federated multimodal learning framework for classifying 14 thoracic conditions using chest X-rays, free-text radiology reports, and structured patient metadata from MIMIC-CXR-JPG, MIMIC-CXR, and MIMIC-IV. We systematically benchmark two embedding pipelines across seven federated aggregation strategies (FedAvg, SCAFFOLD, FedProx, FedNova, FedAdam, FedYogi, and FedAdagrad): a baseline combining independent unimodal enco..."
+}

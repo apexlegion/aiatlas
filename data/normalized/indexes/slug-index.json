@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T09:21:54.115Z",
+  "generatedAt": "2026-12-30T09:12:12.311Z",
   "entries": {
     "automatic1111-stable-diffusion-webui": {
       "slug": "automatic1111-stable-diffusion-webui",
@@ -176,224 +176,246 @@
         "python"
       ]
     },
-    "2612-45214": {
-      "slug": "2612-45214",
-      "typedId": "paper/2612-45214",
-      "name": "SteMy: Designing Agentic AI to Support Biology Lab Workflows",
+    "2612-47006": {
+      "slug": "2612-47006",
+      "typedId": "paper/2612-47006",
+      "name": "MemResidue: Measuring Risk Propagation in Evolving Agent Memory",
       "type": "paper",
-      "summary": "Agentic AI is increasingly capable of supporting scientific work, yet how such agents should fit the situated, longitudinal, and physically constrained nature of laboratory research remains unclear...",
-      "tags": [
-        "arxiv",
-        "cs.HC"
-      ]
-    },
-    "2612-45225": {
-      "slug": "2612-45225",
-      "typedId": "paper/2612-45225",
-      "name": "GreenEdge: A Modular Platform for Environmental Data Collection and NDVI Edge Inferencing",
-      "type": "paper",
-      "summary": "The Normalized Difference Vegetation Index (NDVI) is widely used to assess vegetation density and health, often in combination with environmental parameters such as ambient temperature and air qual...",
-      "tags": [
-        "arxiv",
-        "cs.DC"
-      ]
-    },
-    "2612-45237": {
-      "slug": "2612-45237",
-      "typedId": "paper/2612-45237",
-      "name": "SolidGeoGen: Advancing Multimodal Solid-Geometry and Spatial Reasoning through Verifiable Symbolic Generation",
-      "type": "paper",
-      "summary": "Solid geometry requires multimodal large language models (MLLMs) to jointly interpret 3D structures and perform mathematical and spatial reasoning, yet high-quality data with aligned diagrams and v...",
+      "summary": "Persistent memory reuses experience across tasks, creating a channel for risk to travel across memory updates. A safe current outcome can coexist with memory that retains source-related risk. We ca...",
       "tags": [
         "arxiv",
         "cs.AI"
       ]
     },
-    "2612-45238": {
-      "slug": "2612-45238",
-      "typedId": "paper/2612-45238",
-      "name": "Reinforcement Learning for Diffusion LLMs via Energy-Based Gibbs Alignment",
+    "2612-47009": {
+      "slug": "2612-47009",
+      "typedId": "paper/2612-47009",
+      "name": "Russian and Brazilian draughts are solved",
       "type": "paper",
-      "summary": "Diffusion Large Language Models (dLLMs) have emerged as a promising non-autoregressive paradigm for text generation, offering parallel decoding and bidirectional context modeling. However, aligning...",
-      "tags": [
-        "arxiv",
-        "cs.LG"
-      ]
-    },
-    "2612-45239": {
-      "slug": "2612-45239",
-      "typedId": "paper/2612-45239",
-      "name": "OmniRUA: A Unified Model for Real-Time and Full-Duplex Robot-Use Agents",
-      "type": "paper",
-      "summary": "Multimodal foundation models still operate in a stop-and-wait, half-duplex cycle, staying blind and deaf between requests. Chaining separate speech, vision, and planning models fragments shared con...",
-      "tags": [
-        "arxiv",
-        "cs.RO"
-      ]
-    },
-    "2612-45247": {
-      "slug": "2612-45247",
-      "typedId": "paper/2612-45247",
-      "name": "Millisecond Retrieval, Second-Scale Answers: Measuring and Reducing Latency in Hybrid Document-Tabular RAG",
-      "type": "paper",
-      "summary": "We measure where the response time of a hybrid retrieval-augmented generation (RAG) system goes, and reduce it. Moqtarineen, whose name means coupled or linked together in Arabic, is a high-perform...",
-      "tags": [
-        "arxiv",
-        "physics.geo-ph"
-      ]
-    },
-    "2612-45258": {
-      "slug": "2612-45258",
-      "typedId": "paper/2612-45258",
-      "name": "EvilBench:Benchmarking Autonomous Red-Team Agents on Real-World Business Consequences",
-      "type": "paper",
-      "summary": "Can autonomous red-team agents translate technical compromise into concrete business consequences? An agent may modify a supplier's bank details yet fail to redirect a single payment because it mis...",
+      "summary": "We prove that both Russian and Brazilian draughts, two relatives of checkers, are draws: From the starting position, neither player can force a win. For each game, a computer search linked the star...",
       "tags": [
         "arxiv",
         "cs.AI"
       ]
     },
-    "2612-45266": {
-      "slug": "2612-45266",
-      "typedId": "paper/2612-45266",
-      "name": "LARGE-TRE: Robot Task Planning with Behavior Trees through Large Language Model Fine-Tuning and Genetic Programming",
+    "2612-47016": {
+      "slug": "2612-47016",
+      "typedId": "paper/2612-47016",
+      "name": "Bounded Visual-Token Memory for Streaming VLMs: Structural Priors, Granularity, and Readout Dilution",
       "type": "paper",
-      "summary": "Autonomous robots operating in unpredictable environments need to generate effective task plans quickly. However, automatically producing high-quality plans for complex tasks remains challenging. T...",
-      "tags": [
-        "arxiv",
-        "cs.RO"
-      ]
-    },
-    "2612-45268": {
-      "slug": "2612-45268",
-      "typedId": "paper/2612-45268",
-      "name": "An $H$-space structure on $S^7$ in homotopy type theory",
-      "type": "paper",
-      "summary": "We describe a successful autoformalization of an untruncated $H$-space structure on $S^7$ in the setting of agda-unimath, a major library of formal proofs in homotopy type theory.",
-      "tags": [
-        "arxiv",
-        "cs.LO"
-      ]
-    },
-    "2612-45269": {
-      "slug": "2612-45269",
-      "typedId": "paper/2612-45269",
-      "name": "Decorum: Rule Evolution in Multi-Agent Forums",
-      "type": "paper",
-      "summary": "Recent work has found that teams of LLM agents can far outperform single agents at a wide range of tasks, yet it remains unclear what is the optimal way to organize these teams of agents. Automated...",
-      "tags": [
-        "arxiv",
-        "cs.MA"
-      ]
-    },
-    "2612-45280": {
-      "slug": "2612-45280",
-      "typedId": "paper/2612-45280",
-      "name": "The Cost of Autonomy for AI Agents with Hidden Errors",
-      "type": "paper",
-      "summary": "AI agents are starting to make many decisions on their own, such as approving payments or changing bookings, and they often get no sign when a decision is wrong. We ask how such an agent can act on...",
-      "tags": [
-        "arxiv",
-        "cs.AI"
-      ]
-    },
-    "2612-45303": {
-      "slug": "2612-45303",
-      "typedId": "paper/2612-45303",
-      "name": "Q-PAIR: Questions as Predictions for Acquiring and Integrating Relational Evidence in Symbolic World Models",
-      "type": "paper",
-      "summary": "In multi-hop question answering, an agent must combine facts from different passages to answer a user's question. As the agent builds a world model from these passages, its predictions can influenc...",
-      "tags": [
-        "arxiv",
-        "cs.AI"
-      ]
-    },
-    "2612-45306": {
-      "slug": "2612-45306",
-      "typedId": "paper/2612-45306",
-      "name": "Don't Let the Agent Choose the Evidence: AgentBounds for Preventing Out-of-Scope Actions",
-      "type": "paper",
-      "summary": "LLM agents may execute out-of-scope actions: tool calls permitted at the capability level but violating task-specific authorization constraints, whether induced by adversarial manipulation or spont...",
-      "tags": [
-        "arxiv",
-        "cs.CR"
-      ]
-    },
-    "2612-45335": {
-      "slug": "2612-45335",
-      "typedId": "paper/2612-45335",
-      "name": "Probabilistic Reasoning Over Visual Evidence for Compositional VQA",
-      "type": "paper",
-      "summary": "Training-free compositional methods answer visual questions by chaining pretrained vision and language models to collect intermediate evidence and compose answers. Methods that execute a program to...",
+      "summary": "Streaming vision-language models (VLMs) must retain visual evidence online before a query arrives under strict persistent-byte and active-token bounds. Prevailing caches adapt token eviction, cumul...",
       "tags": [
         "arxiv",
         "cs.CV"
       ]
     },
-    "2612-45343": {
-      "slug": "2612-45343",
-      "typedId": "paper/2612-45343",
-      "name": "Constant Share: Compute-Optimal Recursive Self-Improvement",
+    "2612-47036": {
+      "slug": "2612-47036",
+      "typedId": "paper/2612-47036",
+      "name": "On JEPA Isotropy",
       "type": "paper",
-      "summary": "Self-improving AI systems rewrite their own prompts, code and agents, yet there is no principled answer to when to stop improving and start deployment. Both draw on one total budget of model calls....",
+      "summary": "We study the empirical risk minimization (ERM) of linear Joint-Embedding Predictive Architecture (JEPA) and identify its key conditions for optimality. By casting the embedding bottleneck as a rank...",
       "tags": [
         "arxiv",
         "cs.LG"
       ]
     },
-    "2612-45349": {
-      "slug": "2612-45349",
-      "typedId": "paper/2612-45349",
-      "name": "SWWC-BNF: A Computable Six-Writings Formalism for Chinese Word-Level Morphology, from In-Context Learning to Fine-Tuned Internalization in LLMs",
+    "2612-47037": {
+      "slug": "2612-47037",
+      "typedId": "paper/2612-47037",
+      "name": "When Is Branching Structure Learnable? Detection and Assignment Thresholds from Sparse Longitudinal Data",
       "type": "paper",
-      "summary": "Large language models (LLMs) read Chinese compounds as subword tokens, leaving the relation between characters implicit: jisuan 'to calculate' and suanji 'to scheme' share their characters but not...",
-      "tags": [
-        "arxiv",
-        "cs.CL"
-      ]
-    },
-    "2612-45357": {
-      "slug": "2612-45357",
-      "typedId": "paper/2612-45357",
-      "name": "RISTO and Intraday Context: Factored Order Book Tokenization and Session Memory for Predicting Limit Order Book Mid-Price Direction",
-      "type": "paper",
-      "summary": "We study two aspects of predicting mid-price direction from limit order book (LOB) events: input representation and temporal modeling. We evaluate discrimination, discrimination by confidence, cali...",
-      "tags": [
-        "arxiv",
-        "cs.CE"
-      ]
-    },
-    "2612-45373": {
-      "slug": "2612-45373",
-      "typedId": "paper/2612-45373",
-      "name": "Trading Off Autonomy and Learning with Adaptive LLM Cascades",
-      "type": "paper",
-      "summary": "We present an adaptive system where two models, a large teacher and a small student, form a cascade in an online deployment scenario. As the queries stream in, a router decides whether the teacher...",
+      "summary": "Many sequential processes share an early course and then split into distinct branches. Algorithms that learn such branching structure are widely used, but it is not known how much data they need, o...",
       "tags": [
         "arxiv",
         "cs.LG"
       ]
     },
-    "2612-45385": {
-      "slug": "2612-45385",
-      "typedId": "paper/2612-45385",
-      "name": "LexA: Scaling Language Model Adaptation Beyond GPU Memory",
+    "2612-47039": {
+      "slug": "2612-47039",
+      "typedId": "paper/2612-47039",
+      "name": "TickSSM 4: Bounded-Drive Oscillatory State Space Models for Full Limit Order Book Microstructure Forecasting",
       "type": "paper",
-      "summary": "Parameter-efficient fine-tuning (PEFT) enables adaptation of pretrained language models, but scaling trainable capacity typically increases GPU memory costs. We introduce LexA, a CPU-backed lexical...",
+      "summary": "Trade-only continuous-time state space models (SSMs) offer O(1) streaming memory on irregular financial streams but miss multi-level limit order book (LOB) liquidity, oscillatory order-flow dynamic...",
+      "tags": [
+        "arxiv",
+        "q-fin.TR"
+      ]
+    },
+    "2612-47046": {
+      "slug": "2612-47046",
+      "typedId": "paper/2612-47046",
+      "name": "DyBenchEval: A Comprehensive Evaluation Suite for Measuring LLM-as-Dynamic-Benchmarker",
+      "type": "paper",
+      "summary": "Dynamic benchmarking is an essential research direction in the evaluation of large language models (LLMs) to avoid data contamination. Although existing works have proposed LLM-based methods for dy...",
       "tags": [
         "arxiv",
         "cs.CL"
       ]
     },
-    "2612-45391": {
-      "slug": "2612-45391",
-      "typedId": "paper/2612-45391",
-      "name": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+    "2612-47064": {
+      "slug": "2612-47064",
+      "typedId": "paper/2612-47064",
+      "name": "Discovering Efficient Formulas from Code World Models",
       "type": "paper",
-      "summary": "Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However, collaboration between code and video models still faces the dual challenges of...",
+      "summary": "Frontier coding agents increasingly build interactive three-dimensional worlds, games, and procedural videos as standalone single-file HTML programs in Three.js, WebGL2, and OpenGL Shading Language...",
+      "tags": [
+        "arxiv",
+        "cs.LG"
+      ]
+    },
+    "2612-47083": {
+      "slug": "2612-47083",
+      "typedId": "paper/2612-47083",
+      "name": "Rethinking Evaluation Awareness in LLMs: What are we Measuring?",
+      "type": "paper",
+      "summary": "Large language models can often recognise when they are being evaluated and deceptively `hide' their capabilities, undermining human oversight. Recent work monitors and steers this evaluation aware...",
+      "tags": [
+        "arxiv",
+        "cs.CL"
+      ]
+    },
+    "2612-47086": {
+      "slug": "2612-47086",
+      "typedId": "paper/2612-47086",
+      "name": "Synthetic Corpus Callosum: Generative Affine Relays Beyond Plato's Key and the Rank of the World Conjecture",
+      "type": "paper",
+      "summary": "Most interpretability methods inspect language models through collections of local probes or single-behavior interventions, making it difficult to study how a model's entire latent space supports o...",
+      "tags": [
+        "arxiv",
+        "cs.LG"
+      ]
+    },
+    "2612-47105": {
+      "slug": "2612-47105",
+      "typedId": "paper/2612-47105",
+      "name": "EchoCUA: Accelerating Computer-Use Agents with Lossless Speculation on Tokens and Screenshots",
+      "type": "paper",
+      "summary": "Computer-use agents (CUAs) alternate between multimodal LLM calls and post-action waits for the graphical interface to update. Existing CUAs generate repetitive outputs during decoding and rely on...",
+      "tags": [
+        "arxiv",
+        "cs.CL"
+      ]
+    },
+    "2612-47111": {
+      "slug": "2612-47111",
+      "typedId": "paper/2612-47111",
+      "name": "Widening Mathematics: On the Two Foci of Mathematics in the Age of AI",
+      "type": "paper",
+      "summary": "It seems that a new pattern has been settling in mathematics: results obtained with AI models are announced together with a formal version for proof assistants, while academics and experts struggle...",
+      "tags": [
+        "arxiv",
+        "math.HO"
+      ]
+    },
+    "2612-47113": {
+      "slug": "2612-47113",
+      "typedId": "paper/2612-47113",
+      "name": "Stochastic Geometric-Based Modeling for Partial Offloading Task Computing in Edge-AI Systems",
+      "type": "paper",
+      "summary": "This paper proposes a cooperative framework for resource allocation in multi-access edge computing (MEC) under a partial task offloading setting, addressing the joint challenges of learning perform...",
+      "tags": [
+        "arxiv",
+        "cs.DC"
+      ]
+    },
+    "2612-47136": {
+      "slug": "2612-47136",
+      "typedId": "paper/2612-47136",
+      "name": "Grounding Video Understanding in 4D Motion Evidence",
+      "type": "paper",
+      "summary": "Despite recent advances in video understanding, vision-language models (VLMs) still struggle to understand and reason about motion. A key challenge is establishing how a scene changes across frames...",
+      "tags": [
+        "arxiv",
+        "cs.CV"
+      ]
+    },
+    "2612-47147": {
+      "slug": "2612-47147",
+      "typedId": "paper/2612-47147",
+      "name": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
+      "type": "paper",
+      "summary": "Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D simulation from diffusion rendering,...",
       "tags": [
         "arxiv",
         "cs.AI"
+      ]
+    },
+    "2612-47153": {
+      "slug": "2612-47153",
+      "typedId": "paper/2612-47153",
+      "name": "Trojan Workers in Decentralized LLM Inference",
+      "type": "paper",
+      "summary": "Decentralized AI worms such as Akvan shard an open-weight large language model (LLM) across compromised edge and IoT devices to generate exploits without a central server or kill switch. Because th...",
+      "tags": [
+        "arxiv",
+        "cs.LG"
+      ]
+    },
+    "2612-47157": {
+      "slug": "2612-47157",
+      "typedId": "paper/2612-47157",
+      "name": "Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med",
+      "type": "paper",
+      "summary": "Automated multilabel thoracic disease classification has substantial clinical value, yet multimodal data and patient privacy constraints complicate AI deployment. We present a federated multimodal...",
+      "tags": [
+        "arxiv",
+        "cs.LG"
+      ]
+    },
+    "2612-47164": {
+      "slug": "2612-47164",
+      "typedId": "paper/2612-47164",
+      "name": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+      "type": "paper",
+      "summary": "Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6...",
+      "tags": [
+        "arxiv",
+        "cs.RO"
+      ]
+    },
+    "2612-47170": {
+      "slug": "2612-47170",
+      "typedId": "paper/2612-47170",
+      "name": "Selection Regret: Validating Automatic Evaluators for Robot Policies",
+      "type": "paper",
+      "summary": "Automatic evaluators choose which robot policy to deploy, yet they are validated by rank correlation with real-robot success over three to eight policies. A rank correlation does not say whether th...",
+      "tags": [
+        "arxiv",
+        "cs.RO"
+      ]
+    },
+    "2612-47187": {
+      "slug": "2612-47187",
+      "typedId": "paper/2612-47187",
+      "name": "Bridging Perceptual and Analytic Dynamics via Function Alignment",
+      "type": "paper",
+      "summary": "Human modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reality. Information available in one representation can help us pr...",
+      "tags": [
+        "arxiv",
+        "cs.LG"
+      ]
+    },
+    "google-ai-blog-https-blog-google-innovation-and-ai-technology-ai-google-ai-updates-december-2026": {
+      "slug": "google-ai-blog-https-blog-google-innovation-and-ai-technology-ai-google-ai-updates-december-2026",
+      "typedId": "news/google-ai-blog-https-blog-google-innovation-and-ai-technology-ai-google-ai-updates-december-2026",
+      "name": "The latest AI news we announced in December 2026",
+      "type": "news",
+      "summary": "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/dec-2026-ai-recap-hero-alt-mode.max-600x600.format-webp.webp\"&gt;Here are Google’s latest AI updates from December 2026",
+      "tags": [
+        "news",
+        "google-ai-blog"
+      ]
+    },
+    "google-ai-blog-https-blog-google-innovation-and-ai-technology-ai-google-announcements-recap-2026": {
+      "slug": "google-ai-blog-https-blog-google-innovation-and-ai-technology-ai-google-announcements-recap-2026",
+      "typedId": "news/google-ai-blog-https-blog-google-innovation-and-ai-technology-ai-google-announcements-recap-2026",
+      "name": "60 of our biggest announcements in 2026",
+      "type": "news",
+      "summary": "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/00-hero-2026-static-no-months.max-600x600.format-webp.webp\"&gt;A month-by-month timeline of 60 of our top Google AI laun...",
+      "tags": [
+        "news",
+        "google-ai-blog"
       ]
     },
     "google-ai-blog-https-blog-google-products-and-platforms-products-search-new-years-resolutions-tips-2027": {
@@ -1430,17 +1452,6 @@
         "openai-blog"
       ]
     },
-    "google-ai-blog-https-blog-google-products-and-platforms-products-search-nano-banana-3-search": {
-      "slug": "google-ai-blog-https-blog-google-products-and-platforms-products-search-nano-banana-3-search",
-      "typedId": "news/google-ai-blog-https-blog-google-products-and-platforms-products-search-nano-banana-3-search",
-      "name": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-      "type": "news",
-      "summary": "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-600x600.format-webp.webp\"&gt;Create and edit images in Google Search with Nano Banana 3....",
-      "tags": [
-        "news",
-        "google-ai-blog"
-      ]
-    },
     "google-ai-blog-https-blog-google-products-marketingplatform-analytics-end-of-year-analytics": {
       "slug": "google-ai-blog-https-blog-google-products-marketingplatform-analytics-end-of-year-analytics",
       "typedId": "news/google-ai-blog-https-blog-google-products-marketingplatform-analytics-end-of-year-analytics",
@@ -1505,17 +1516,6 @@
       "tags": [
         "news",
         "openai-blog"
-      ]
-    },
-    "google-ai-blog-https-blog-google-innovation-and-ai-technology-developers-tools-kaggle-ai-evaluation-intensive-course-january-2027": {
-      "slug": "google-ai-blog-https-blog-google-innovation-and-ai-technology-developers-tools-kaggle-ai-evaluation-intensive-course-january-2027",
-      "typedId": "news/google-ai-blog-https-blog-google-innovation-and-ai-technology-developers-tools-kaggle-ai-evaluation-intensive-course-january-2027",
-      "name": "Join Google and Kaggle’s new AI Evaluation Intensive",
-      "type": "news",
-      "summary": "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Kaggle_Technical-Overlay_Benchm.max-600x600.format-webp.webp\"&gt;Google is launching a new 5-Day AI Evaluation Intensive...",
-      "tags": [
-        "news",
-        "google-ai-blog"
       ]
     },
     "huggingface-blog-https-huggingface-co-blog-harness-adapters-for-all": {
@@ -1766,94 +1766,6 @@
       "name": "OpenAI and AWS expand partnership at re:Invent",
       "type": "news",
       "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-      "tags": [
-        "news",
-        "openai-blog"
-      ]
-    },
-    "huggingface-blog-https-huggingface-co-blog-arm-edge-ai-in-wonderland": {
-      "slug": "huggingface-blog-https-huggingface-co-blog-arm-edge-ai-in-wonderland",
-      "typedId": "news/huggingface-blog-https-huggingface-co-blog-arm-edge-ai-in-wonderland",
-      "name": "Edge AI in wonderland",
-      "type": "news",
-      "summary": "Edge AI in wonderland",
-      "tags": [
-        "news",
-        "huggingface-blog"
-      ]
-    },
-    "huggingface-blog-https-huggingface-co-blog-huggingface-state-of-os-hf-fall-2026": {
-      "slug": "huggingface-blog-https-huggingface-co-blog-huggingface-state-of-os-hf-fall-2026",
-      "typedId": "news/huggingface-blog-https-huggingface-co-blog-huggingface-state-of-os-hf-fall-2026",
-      "name": "State of Open Source on Hugging Face: Fall 2026",
-      "type": "news",
-      "summary": "State of Open Source on Hugging Face: Fall 2026",
-      "tags": [
-        "news",
-        "huggingface-blog"
-      ]
-    },
-    "huggingface-blog-https-huggingface-co-blog-ibm-granite-granite-docling-v2-compact-vision-language-models": {
-      "slug": "huggingface-blog-https-huggingface-co-blog-ibm-granite-granite-docling-v2-compact-vision-language-models",
-      "typedId": "news/huggingface-blog-https-huggingface-co-blog-ibm-granite-granite-docling-v2-compact-vision-language-models",
-      "name": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-      "type": "news",
-      "summary": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-      "tags": [
-        "news",
-        "huggingface-blog"
-      ]
-    },
-    "mit-news-ai-https-news-mit-edu-2026-mit-dario-gil-says-we-are-middle-computing-revolution-1130": {
-      "slug": "mit-news-ai-https-news-mit-edu-2026-mit-dario-gil-says-we-are-middle-computing-revolution-1130",
-      "typedId": "news/mit-news-ai-https-news-mit-edu-2026-mit-dario-gil-says-we-are-middle-computing-revolution-1130",
-      "name": "At MIT, Darío Gil SM ’00, PhD ’03 says, “we are in the middle of a computing revolution”",
-      "type": "news",
-      "summary": "The U.S. under secretary for science spoke at the 2026 Nano Summit about the Genesis mission, AI acceleration, and the future of education.",
-      "tags": [
-        "news",
-        "mit-news-ai"
-      ]
-    },
-    "mit-news-ai-https-news-mit-edu-2026-new-model-helps-ai-and-humans-team-up-effectively-1130": {
-      "slug": "mit-news-ai-https-news-mit-edu-2026-new-model-helps-ai-and-humans-team-up-effectively-1130",
-      "typedId": "news/mit-news-ai-https-news-mit-edu-2026-new-model-helps-ai-and-humans-team-up-effectively-1130",
-      "name": "A new model helps AI and humans team up effectively",
-      "type": "news",
-      "summary": "MIT researchers developed a system that determines when AI assistance is likely to help or hurt human performance, and offers guidance to improve collaboration.",
-      "tags": [
-        "news",
-        "mit-news-ai"
-      ]
-    },
-    "openai-blog-https-openai-com-business-customer-stories-netomi-2026": {
-      "slug": "openai-blog-https-openai-com-business-customer-stories-netomi-2026",
-      "typedId": "news/openai-blog-https-openai-com-business-customer-stories-netomi-2026",
-      "name": "Netomi unlocks the agentic web for the enterprise",
-      "type": "news",
-      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-      "tags": [
-        "news",
-        "openai-blog"
-      ]
-    },
-    "openai-blog-https-openai-com-business-customer-stories-smart-biz-it-dots": {
-      "slug": "openai-blog-https-openai-com-business-customer-stories-smart-biz-it-dots",
-      "typedId": "news/openai-blog-https-openai-com-business-customer-stories-smart-biz-it-dots",
-      "name": "Smart Biz iT builds a cyber coach for small businesses with dots",
-      "type": "news",
-      "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
-      "tags": [
-        "news",
-        "openai-blog"
-      ]
-    },
-    "openai-blog-https-openai-com-index-people-must-remain-in-control-of-the-future": {
-      "slug": "openai-blog-https-openai-com-index-people-must-remain-in-control-of-the-future",
-      "typedId": "news/openai-blog-https-openai-com-index-people-must-remain-in-control-of-the-future",
-      "name": "People must remain in control of the future",
-      "type": "news",
-      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
       "tags": [
         "news",
         "openai-blog"

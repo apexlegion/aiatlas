@@ -1,0 +1,46 @@
+{
+  "type": "paper",
+  "slug": "2612-47147",
+  "name": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
+  "summary": "Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D simulation from diffusion rendering,...",
+  "description": "Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D simulation from diffusion rendering, but 3D scene construction can distort geometry or materials and downstream diffusion can still alter the prescribed motion. We observe that LLMs can write code not only to model a scene and its physical dynamics, but also to directly output the resulting RGB frames. Building on this observation, we introduce PixelWorld, a simple, training-free framework for pixel programming, in which an LLM write...",
+  "tags": [
+    "arxiv",
+    "cs.AI"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv abstract",
+      "href": "https://arxiv.org/abs/2612.47147v1"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-29",
+      "type": "paper",
+      "title": "Published on arXiv",
+      "description": "Listed in category cs.AI.",
+      "href": "https://arxiv.org/abs/2612.47147v1"
+    }
+  ],
+  "authors": [
+    "Siyuan Ma",
+    "Ruotian Peng",
+    "Yuntian Wang",
+    "YuAn Wang",
+    "Yu Qi",
+    "Wenqian Zhang",
+    "Feiyang Liu",
+    "Cheng Ye",
+    "Yixuan Ye",
+    "Yatian Pang",
+    "Siyuan Wang",
+    "Zhen Liu",
+    "Yandong Wen",
+    "Weiyang Liu"
+  ],
+  "paperId": "2612.47147",
+  "category": "cs.AI",
+  "publishedAt": "2026-12-29",
+  "abstract": "Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D simulation from diffusion rendering, but 3D scene construction can distort geometry or materials and downstream diffusion can still alter the prescribed motion. We observe that LLMs can write code not only to model a scene and its physical dynamics, but also to directly output the resulting RGB frames. Building on this observation, we introduce PixelWorld, a simple, training-free framework for pixel programming, in which an LLM write..."
+}
