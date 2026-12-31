@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T09:12:12.311Z",
+  "generatedAt": "2026-12-31T09:11:52.467Z",
   "entries": {
     "automatic1111-stable-diffusion-webui": {
       "slug": "automatic1111-stable-diffusion-webui",
@@ -176,224 +176,224 @@
         "python"
       ]
     },
-    "2612-47006": {
-      "slug": "2612-47006",
-      "typedId": "paper/2612-47006",
-      "name": "MemResidue: Measuring Risk Propagation in Evolving Agent Memory",
+    "2612-48936": {
+      "slug": "2612-48936",
+      "typedId": "paper/2612-48936",
+      "name": "ProtoGuard: Safe and Token-Efficient LLM Agent Interaction Through Formal Protocols",
       "type": "paper",
-      "summary": "Persistent memory reuses experience across tasks, creating a channel for risk to travel across memory updates. A safe current outcome can coexist with memory that retains source-related risk. We ca...",
+      "summary": "LLM agent teams are commonly coordinated through workflow graphs, yet structural and input/output type checks do not ensure interaction safety: agents may deadlock, fail to propagate decisions, or...",
       "tags": [
         "arxiv",
         "cs.AI"
       ]
     },
-    "2612-47009": {
-      "slug": "2612-47009",
-      "typedId": "paper/2612-47009",
-      "name": "Russian and Brazilian draughts are solved",
+    "2612-48948": {
+      "slug": "2612-48948",
+      "typedId": "paper/2612-48948",
+      "name": "When a Second Look Helps Tool-Using Agents: Timing and Information in Pre-Execution Checks",
       "type": "paper",
-      "summary": "We prove that both Russian and Brazilian draughts, two relatives of checkers, are draws: From the starting position, neither player can force a win. For each game, a computer search linked the star...",
+      "summary": "Tool-using agents often take a second look at a proposed action before it executes, but end-to-end evaluations do not show when this check helps or what it should show. We separate the two question...",
+      "tags": [
+        "arxiv",
+        "cs.CL"
+      ]
+    },
+    "2612-48954": {
+      "slug": "2612-48954",
+      "typedId": "paper/2612-48954",
+      "name": "Mobformer: A Spatiotemporal Mobility Behavior-Guided Transformer for Shared Bike Status Identification Using GPS Trajectories and Trip Records",
+      "type": "paper",
+      "summary": "The rapid expansion of Dockless Bike-Sharing Systems has greatly improved urban last-mile connectivity, yet large-scale deployments face growing challenges in fleet maintenance and service reliabil...",
       "tags": [
         "arxiv",
         "cs.AI"
       ]
     },
-    "2612-47016": {
-      "slug": "2612-47016",
-      "typedId": "paper/2612-47016",
-      "name": "Bounded Visual-Token Memory for Streaming VLMs: Structural Priors, Granularity, and Readout Dilution",
+    "2612-48956": {
+      "slug": "2612-48956",
+      "typedId": "paper/2612-48956",
+      "name": "Pretraining and Fine-Tuning Behaviour Language Models for Goal-Conditioned Control",
       "type": "paper",
-      "summary": "Streaming vision-language models (VLMs) must retain visual evidence online before a query arrives under strict persistent-byte and active-token bounds. Prevailing caches adapt token eviction, cumul...",
-      "tags": [
-        "arxiv",
-        "cs.CV"
-      ]
-    },
-    "2612-47036": {
-      "slug": "2612-47036",
-      "typedId": "paper/2612-47036",
-      "name": "On JEPA Isotropy",
-      "type": "paper",
-      "summary": "We study the empirical risk minimization (ERM) of linear Joint-Embedding Predictive Architecture (JEPA) and identify its key conditions for optimality. By casting the embedding bottleneck as a rank...",
-      "tags": [
-        "arxiv",
-        "cs.LG"
-      ]
-    },
-    "2612-47037": {
-      "slug": "2612-47037",
-      "typedId": "paper/2612-47037",
-      "name": "When Is Branching Structure Learnable? Detection and Assignment Thresholds from Sparse Longitudinal Data",
-      "type": "paper",
-      "summary": "Many sequential processes share an early course and then split into distinct branches. Algorithms that learn such branching structure are widely used, but it is not known how much data they need, o...",
-      "tags": [
-        "arxiv",
-        "cs.LG"
-      ]
-    },
-    "2612-47039": {
-      "slug": "2612-47039",
-      "typedId": "paper/2612-47039",
-      "name": "TickSSM 4: Bounded-Drive Oscillatory State Space Models for Full Limit Order Book Microstructure Forecasting",
-      "type": "paper",
-      "summary": "Trade-only continuous-time state space models (SSMs) offer O(1) streaming memory on irregular financial streams but miss multi-level limit order book (LOB) liquidity, oscillatory order-flow dynamic...",
-      "tags": [
-        "arxiv",
-        "q-fin.TR"
-      ]
-    },
-    "2612-47046": {
-      "slug": "2612-47046",
-      "typedId": "paper/2612-47046",
-      "name": "DyBenchEval: A Comprehensive Evaluation Suite for Measuring LLM-as-Dynamic-Benchmarker",
-      "type": "paper",
-      "summary": "Dynamic benchmarking is an essential research direction in the evaluation of large language models (LLMs) to avoid data contamination. Although existing works have proposed LLM-based methods for dy...",
-      "tags": [
-        "arxiv",
-        "cs.CL"
-      ]
-    },
-    "2612-47064": {
-      "slug": "2612-47064",
-      "typedId": "paper/2612-47064",
-      "name": "Discovering Efficient Formulas from Code World Models",
-      "type": "paper",
-      "summary": "Frontier coding agents increasingly build interactive three-dimensional worlds, games, and procedural videos as standalone single-file HTML programs in Three.js, WebGL2, and OpenGL Shading Language...",
-      "tags": [
-        "arxiv",
-        "cs.LG"
-      ]
-    },
-    "2612-47083": {
-      "slug": "2612-47083",
-      "typedId": "paper/2612-47083",
-      "name": "Rethinking Evaluation Awareness in LLMs: What are we Measuring?",
-      "type": "paper",
-      "summary": "Large language models can often recognise when they are being evaluated and deceptively `hide' their capabilities, undermining human oversight. Recent work monitors and steers this evaluation aware...",
-      "tags": [
-        "arxiv",
-        "cs.CL"
-      ]
-    },
-    "2612-47086": {
-      "slug": "2612-47086",
-      "typedId": "paper/2612-47086",
-      "name": "Synthetic Corpus Callosum: Generative Affine Relays Beyond Plato's Key and the Rank of the World Conjecture",
-      "type": "paper",
-      "summary": "Most interpretability methods inspect language models through collections of local probes or single-behavior interventions, making it difficult to study how a model's entire latent space supports o...",
-      "tags": [
-        "arxiv",
-        "cs.LG"
-      ]
-    },
-    "2612-47105": {
-      "slug": "2612-47105",
-      "typedId": "paper/2612-47105",
-      "name": "EchoCUA: Accelerating Computer-Use Agents with Lossless Speculation on Tokens and Screenshots",
-      "type": "paper",
-      "summary": "Computer-use agents (CUAs) alternate between multimodal LLM calls and post-action waits for the graphical interface to update. Existing CUAs generate repetitive outputs during decoding and rely on...",
-      "tags": [
-        "arxiv",
-        "cs.CL"
-      ]
-    },
-    "2612-47111": {
-      "slug": "2612-47111",
-      "typedId": "paper/2612-47111",
-      "name": "Widening Mathematics: On the Two Foci of Mathematics in the Age of AI",
-      "type": "paper",
-      "summary": "It seems that a new pattern has been settling in mathematics: results obtained with AI models are announced together with a formal version for proof assistants, while academics and experts struggle...",
-      "tags": [
-        "arxiv",
-        "math.HO"
-      ]
-    },
-    "2612-47113": {
-      "slug": "2612-47113",
-      "typedId": "paper/2612-47113",
-      "name": "Stochastic Geometric-Based Modeling for Partial Offloading Task Computing in Edge-AI Systems",
-      "type": "paper",
-      "summary": "This paper proposes a cooperative framework for resource allocation in multi-access edge computing (MEC) under a partial task offloading setting, addressing the joint challenges of learning perform...",
-      "tags": [
-        "arxiv",
-        "cs.DC"
-      ]
-    },
-    "2612-47136": {
-      "slug": "2612-47136",
-      "typedId": "paper/2612-47136",
-      "name": "Grounding Video Understanding in 4D Motion Evidence",
-      "type": "paper",
-      "summary": "Despite recent advances in video understanding, vision-language models (VLMs) still struggle to understand and reason about motion. A key challenge is establishing how a scene changes across frames...",
-      "tags": [
-        "arxiv",
-        "cs.CV"
-      ]
-    },
-    "2612-47147": {
-      "slug": "2612-47147",
-      "typedId": "paper/2612-47147",
-      "name": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
-      "type": "paper",
-      "summary": "Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D simulation from diffusion rendering,...",
+      "summary": "Large language models are pretrained on next-token prediction and refined by reinforcement learning, a procedure that does not require the data to be language. We apply it to the behaviour of an ag...",
       "tags": [
         "arxiv",
         "cs.AI"
       ]
     },
-    "2612-47153": {
-      "slug": "2612-47153",
-      "typedId": "paper/2612-47153",
-      "name": "Trojan Workers in Decentralized LLM Inference",
+    "2612-48968": {
+      "slug": "2612-48968",
+      "typedId": "paper/2612-48968",
+      "name": "Hierarchical Sorting under Parameter Uncertainty: An ELECTRE TRI-B and Stochastic Acceptability Analysis of the Freedom and Prosperity Indexes",
       "type": "paper",
-      "summary": "Decentralized AI worms such as Akvan shard an open-weight large language model (LLM) across compromised edge and IoT devices to generate exploits without a central server or kill switch. Because th...",
+      "summary": "Composite indicators are widely used to compare countries, yet a single point classification can conceal heterogeneous national profiles and convey unwarranted precision. This study combines the Mu...",
+      "tags": [
+        "arxiv",
+        "cs.AI"
+      ]
+    },
+    "2612-48971": {
+      "slug": "2612-48971",
+      "typedId": "paper/2612-48971",
+      "name": "Large Language Models as Short-Answer Markers: Reference Answers, Rater Bias and the Human Agreement Ceiling on Public Benchmarks",
+      "type": "paper",
+      "summary": "Short answers have traditionally been marked manually, which is slow and varies between markers. Large language models (LLMs) are increasingly used to automate this task, yet their agreement with h...",
+      "tags": [
+        "arxiv",
+        "cs.AI"
+      ]
+    },
+    "2612-48986": {
+      "slug": "2612-48986",
+      "typedId": "paper/2612-48986",
+      "name": "Letting LLMs' Own Predictions Guide Context Compression through Attention Write Projections",
+      "type": "paper",
+      "summary": "Context compression shortens the inputs of large language models (LLMs) while preserving task-relevant information. Attention weights indicate where a model attends but reveal little about what it...",
+      "tags": [
+        "arxiv",
+        "cs.AI"
+      ]
+    },
+    "2612-48987": {
+      "slug": "2612-48987",
+      "typedId": "paper/2612-48987",
+      "name": "LOOM: A General-Purpose Data System Design for Pushing Verifiable Environments to the Capability Frontier",
+      "type": "paper",
+      "summary": "Agents increasingly handle end-to-end engineering tasks across model development, from data preparation and environment setup to training and evaluation. What agents can learn from execution feedba...",
+      "tags": [
+        "arxiv",
+        "cs.SE"
+      ]
+    },
+    "2612-49032": {
+      "slug": "2612-49032",
+      "typedId": "paper/2612-49032",
+      "name": "Doubt Where Doubt Is Due: Metacognitive AI and the Use of Peer Information in Collective Decisions",
+      "type": "paper",
+      "summary": "Organizations often make their consequential decisions collectively. However, groups often fail to realize the potential of their members' knowledge. One reason is the misalignment between members'...",
+      "tags": [
+        "arxiv",
+        "cs.HC"
+      ]
+    },
+    "2612-49041": {
+      "slug": "2612-49041",
+      "typedId": "paper/2612-49041",
+      "name": "Recalibrated Routing for LLM Judges: Optimizing Classification Metrics On A Budget",
+      "type": "paper",
+      "summary": "Routing is important in LLM-as-a-judge research because it combines models with different comparative strengths in a cost-effective manner. In practice, performance of such routers is often measure...",
+      "tags": [
+        "arxiv",
+        "cs.AI"
+      ]
+    },
+    "2612-49042": {
+      "slug": "2612-49042",
+      "typedId": "paper/2612-49042",
+      "name": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
+      "type": "paper",
+      "summary": "AI agents built on large language models (LLMs) stop to ask clarifying questions when a request is underspecified. Often the question is a multiple-choice menu. The agent writes the options itself,...",
+      "tags": [
+        "arxiv",
+        "cs.CL"
+      ]
+    },
+    "2612-49047": {
+      "slug": "2612-49047",
+      "typedId": "paper/2612-49047",
+      "name": "Return to the Rules: Black-Box LLMs Synthesizing Self-Evolving White-Box Decision Strategies on AI-Esport Bench",
+      "type": "paper",
+      "summary": "Deep reinforcement learning produces strong game players that are hard to audit or repair, while hand-written rules are inspectable yet bounded by manual authoring complexity. We study Return to th...",
+      "tags": [
+        "arxiv",
+        "cs.AI"
+      ]
+    },
+    "2612-49050": {
+      "slug": "2612-49050",
+      "typedId": "paper/2612-49050",
+      "name": "How Many Answers Should We Retry: The Limits of Re-optimization after Conformal Calibration",
+      "type": "paper",
+      "summary": "Language model services can retry difficult requests with a larger model. Because a retry can spoil a correct answer, the service must decide how far to proceed down a ranked list. Operators often...",
+      "tags": [
+        "arxiv",
+        "cs.CL"
+      ]
+    },
+    "2612-49083": {
+      "slug": "2612-49083",
+      "typedId": "paper/2612-49083",
+      "name": "Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation",
+      "type": "paper",
+      "summary": "Large language model (LLM) agents are increasingly deployed in open-ended environments where task objectives are under-specified and no task-specific evaluator is available. Reinforcement learning...",
       "tags": [
         "arxiv",
         "cs.LG"
       ]
     },
-    "2612-47157": {
-      "slug": "2612-47157",
-      "typedId": "paper/2612-47157",
-      "name": "Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med",
+    "2612-49087": {
+      "slug": "2612-49087",
+      "typedId": "paper/2612-49087",
+      "name": "Generic Identification in Tree-Shaped Structural Causal Models: A Complete Graphical Criterion",
       "type": "paper",
-      "summary": "Automated multilabel thoracic disease classification has substantial clinical value, yet multimodal data and patient privacy constraints complicate AI deployment. We present a federated multimodal...",
+      "summary": "In a linear structural causal model, every directed edge carries a direct causal effect, and confounding is modeled by correlated error terms (bidirected edges). An effect is generically identifiab...",
       "tags": [
         "arxiv",
-        "cs.LG"
+        "cs.AI"
       ]
     },
-    "2612-47164": {
-      "slug": "2612-47164",
-      "typedId": "paper/2612-47164",
-      "name": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+    "2612-49102": {
+      "slug": "2612-49102",
+      "typedId": "paper/2612-49102",
+      "name": "Understanding Hidden-State Structure for Latent Communication in Multi-Agent LLMs",
       "type": "paper",
-      "summary": "Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6...",
+      "summary": "Latent communication methods for multi-agent LLMs often split hidden states into shared and private components, yet how agents' internal representations differ, how shared context reshapes them, an...",
+      "tags": [
+        "arxiv",
+        "cs.AI"
+      ]
+    },
+    "2612-49124": {
+      "slug": "2612-49124",
+      "typedId": "paper/2612-49124",
+      "name": "Optimizing Differentially Private Inference for Heterogeneous Data Partitions",
+      "type": "paper",
+      "summary": "We study hypothesis testing and mean estimation from $N$ observations partitioned across $m$ centers that cannot pool records. Center $i$ privatizes a statistic of its $n_i$ observations under $\\va...",
+      "tags": [
+        "arxiv",
+        "math.ST"
+      ]
+    },
+    "2612-49141": {
+      "slug": "2612-49141",
+      "typedId": "paper/2612-49141",
+      "name": "Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks",
+      "type": "paper",
+      "summary": "Immersive 3D scene streaming over fifth-generation and beyond (5G/B5G) networks is expected to support demanding applications such as extended reality, holographic communication,and interactive vol...",
+      "tags": [
+        "arxiv",
+        "cs.AI"
+      ]
+    },
+    "2612-49152": {
+      "slug": "2612-49152",
+      "typedId": "paper/2612-49152",
+      "name": "Threat Protection Configuration for AI-Assisted Programming",
+      "type": "paper",
+      "summary": "AI coding assistants reduce programming effort, but over-reliance on them can bypass the attention, understanding, and judgment that programmers would otherwise exercise when writing code themselve...",
+      "tags": [
+        "arxiv",
+        "cs.HC"
+      ]
+    },
+    "2612-49157": {
+      "slug": "2612-49157",
+      "typedId": "paper/2612-49157",
+      "name": "AnthroVLA: Towards Human-Like Whole-Body Intelligence",
+      "type": "paper",
+      "summary": "Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajector...",
       "tags": [
         "arxiv",
         "cs.RO"
-      ]
-    },
-    "2612-47170": {
-      "slug": "2612-47170",
-      "typedId": "paper/2612-47170",
-      "name": "Selection Regret: Validating Automatic Evaluators for Robot Policies",
-      "type": "paper",
-      "summary": "Automatic evaluators choose which robot policy to deploy, yet they are validated by rank correlation with real-robot success over three to eight policies. A rank correlation does not say whether th...",
-      "tags": [
-        "arxiv",
-        "cs.RO"
-      ]
-    },
-    "2612-47187": {
-      "slug": "2612-47187",
-      "typedId": "paper/2612-47187",
-      "name": "Bridging Perceptual and Analytic Dynamics via Function Alignment",
-      "type": "paper",
-      "summary": "Human modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reality. Information available in one representation can help us pr...",
-      "tags": [
-        "arxiv",
-        "cs.LG"
       ]
     },
     "google-ai-blog-https-blog-google-innovation-and-ai-technology-ai-google-ai-updates-december-2026": {
@@ -1733,39 +1733,6 @@
       "name": "The demand for frontier intelligence",
       "type": "news",
       "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-      "tags": [
-        "news",
-        "openai-blog"
-      ]
-    },
-    "mit-news-ai-https-news-mit-edu-2026-children-ai-and-chatbots-1201": {
-      "slug": "mit-news-ai-https-news-mit-edu-2026-children-ai-and-chatbots-1201",
-      "typedId": "news/mit-news-ai-https-news-mit-edu-2026-children-ai-and-chatbots-1201",
-      "name": "Children, AI, and chatbots",
-      "type": "news",
-      "summary": "During this year’s Arthur Miller Lecture on Science and Ethics, experts discussed AI and its impacts on children, children’s devices, and their behaviors.",
-      "tags": [
-        "news",
-        "mit-news-ai"
-      ]
-    },
-    "mit-news-ai-https-news-mit-edu-2026-new-form-memory-helps-robots-learn-complex-skills-1201": {
-      "slug": "mit-news-ai-https-news-mit-edu-2026-new-form-memory-helps-robots-learn-complex-skills-1201",
-      "typedId": "news/mit-news-ai-https-news-mit-edu-2026-new-form-memory-helps-robots-learn-complex-skills-1201",
-      "name": "A new form of memory helps robots learn complex skills",
-      "type": "news",
-      "summary": "The method uses large vision-language models to teach smaller models how to remember key details about a robot’s surroundings, making the machines more reactive and resourceful.",
-      "tags": [
-        "news",
-        "mit-news-ai"
-      ]
-    },
-    "openai-blog-https-openai-com-index-openai-aws-reinvent-2026": {
-      "slug": "openai-blog-https-openai-com-index-openai-aws-reinvent-2026",
-      "typedId": "news/openai-blog-https-openai-com-index-openai-aws-reinvent-2026",
-      "name": "OpenAI and AWS expand partnership at re:Invent",
-      "type": "news",
-      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
       "tags": [
         "news",
         "openai-blog"

@@ -1,0 +1,36 @@
+{
+  "type": "paper",
+  "slug": "2612-49083",
+  "name": "Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation",
+  "summary": "Large language model (LLM) agents are increasingly deployed in open-ended environments where task objectives are under-specified and no task-specific evaluator is available. Reinforcement learning...",
+  "description": "Large language model (LLM) agents are increasingly deployed in open-ended environments where task objectives are under-specified and no task-specific evaluator is available. Reinforcement learning (RL) and inference-time search have driven major gains in verifiable domains such as math and coding, but these gains rely on a verification-generation (VG) gap: checking a solution is easier than producing one. In open-ended tasks, however, this gap cannot be assumed, because a verifier must first infer what constitutes success. This raises a central question: can an agent construct or widen such...",
+  "tags": [
+    "arxiv",
+    "cs.LG"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv abstract",
+      "href": "https://arxiv.org/abs/2612.49083v1"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-30",
+      "type": "paper",
+      "title": "Published on arXiv",
+      "description": "Listed in category cs.LG.",
+      "href": "https://arxiv.org/abs/2612.49083v1"
+    }
+  ],
+  "authors": [
+    "Anikait Singh",
+    "Chelsea Finn",
+    "Aviral Kumar",
+    "Rémi Munos"
+  ],
+  "paperId": "2612.49083",
+  "category": "cs.LG",
+  "publishedAt": "2026-12-30",
+  "abstract": "Large language model (LLM) agents are increasingly deployed in open-ended environments where task objectives are under-specified and no task-specific evaluator is available. Reinforcement learning (RL) and inference-time search have driven major gains in verifiable domains such as math and coding, but these gains rely on a verification-generation (VG) gap: checking a solution is easier than producing one. In open-ended tasks, however, this gap cannot be assumed, because a verifier must first infer what constitutes success. This raises a central question: can an agent construct or widen such..."
+}

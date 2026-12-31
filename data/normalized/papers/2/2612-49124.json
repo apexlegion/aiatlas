@@ -1,0 +1,35 @@
+{
+  "type": "paper",
+  "slug": "2612-49124",
+  "name": "Optimizing Differentially Private Inference for Heterogeneous Data Partitions",
+  "summary": "We study hypothesis testing and mean estimation from $N$ observations partitioned across $m$ centers that cannot pool records. Center $i$ privatizes a statistic of its $n_i$ observations under $\\va...",
+  "description": "We study hypothesis testing and mean estimation from $N$ observations partitioned across $m$ centers that cannot pool records. Center $i$ privatizes a statistic of its $n_i$ observations under $\\varepsilon_i$-differential privacy. For Gaussian mean testing, each center sums bounded transformations of individual observations and adds Laplace noise calibrated to the transformation's range. As the number of independent centers grows with fixed proportions of each $(n_i,\\varepsilon_i)$ pair, we maximize local asymptotic power over the transformations and the weights in a weighted-sum test. The...",
+  "tags": [
+    "arxiv",
+    "math.ST"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv abstract",
+      "href": "https://arxiv.org/abs/2612.49124v1"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-30",
+      "type": "paper",
+      "title": "Published on arXiv",
+      "description": "Listed in category math.ST.",
+      "href": "https://arxiv.org/abs/2612.49124v1"
+    }
+  ],
+  "authors": [
+    "M. Amin Rahimian",
+    "Marios Papachristou",
+    "Yuxin Liu"
+  ],
+  "paperId": "2612.49124",
+  "category": "math.ST",
+  "publishedAt": "2026-12-30",
+  "abstract": "We study hypothesis testing and mean estimation from $N$ observations partitioned across $m$ centers that cannot pool records. Center $i$ privatizes a statistic of its $n_i$ observations under $\\varepsilon_i$-differential privacy. For Gaussian mean testing, each center sums bounded transformations of individual observations and adds Laplace noise calibrated to the transformation's range. As the number of independent centers grows with fixed proportions of each $(n_i,\\varepsilon_i)$ pair, we maximize local asymptotic power over the transformations and the weights in a weighted-sum test. The..."
+}

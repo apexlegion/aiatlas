@@ -1,0 +1,40 @@
+{
+  "type": "paper",
+  "slug": "2612-49050",
+  "name": "How Many Answers Should We Retry: The Limits of Re-optimization after Conformal Calibration",
+  "summary": "Language model services can retry difficult requests with a larger model. Because a retry can spoil a correct answer, the service must decide how far to proceed down a ranked list. Operators often...",
+  "description": "Language model services can retry difficult requests with a larger model. Because a retry can spoil a correct answer, the service must decide how far to proceed down a ranked list. Operators often compare spending caps and prices before committing, yet a risk guarantee for each setting can fail after selection. Calibrating a single penalty for all settings protects this comparison but can discourage profitable retries. We introduce Select, a framework that separates conformal calibration from spending. We first calibrate a baseline policy, Surface, on exchangeable batches to control the pro...",
+  "tags": [
+    "arxiv",
+    "cs.CL"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv abstract",
+      "href": "https://arxiv.org/abs/2612.49050v1"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-30",
+      "type": "paper",
+      "title": "Published on arXiv",
+      "description": "Listed in category cs.CL.",
+      "href": "https://arxiv.org/abs/2612.49050v1"
+    }
+  ],
+  "authors": [
+    "Beining Xu",
+    "Qiang Ma",
+    "Jiahao Yuan",
+    "Sichen Wang",
+    "Chengxi Kuang",
+    "Yixin Yang",
+    "Zhiyuan Wang",
+    "Kaidi Xu"
+  ],
+  "paperId": "2612.49050",
+  "category": "cs.CL",
+  "publishedAt": "2026-12-30",
+  "abstract": "Language model services can retry difficult requests with a larger model. Because a retry can spoil a correct answer, the service must decide how far to proceed down a ranked list. Operators often compare spending caps and prices before committing, yet a risk guarantee for each setting can fail after selection. Calibrating a single penalty for all settings protects this comparison but can discourage profitable retries. We introduce Select, a framework that separates conformal calibration from spending. We first calibrate a baseline policy, Surface, on exchangeable batches to control the pro..."
+}
