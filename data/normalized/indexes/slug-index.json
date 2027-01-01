@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T09:11:52.467Z",
+  "generatedAt": "2027-01-01T09:35:50.501Z",
   "entries": {
     "automatic1111-stable-diffusion-webui": {
       "slug": "automatic1111-stable-diffusion-webui",
@@ -176,224 +176,246 @@
         "python"
       ]
     },
-    "2612-48936": {
-      "slug": "2612-48936",
-      "typedId": "paper/2612-48936",
-      "name": "ProtoGuard: Safe and Token-Efficient LLM Agent Interaction Through Formal Protocols",
+    "2612-50975": {
+      "slug": "2612-50975",
+      "typedId": "paper/2612-50975",
+      "name": "Physical RSI Gym: An Evaluation Framework for Physical Recursive-Self-Improvement",
       "type": "paper",
-      "summary": "LLM agent teams are commonly coordinated through workflow graphs, yet structural and input/output type checks do not ensure interaction safety: agents may deadlock, fail to propagate decisions, or...",
+      "summary": "Recent advances in physical recursive self-improvement (RSI) have demonstrated the potential of robot-use agent (RUA) to improve autonomously through physical interaction. However, systematic evalu...",
+      "tags": [
+        "arxiv",
+        "cs.RO"
+      ]
+    },
+    "2612-50976": {
+      "slug": "2612-50976",
+      "typedId": "paper/2612-50976",
+      "name": "Robust-RSI: Fault Repair in Autonomous Model Training for Recursive Self-Improvement",
+      "type": "paper",
+      "summary": "Autonomous model training offers a promising path toward recursive self-improvement (RSI). As agents train stronger models, the training pipelines behind them become the foundation for subsequent r...",
       "tags": [
         "arxiv",
         "cs.AI"
       ]
     },
-    "2612-48948": {
-      "slug": "2612-48948",
-      "typedId": "paper/2612-48948",
-      "name": "When a Second Look Helps Tool-Using Agents: Timing and Information in Pre-Execution Checks",
+    "2612-50984": {
+      "slug": "2612-50984",
+      "typedId": "paper/2612-50984",
+      "name": "Before Declaring a Winner in LLM Evaluation: The Power Limits of Two Aggregate Scores",
       "type": "paper",
-      "summary": "Tool-using agents often take a second look at a proposed action before it executes, but end-to-end evaluations do not show when this check helps or what it should show. We separate the two question...",
-      "tags": [
-        "arxiv",
-        "cs.CL"
-      ]
-    },
-    "2612-48954": {
-      "slug": "2612-48954",
-      "typedId": "paper/2612-48954",
-      "name": "Mobformer: A Spatiotemporal Mobility Behavior-Guided Transformer for Shared Bike Status Identification Using GPS Trajectories and Trip Records",
-      "type": "paper",
-      "summary": "The rapid expansion of Dockless Bike-Sharing Systems has greatly improved urban last-mile connectivity, yet large-scale deployments face growing challenges in fleet maintenance and service reliabil...",
+      "summary": "When two language models are evaluated on the same benchmark subset, their scores generally do not reveal how often exactly one model succeeds. We quantify how omitting this disagreement count limi...",
       "tags": [
         "arxiv",
         "cs.AI"
       ]
     },
-    "2612-48956": {
-      "slug": "2612-48956",
-      "typedId": "paper/2612-48956",
-      "name": "Pretraining and Fine-Tuning Behaviour Language Models for Goal-Conditioned Control",
+    "2612-50987": {
+      "slug": "2612-50987",
+      "typedId": "paper/2612-50987",
+      "name": "From Pixels to Features: Rethinking Visual Compression for Multimodal Embeddings",
       "type": "paper",
-      "summary": "Large language models are pretrained on next-token prediction and refined by reinforcement learning, a procedure that does not require the data to be language. We apply it to the behaviour of an ag...",
+      "summary": "Multimodal embedding models encode images, text, and documents into a shared space, but long visual sequences impose substantial encoding costs. Pruning methods that require attention maps, class t...",
       "tags": [
         "arxiv",
-        "cs.AI"
+        "cs.CV"
       ]
     },
-    "2612-48968": {
-      "slug": "2612-48968",
-      "typedId": "paper/2612-48968",
-      "name": "Hierarchical Sorting under Parameter Uncertainty: An ELECTRE TRI-B and Stochastic Acceptability Analysis of the Freedom and Prosperity Indexes",
+    "2612-50992": {
+      "slug": "2612-50992",
+      "typedId": "paper/2612-50992",
+      "name": "OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning",
       "type": "paper",
-      "summary": "Composite indicators are widely used to compare countries, yet a single point classification can conceal heterogeneous national profiles and convey unwarranted precision. This study combines the Mu...",
-      "tags": [
-        "arxiv",
-        "cs.AI"
-      ]
-    },
-    "2612-48971": {
-      "slug": "2612-48971",
-      "typedId": "paper/2612-48971",
-      "name": "Large Language Models as Short-Answer Markers: Reference Answers, Rater Bias and the Human Agreement Ceiling on Public Benchmarks",
-      "type": "paper",
-      "summary": "Short answers have traditionally been marked manually, which is slow and varies between markers. Large language models (LLMs) are increasingly used to automate this task, yet their agreement with h...",
-      "tags": [
-        "arxiv",
-        "cs.AI"
-      ]
-    },
-    "2612-48986": {
-      "slug": "2612-48986",
-      "typedId": "paper/2612-48986",
-      "name": "Letting LLMs' Own Predictions Guide Context Compression through Attention Write Projections",
-      "type": "paper",
-      "summary": "Context compression shortens the inputs of large language models (LLMs) while preserving task-relevant information. Attention weights indicate where a model attends but reveal little about what it...",
-      "tags": [
-        "arxiv",
-        "cs.AI"
-      ]
-    },
-    "2612-48987": {
-      "slug": "2612-48987",
-      "typedId": "paper/2612-48987",
-      "name": "LOOM: A General-Purpose Data System Design for Pushing Verifiable Environments to the Capability Frontier",
-      "type": "paper",
-      "summary": "Agents increasingly handle end-to-end engineering tasks across model development, from data preparation and environment setup to training and evaluation. What agents can learn from execution feedba...",
-      "tags": [
-        "arxiv",
-        "cs.SE"
-      ]
-    },
-    "2612-49032": {
-      "slug": "2612-49032",
-      "typedId": "paper/2612-49032",
-      "name": "Doubt Where Doubt Is Due: Metacognitive AI and the Use of Peer Information in Collective Decisions",
-      "type": "paper",
-      "summary": "Organizations often make their consequential decisions collectively. However, groups often fail to realize the potential of their members' knowledge. One reason is the misalignment between members'...",
-      "tags": [
-        "arxiv",
-        "cs.HC"
-      ]
-    },
-    "2612-49041": {
-      "slug": "2612-49041",
-      "typedId": "paper/2612-49041",
-      "name": "Recalibrated Routing for LLM Judges: Optimizing Classification Metrics On A Budget",
-      "type": "paper",
-      "summary": "Routing is important in LLM-as-a-judge research because it combines models with different comparative strengths in a cost-effective manner. In practice, performance of such routers is often measure...",
-      "tags": [
-        "arxiv",
-        "cs.AI"
-      ]
-    },
-    "2612-49042": {
-      "slug": "2612-49042",
-      "typedId": "paper/2612-49042",
-      "name": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
-      "type": "paper",
-      "summary": "AI agents built on large language models (LLMs) stop to ask clarifying questions when a request is underspecified. Often the question is a multiple-choice menu. The agent writes the options itself,...",
-      "tags": [
-        "arxiv",
-        "cs.CL"
-      ]
-    },
-    "2612-49047": {
-      "slug": "2612-49047",
-      "typedId": "paper/2612-49047",
-      "name": "Return to the Rules: Black-Box LLMs Synthesizing Self-Evolving White-Box Decision Strategies on AI-Esport Bench",
-      "type": "paper",
-      "summary": "Deep reinforcement learning produces strong game players that are hard to audit or repair, while hand-written rules are inspectable yet bounded by manual authoring complexity. We study Return to th...",
-      "tags": [
-        "arxiv",
-        "cs.AI"
-      ]
-    },
-    "2612-49050": {
-      "slug": "2612-49050",
-      "typedId": "paper/2612-49050",
-      "name": "How Many Answers Should We Retry: The Limits of Re-optimization after Conformal Calibration",
-      "type": "paper",
-      "summary": "Language model services can retry difficult requests with a larger model. Because a retry can spoil a correct answer, the service must decide how far to proceed down a ranked list. Operators often...",
-      "tags": [
-        "arxiv",
-        "cs.CL"
-      ]
-    },
-    "2612-49083": {
-      "slug": "2612-49083",
-      "typedId": "paper/2612-49083",
-      "name": "Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation",
-      "type": "paper",
-      "summary": "Large language model (LLM) agents are increasingly deployed in open-ended environments where task objectives are under-specified and no task-specific evaluator is available. Reinforcement learning...",
+      "summary": "Omni-modal agents answer questions from text corpora, knowledge bases, long documents and audio-video streams, reading their evidence natively as pixels, pages, frames and sound. Existing methods i...",
       "tags": [
         "arxiv",
         "cs.LG"
       ]
     },
-    "2612-49087": {
-      "slug": "2612-49087",
-      "typedId": "paper/2612-49087",
-      "name": "Generic Identification in Tree-Shaped Structural Causal Models: A Complete Graphical Criterion",
+    "2612-51000": {
+      "slug": "2612-51000",
+      "typedId": "paper/2612-51000",
+      "name": "SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents",
       "type": "paper",
-      "summary": "In a linear structural causal model, every directed edge carries a direct causal effect, and confounding is modeled by correlated error terms (bidirected edges). An effect is generically identifiab...",
+      "summary": "Long-term memory lets a frozen large language model (LLM) agent answer from experience beyond its context window, which is increasingly omni-modal: text, images, audio and video. Agent memory has g...",
       "tags": [
         "arxiv",
         "cs.AI"
       ]
     },
-    "2612-49102": {
-      "slug": "2612-49102",
-      "typedId": "paper/2612-49102",
-      "name": "Understanding Hidden-State Structure for Latent Communication in Multi-Agent LLMs",
+    "2612-51004": {
+      "slug": "2612-51004",
+      "typedId": "paper/2612-51004",
+      "name": "When Does Prediction Help Planning? A Survey of World Models for Language Agents",
       "type": "paper",
-      "summary": "Latent communication methods for multi-agent LLMs often split hidden states into shared and private components, yet how agents' internal representations differ, how shared context reshapes them, an...",
+      "summary": "Language agents use world models to anticipate the consequences of actions, plan, and learn policies. It remains unclear how reliably predictive fidelity guides model selection. We classify 126 stu...",
+      "tags": [
+        "arxiv",
+        "cs.CL"
+      ]
+    },
+    "2612-51042": {
+      "slug": "2612-51042",
+      "typedId": "paper/2612-51042",
+      "name": "Peacodec: Automatic Compressor Discovery with AI",
+      "type": "paper",
+      "summary": "Scalable learning for AI and sensing poses new challenges for efficient storage and transfer that existing approaches fail to fully address. We present Peacodec, an open-source tool with which AI a...",
       "tags": [
         "arxiv",
         "cs.AI"
       ]
     },
-    "2612-49124": {
-      "slug": "2612-49124",
-      "typedId": "paper/2612-49124",
-      "name": "Optimizing Differentially Private Inference for Heterogeneous Data Partitions",
+    "2612-51058": {
+      "slug": "2612-51058",
+      "typedId": "paper/2612-51058",
+      "name": "Fighting Goodhart's Law: Measuring Generalization Surprise in AI",
       "type": "paper",
-      "summary": "We study hypothesis testing and mean estimation from $N$ observations partitioned across $m$ centers that cannot pool records. Center $i$ privatizes a statistic of its $n_i$ observations under $\\va...",
-      "tags": [
-        "arxiv",
-        "math.ST"
-      ]
-    },
-    "2612-49141": {
-      "slug": "2612-49141",
-      "typedId": "paper/2612-49141",
-      "name": "Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks",
-      "type": "paper",
-      "summary": "Immersive 3D scene streaming over fifth-generation and beyond (5G/B5G) networks is expected to support demanding applications such as extended reality, holographic communication,and interactive vol...",
+      "summary": "AI evaluation shapes users', researchers', and policymakers' expectations of AI systems, yet the evaluation literature often overlooks evaluating AI systems' difficult-to-predict generalization. To...",
       "tags": [
         "arxiv",
         "cs.AI"
       ]
     },
-    "2612-49152": {
-      "slug": "2612-49152",
-      "typedId": "paper/2612-49152",
-      "name": "Threat Protection Configuration for AI-Assisted Programming",
+    "2612-51061": {
+      "slug": "2612-51061",
+      "typedId": "paper/2612-51061",
+      "name": "Evolving Physics Simulators via Next-Frame Prediction with Agent Swarms",
       "type": "paper",
-      "summary": "AI coding assistants reduce programming effort, but over-reliance on them can bypass the attention, understanding, and judgment that programmers would otherwise exercise when writing code themselve...",
+      "summary": "Humans develop a mechanistic model of the physical world through interpretable theories, and improve them with data using the scientific method. Video world models also improve with data, but store...",
       "tags": [
         "arxiv",
-        "cs.HC"
+        "cs.AI"
       ]
     },
-    "2612-49157": {
-      "slug": "2612-49157",
-      "typedId": "paper/2612-49157",
-      "name": "AnthroVLA: Towards Human-Like Whole-Body Intelligence",
+    "2612-51072": {
+      "slug": "2612-51072",
+      "typedId": "paper/2612-51072",
+      "name": "Retrieve, Expand, Decide: A Modular Design Framework for Long-Term Memory Access",
       "type": "paper",
-      "summary": "Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajector...",
+      "summary": "Long-term memory systems have moved well beyond single-step retrieval, yet the retriever remains virtually the only reusable component, leaving strong mechanisms across systems unable to work toget...",
       "tags": [
         "arxiv",
-        "cs.RO"
+        "cs.AI"
+      ]
+    },
+    "2612-51084": {
+      "slug": "2612-51084",
+      "typedId": "paper/2612-51084",
+      "name": "Understanding the Principles and Techniques of Efficient LLM Inference",
+      "type": "paper",
+      "summary": "On the same phone, a language model can process a prompt faster on the GPU and generate subsequent tokens faster on the CPU. On a server, batch size offers a way to balance aggregate throughput and...",
+      "tags": [
+        "arxiv",
+        "cs.LG"
+      ]
+    },
+    "2612-51092": {
+      "slug": "2612-51092",
+      "typedId": "paper/2612-51092",
+      "name": "Same Procedure, Different Rules: Continuous Error-Driven Adaptation Across Contexts",
+      "type": "paper",
+      "summary": "Agents deployed across organizations face a structured stability-plasticity problem. They must reuse common procedures while keeping policy exceptions local, since a repair that works in one organi...",
+      "tags": [
+        "arxiv",
+        "cs.AI"
+      ]
+    },
+    "2612-51103": {
+      "slug": "2612-51103",
+      "typedId": "paper/2612-51103",
+      "name": "Forgetting Is the Easy Part: What Continual Learning Actually Requires, from Corrections to Shared Memory",
+      "type": "paper",
+      "summary": "A deployed language model stays fixed, whereas the libraries and facts it was trained on continue to change. We ask what continued training from a store of versioned facts must contain for a model...",
+      "tags": [
+        "arxiv",
+        "cs.LG"
+      ]
+    },
+    "2612-51113": {
+      "slug": "2612-51113",
+      "typedId": "paper/2612-51113",
+      "name": "Sign-Symmetric Perturbation Credit for RLVR: Reward-Free Neutrality and Conflict Reasoning Without CoT Grading",
+      "type": "paper",
+      "summary": "Outcome-supervised reinforcement learning with verifiable rewards (RLVR) improves reasoning without critics, yet uniform credit fails under perturbed premises by conflating prompt-coupled steps wit...",
+      "tags": [
+        "arxiv",
+        "cs.LG"
+      ]
+    },
+    "2612-51114": {
+      "slug": "2612-51114",
+      "typedId": "paper/2612-51114",
+      "name": "Modeling Longitudinal Patient States with an EHR World Model",
+      "type": "paper",
+      "summary": "Medical world models offer a framework for representing evolving patient states and anticipating future clinical outcomes. Longitudinal electronic health records (EHRs) provide a rich foundation fo...",
+      "tags": [
+        "arxiv",
+        "cs.LG"
+      ]
+    },
+    "2612-51117": {
+      "slug": "2612-51117",
+      "typedId": "paper/2612-51117",
+      "name": "Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning",
+      "type": "paper",
+      "summary": "State tracking asks a model to answer questions about the state that a sequence of updates produces. A multimodal large language model can answer such a question correctly under two orders of the s...",
+      "tags": [
+        "arxiv",
+        "cs.CL"
+      ]
+    },
+    "2612-51122": {
+      "slug": "2612-51122",
+      "typedId": "paper/2612-51122",
+      "name": "LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models",
+      "type": "paper",
+      "summary": "World models that plan from images usually need an action label for every step of every episode. LaFreeWM needs labels for only a few: it trains a compact encoder and latent dynamics model end to e...",
+      "tags": [
+        "arxiv",
+        "cs.CV"
+      ]
+    },
+    "2612-51130": {
+      "slug": "2612-51130",
+      "typedId": "paper/2612-51130",
+      "name": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
+      "type": "paper",
+      "summary": "Frontier models meet long inputs by widening the context window. Complementary learning systems theory predicts that a transformer alone is incomplete: like a neocortex without a hippocampus, one s...",
+      "tags": [
+        "arxiv",
+        "cs.LG"
+      ]
+    },
+    "2612-51184": {
+      "slug": "2612-51184",
+      "typedId": "paper/2612-51184",
+      "name": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+      "type": "paper",
+      "summary": "Language models are increasingly deployed as agents that interact with other agents, raising the possibility that information from prior interactions may shape subsequent behavior. We investigate w...",
+      "tags": [
+        "arxiv",
+        "cs.AI"
+      ]
+    },
+    "mit-news-ai-https-news-mit-edu-2026-ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231": {
+      "slug": "mit-news-ai-https-news-mit-edu-2026-ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
+      "typedId": "news/mit-news-ai-https-news-mit-edu-2026-ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
+      "name": "AI-powered approach could unlock more powerful magnets for fusion energy",
+      "type": "news",
+      "summary": "MIT researchers developed a way to simulate the effect of microstructural defects in the superconducting magnets that enable smaller fusion reactors.",
+      "tags": [
+        "news",
+        "mit-news-ai"
+      ]
+    },
+    "huggingface-blog-https-huggingface-co-blog-agentic-resource-discovery": {
+      "slug": "huggingface-blog-https-huggingface-co-blog-agentic-resource-discovery",
+      "typedId": "news/huggingface-blog-https-huggingface-co-blog-agentic-resource-discovery",
+      "name": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World&apos;s Open Data",
+      "type": "news",
+      "summary": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World&apos;s Open Data",
+      "tags": [
+        "news",
+        "huggingface-blog"
       ]
     },
     "google-ai-blog-https-blog-google-innovation-and-ai-technology-ai-google-ai-updates-december-2026": {
@@ -1634,105 +1656,6 @@
       "name": "How we measure alignment",
       "type": "news",
       "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-      "tags": [
-        "news",
-        "openai-blog"
-      ]
-    },
-    "huggingface-blog-https-huggingface-co-blog-servicenow-ai-eva-bench-goes-multilingual": {
-      "slug": "huggingface-blog-https-huggingface-co-blog-servicenow-ai-eva-bench-goes-multilingual",
-      "typedId": "news/huggingface-blog-https-huggingface-co-blog-servicenow-ai-eva-bench-goes-multilingual",
-      "name": "EVA-Bench Goes Multilingual: What English Scores Don&apos;t Tell You",
-      "type": "news",
-      "summary": "EVA-Bench Goes Multilingual: What English Scores Don&apos;t Tell You",
-      "tags": [
-        "news",
-        "huggingface-blog"
-      ]
-    },
-    "huggingface-blog-https-huggingface-co-blog-voice-code-bench": {
-      "slug": "huggingface-blog-https-huggingface-co-blog-voice-code-bench",
-      "typedId": "news/huggingface-blog-https-huggingface-co-blog-voice-code-bench",
-      "name": "Voice Code Bench joins the Open ASR Leaderboard",
-      "type": "news",
-      "summary": "Voice Code Bench joins the Open ASR Leaderboard",
-      "tags": [
-        "news",
-        "huggingface-blog"
-      ]
-    },
-    "openai-blog-https-openai-com-business-customer-stories-godaddy": {
-      "slug": "openai-blog-https-openai-com-business-customer-stories-godaddy",
-      "typedId": "news/openai-blog-https-openai-com-business-customer-stories-godaddy",
-      "name": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-      "type": "news",
-      "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
-      "tags": [
-        "news",
-        "openai-blog"
-      ]
-    },
-    "openai-blog-https-openai-com-business-customer-stories-leave-a-nest": {
-      "slug": "openai-blog-https-openai-com-business-customer-stories-leave-a-nest",
-      "typedId": "news/openai-blog-https-openai-com-business-customer-stories-leave-a-nest",
-      "name": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "type": "news",
-      "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-      "tags": [
-        "news",
-        "openai-blog"
-      ]
-    },
-    "openai-blog-https-openai-com-business-customer-stories-momentic": {
-      "slug": "openai-blog-https-openai-com-business-customer-stories-momentic",
-      "typedId": "news/openai-blog-https-openai-com-business-customer-stories-momentic",
-      "name": "Momentic builds software tests that adapt as products change",
-      "type": "news",
-      "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-      "tags": [
-        "news",
-        "openai-blog"
-      ]
-    },
-    "openai-blog-https-openai-com-index-bringing-dots-to-more-people-in-chatgpt": {
-      "slug": "openai-blog-https-openai-com-index-bringing-dots-to-more-people-in-chatgpt",
-      "typedId": "news/openai-blog-https-openai-com-index-bringing-dots-to-more-people-in-chatgpt",
-      "name": "Bringing dots to more people in ChatGPT",
-      "type": "news",
-      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-      "tags": [
-        "news",
-        "openai-blog"
-      ]
-    },
-    "openai-blog-https-openai-com-index-expanding-our-salesforce-partnership": {
-      "slug": "openai-blog-https-openai-com-index-expanding-our-salesforce-partnership",
-      "typedId": "news/openai-blog-https-openai-com-index-expanding-our-salesforce-partnership",
-      "name": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "type": "news",
-      "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-      "tags": [
-        "news",
-        "openai-blog"
-      ]
-    },
-    "openai-blog-https-openai-com-index-joint-statement-post-quantum-cryptography": {
-      "slug": "openai-blog-https-openai-com-index-joint-statement-post-quantum-cryptography",
-      "typedId": "news/openai-blog-https-openai-com-index-joint-statement-post-quantum-cryptography",
-      "name": "Joint statement on transition to post-quantum cryptography",
-      "type": "news",
-      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
-      "tags": [
-        "news",
-        "openai-blog"
-      ]
-    },
-    "openai-blog-https-openai-com-index-the-demand-for-frontier-intelligence": {
-      "slug": "openai-blog-https-openai-com-index-the-demand-for-frontier-intelligence",
-      "typedId": "news/openai-blog-https-openai-com-index-the-demand-for-frontier-intelligence",
-      "name": "The demand for frontier intelligence",
-      "type": "news",
-      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
       "tags": [
         "news",
         "openai-blog"

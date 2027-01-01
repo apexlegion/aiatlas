@@ -1,0 +1,66 @@
+{
+  "type": "paper",
+  "slug": "2612-51058",
+  "name": "Fighting Goodhart's Law: Measuring Generalization Surprise in AI",
+  "summary": "AI evaluation shapes users', researchers', and policymakers' expectations of AI systems, yet the evaluation literature often overlooks evaluating AI systems' difficult-to-predict generalization. To...",
+  "description": "AI evaluation shapes users', researchers', and policymakers' expectations of AI systems, yet the evaluation literature often overlooks evaluating AI systems' difficult-to-predict generalization. To address this, we introduce generalization surprise, a metric approximating how surprised people would be by an AI system's performance on a new problem, given reported evaluation results. Using a model of human expectations, we evaluate five families of AI systems on a new suite of 81 diverse benchmarks, GeneralBench, and demonstrate our metric's useful properties. First, generalization surprise...",
+  "tags": [
+    "arxiv",
+    "cs.AI"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv abstract",
+      "href": "https://arxiv.org/abs/2612.51058v1"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-31",
+      "type": "paper",
+      "title": "Published on arXiv",
+      "description": "Listed in category cs.AI.",
+      "href": "https://arxiv.org/abs/2612.51058v1"
+    }
+  ],
+  "authors": [
+    "Lexin Zhou",
+    "Michel Liao",
+    "Ruiyu Wang",
+    "Kaiqu Liang",
+    "Boyi Wei",
+    "Zeyu Shen",
+    "Wenhao Chai",
+    "James Zhang",
+    "Luxi He",
+    "Hayoung Jung",
+    "Siji Chen",
+    "Bo Peng",
+    "Narutatsu Ri",
+    "Chenyue Li",
+    "Kylie Zhang",
+    "Zirui Cheng",
+    "Joie Zhang",
+    "Zhuofu Chen",
+    "Zhifei Li",
+    "Jiashi Yin",
+    "Ethan Kim",
+    "Chengyue Zhang",
+    "Kincaid MacDonald",
+    "Nimra Nadeem",
+    "Patty Liu",
+    "Naicheng He",
+    "Sunny Yu",
+    "Kei Yasoda",
+    "Kai Yamagami",
+    "Blossom Metevier",
+    "Chung Peng Lee",
+    "Dominik Stammbach",
+    "Thomas L. Griffiths",
+    "Peter Henderson"
+  ],
+  "paperId": "2612.51058",
+  "category": "cs.AI",
+  "publishedAt": "2026-12-31",
+  "abstract": "AI evaluation shapes users', researchers', and policymakers' expectations of AI systems, yet the evaluation literature often overlooks evaluating AI systems' difficult-to-predict generalization. To address this, we introduce generalization surprise, a metric approximating how surprised people would be by an AI system's performance on a new problem, given reported evaluation results. Using a model of human expectations, we evaluate five families of AI systems on a new suite of 81 diverse benchmarks, GeneralBench, and demonstrate our metric's useful properties. First, generalization surprise..."
+}

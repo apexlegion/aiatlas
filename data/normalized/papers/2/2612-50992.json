@@ -1,0 +1,39 @@
+{
+  "type": "paper",
+  "slug": "2612-50992",
+  "name": "OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning",
+  "summary": "Omni-modal agents answer questions from text corpora, knowledge bases, long documents and audio-video streams, reading their evidence natively as pixels, pages, frames and sound. Existing methods i...",
+  "description": "Omni-modal agents answer questions from text corpora, knowledge bases, long documents and audio-video streams, reading their evidence natively as pixels, pages, frames and sound. Existing methods improve what such agents look at with active perception and reinforcement learning (RL) and what they keep with context compaction, but still face challenges in window saturation before the call budget, evidence lost to compaction, and credit assignment across folds. To address these challenges, we propose OmniPlex-RL, a native omni-modal agent trained by single-rollout RL. It introduces segments t...",
+  "tags": [
+    "arxiv",
+    "cs.LG"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv abstract",
+      "href": "https://arxiv.org/abs/2612.50992v1"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-31",
+      "type": "paper",
+      "title": "Published on arXiv",
+      "description": "Listed in category cs.LG.",
+      "href": "https://arxiv.org/abs/2612.50992v1"
+    }
+  ],
+  "authors": [
+    "Haoran Luo",
+    "Shangyang Wu",
+    "Ziyue Zhu",
+    "Qika Lin",
+    "Jiapu Wang",
+    "Siqiang Luo",
+    "Luu Anh Tuan"
+  ],
+  "paperId": "2612.50992",
+  "category": "cs.LG",
+  "publishedAt": "2026-12-31",
+  "abstract": "Omni-modal agents answer questions from text corpora, knowledge bases, long documents and audio-video streams, reading their evidence natively as pixels, pages, frames and sound. Existing methods improve what such agents look at with active perception and reinforcement learning (RL) and what they keep with context compaction, but still face challenges in window saturation before the call budget, evidence lost to compaction, and credit assignment across folds. To address these challenges, we propose OmniPlex-RL, a native omni-modal agent trained by single-rollout RL. It introduces segments t..."
+}

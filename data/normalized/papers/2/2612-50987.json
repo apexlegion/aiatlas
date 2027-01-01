@@ -1,0 +1,38 @@
+{
+  "type": "paper",
+  "slug": "2612-50987",
+  "name": "From Pixels to Features: Rethinking Visual Compression for Multimodal Embeddings",
+  "summary": "Multimodal embedding models encode images, text, and documents into a shared space, but long visual sequences impose substantial encoding costs. Pruning methods that require attention maps, class t...",
+  "description": "Multimodal embedding models encode images, text, and documents into a shared space, but long visual sequences impose substantial encoding costs. Pruning methods that require attention maps, class tokens, or a paired retrieval query restrict compression to particular architectures or input configurations. We analyze visual redundancy across pixel and feature spaces and show that local token structure and cross-layer information transfer shape embedding stability. These findings motivate DuaCE, a training-free method that combines adaptive image resolution with local feature summaries and com...",
+  "tags": [
+    "arxiv",
+    "cs.CV"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv abstract",
+      "href": "https://arxiv.org/abs/2612.50987v1"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-31",
+      "type": "paper",
+      "title": "Published on arXiv",
+      "description": "Listed in category cs.CV.",
+      "href": "https://arxiv.org/abs/2612.50987v1"
+    }
+  ],
+  "authors": [
+    "Hongli Wen",
+    "Zhinan Xie",
+    "Xing Lan",
+    "Qinghao Hu",
+    "Jian Cheng",
+    "Peisong Wang"
+  ],
+  "paperId": "2612.50987",
+  "category": "cs.CV",
+  "publishedAt": "2026-12-31",
+  "abstract": "Multimodal embedding models encode images, text, and documents into a shared space, but long visual sequences impose substantial encoding costs. Pruning methods that require attention maps, class tokens, or a paired retrieval query restrict compression to particular architectures or input configurations. We analyze visual redundancy across pixel and feature spaces and show that local token structure and cross-layer information transfer shape embedding stability. These findings motivate DuaCE, a training-free method that combines adaptive image resolution with local feature summaries and com..."
+}

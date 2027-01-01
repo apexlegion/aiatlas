@@ -1,0 +1,41 @@
+{
+  "type": "paper",
+  "slug": "2612-51114",
+  "name": "Modeling Longitudinal Patient States with an EHR World Model",
+  "summary": "Medical world models offer a framework for representing evolving patient states and anticipating future clinical outcomes. Longitudinal electronic health records (EHRs) provide a rich foundation fo...",
+  "description": "Medical world models offer a framework for representing evolving patient states and anticipating future clinical outcomes. Longitudinal electronic health records (EHRs) provide a rich foundation for this goal, but their long, irregular event sequences and heterogeneous measurements complicate patient-state modeling. Here we introduce EHR-State, an EHR world model with more than 1B parameters that learns transferable patient-state representations from longitudinal clinical event sequences. EHR-State combines a semantics-aware event tokenizer with a causal Transformer to integrate longitudina...",
+  "tags": [
+    "arxiv",
+    "cs.LG"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv abstract",
+      "href": "https://arxiv.org/abs/2612.51114v1"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-31",
+      "type": "paper",
+      "title": "Published on arXiv",
+      "description": "Listed in category cs.LG.",
+      "href": "https://arxiv.org/abs/2612.51114v1"
+    }
+  ],
+  "authors": [
+    "Zikun Wan",
+    "Pengcheng Qiu",
+    "Jiaen You",
+    "Hanyong Sun",
+    "Yanfeng Wang",
+    "Ya Zhang",
+    "Weidi Xie",
+    "Taihua Yang",
+    "Chaoyi Wu"
+  ],
+  "paperId": "2612.51114",
+  "category": "cs.LG",
+  "publishedAt": "2026-12-31",
+  "abstract": "Medical world models offer a framework for representing evolving patient states and anticipating future clinical outcomes. Longitudinal electronic health records (EHRs) provide a rich foundation for this goal, but their long, irregular event sequences and heterogeneous measurements complicate patient-state modeling. Here we introduce EHR-State, an EHR world model with more than 1B parameters that learns transferable patient-state representations from longitudinal clinical event sequences. EHR-State combines a semantics-aware event tokenizer with a causal Transformer to integrate longitudina..."
+}

@@ -1,0 +1,46 @@
+{
+  "type": "paper",
+  "slug": "2612-50976",
+  "name": "Robust-RSI: Fault Repair in Autonomous Model Training for Recursive Self-Improvement",
+  "summary": "Autonomous model training offers a promising path toward recursive self-improvement (RSI). As agents train stronger models, the training pipelines behind them become the foundation for subsequent r...",
+  "description": "Autonomous model training offers a promising path toward recursive self-improvement (RSI). As agents train stronger models, the training pipelines behind them become the foundation for subsequent rounds, carrying forward any unnoticed faults. Does optimizing for model performance also lead agents to correct faults in the training pipelines they inherit? We introduce \\textbf{Robust-RSI}, a benchmark comprising 116 executable training environments across four post-training paradigms. Agents take over existing training pipelines without knowing whether or where they contain faults. Alongside m...",
+  "tags": [
+    "arxiv",
+    "cs.AI"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv abstract",
+      "href": "https://arxiv.org/abs/2612.50976v1"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-31",
+      "type": "paper",
+      "title": "Published on arXiv",
+      "description": "Listed in category cs.AI.",
+      "href": "https://arxiv.org/abs/2612.50976v1"
+    }
+  ],
+  "authors": [
+    "Zeyi Chen",
+    "Enqi Cai",
+    "Weifan Yu",
+    "Zihan Ding",
+    "Lejun Zhang",
+    "Xianyang Liu",
+    "Zihan Guo",
+    "Fan Yang",
+    "Qian Feng",
+    "Guanchu Wang",
+    "Guang Chen",
+    "Weinan Zhang",
+    "Xia Hu",
+    "Shangding Gu"
+  ],
+  "paperId": "2612.50976",
+  "category": "cs.AI",
+  "publishedAt": "2026-12-31",
+  "abstract": "Autonomous model training offers a promising path toward recursive self-improvement (RSI). As agents train stronger models, the training pipelines behind them become the foundation for subsequent rounds, carrying forward any unnoticed faults. Does optimizing for model performance also lead agents to correct faults in the training pipelines they inherit? We introduce \\textbf{Robust-RSI}, a benchmark comprising 116 executable training environments across four post-training paradigms. Agents take over existing training pipelines without knowing whether or where they contain faults. Alongside m..."
+}
