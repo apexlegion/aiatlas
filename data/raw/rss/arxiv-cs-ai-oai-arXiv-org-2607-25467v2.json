@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2607.25467v2",
+  "fetchedAt": "2027-01-02T08:58:15.678Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2607.25467v2",
+    "title": "Seen, Said, or Forgotten? A Causal Audit of Visual KV Memory Across Dialog Turns",
+    "link": "https://arxiv.org/abs/2607.25467",
+    "description": "arXiv:2607.25467v2 Announce Type: replace-cross Abstract: Stateful multimodal assistants encode an image once and reuse its visual key-value (KV) cache across turns. Attention-guided eviction discards low-attention visual tokens, assuming they are unneeded later. Small benchmark averages leave unclear whether attention predicts future queries or whether averages hide forgetting. We introduce the Causal Visual Memory Audit (CVMA), a controlled cache-masking framework reusing one turn-1 prefill to test three questions along one dialog: whether attention predicts future region utility, when eviction harms later answers, and when assistant-text KV replaces removed image KV. Across Qwen2.5-VL and Idefics3 on VisDial and ConvBench, turn-1 attention ranks future-useful regions worse than random while a single-region oracle outperforms random by a wide margin; removing endpoint sinks or captions leaves attention negative or at chance. Averages hide this failure through visually independent turns where dropping tokens lowers loss, and verbalization, where assistant-text KV rescues stated facts while leaving seen-yet-unsaid details vulnerable. Low current attention therefore cannot show which tokens are safe to drop.",
+    "publishedAt": "2027-01-02",
+    "author": "Hong Chen, Kang Chen, Yuxuan Fan, Bo Wang, Yubo Gao, Yuanlin Chu, Xuming Hu",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

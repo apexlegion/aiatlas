@@ -1,0 +1,30 @@
+{
+  "type": "news",
+  "slug": "arxiv-cs-ai-oai-arxiv-org-2612-27713v4",
+  "name": "REINFORCE-K: Stable Asynchronous RL with KL-Regularized Importance Sampling",
+  "summary": "arXiv:2612.27713v4 Announce Type: replace-cross Abstract: Asynchronous reinforcement learning (RL) lets a language model keep learning while its rollouts are still being generated, at the price of...",
+  "description": "arXiv:2612.27713v4 Announce Type: replace-cross Abstract: Asynchronous reinforcement learning (RL) lets a language model keep learning while its rollouts are still being generated, at the price of a mismatch: the rollout engine and the learner assign different probabilities to the same token, because the engine's weights are older (weight lag) and its numerical kernels differ (kernel mismatch)....",
+  "tags": [
+    "news",
+    "arxiv-cs-ai"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv cs.AI",
+      "href": "https://arxiv.org/abs/2612.27713"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2027-01-02",
+      "type": "milestone",
+      "title": "Published",
+      "description": "Posted by arXiv cs.AI.",
+      "href": "https://arxiv.org/abs/2612.27713"
+    }
+  ],
+  "source": "arXiv cs.AI",
+  "publishedAt": "2027-01-02",
+  "expiryAt": "2027-02-01T00:00:00.000Z",
+  "author": "Jian Hu, Yifan Zhang, Binfeng Xu, Hao Zhang, Linglin Jing, Shaokun Zhang, Yunheng Zou, Huiying Li, Jan Kautz, Yi Dong"
+}

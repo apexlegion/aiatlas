@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2604.06155v3",
+  "fetchedAt": "2027-01-02T08:58:15.678Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2604.06155v3",
+    "title": "Toward Consistent World Models with Multi-Token Prediction and Latent Semantic Enhancement",
+    "link": "https://arxiv.org/abs/2604.06155",
+    "description": "arXiv:2604.06155v3 Announce Type: replace-cross Abstract: Whether Large Language Models (LLMs) develop coherent internal world models remains a core debate. While conventional Next-Token Prediction (NTP) focuses on one-step-ahead supervision, Multi-Token Prediction (MTP) has shown promise in learning more structured representations. In this work, we provide a theoretical perspective analyzing the gradient inductive bias of MTP, supported by empirical evidence, showing how gradient coupling can induce representational contractivity under a shared future target and explicit conditions on the model. However, we reveal that standard MTP often suffers from structural hallucinations, where discrete token supervision can encourage illegal shortcuts in latent space that violate environmental constraints. To address this, we propose a novel method Latent Semantic Enhancement MTP (LSE-MTP), which anchors predictions to teacher-forced hidden state trajectories. On synthetic graphs and Manhattan taxi trajectories, LSE-MTP bridges discrete tokens and continuous states, improving representation alignment, reducing structural hallucinations, and increasing robustness to perturbations.",
+    "publishedAt": "2027-01-02",
+    "author": "Qimin Zhong, Hao Liao, Haiming Qin, Mingyang Zhou, Rui Mao, Wei Chen, Naipeng Chao",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

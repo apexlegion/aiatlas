@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2604.23588v2",
+  "fetchedAt": "2027-01-02T08:58:15.678Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2604.23588v2",
+    "title": "Locating Errors in Tables Whose Entries and Totals May Both Be Wrong",
+    "link": "https://arxiv.org/abs/2604.23588",
+    "description": "arXiv:2604.23588v2 Announce Type: replace Abstract: Reports often print a table together with a total for every row, a total for every column and a grand total. We ask what failed sums say about where the mistakes are, when entries and totals can both be wrong. We assume that the correct table adds up exactly, without rounding, and that a correction may replace any printed number by any real number, including a negative one. We look for the shortest lists of corrections that make the table add up. We give a formula for their length and describe when there is only one shortest list. A shortest list need not be the true one, even if it is the only one, because mistakes can cancel in part. Count the row totals as a further column and the column totals as a further row, with the grand total where the two meet. Suppose that the positions of the mistakes are fixed and that their sizes are random with a joint probability density. Then, with probability one, the true corrections are the only shortest list exactly when no three wrong numbers occupy three corners of a rectangle formed by two rows and two columns.",
+    "publishedAt": "2027-01-02",
+    "author": "Ian Liu, Liam Ning, Tom Zheng, Leo Fu, Chris Wu, Betty Guo, Felicity Zhao, Siu Ming Yiu, Jacob Wu",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2612.49778v1",
+  "fetchedAt": "2027-01-02T08:58:15.678Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2612.49778v1",
+    "title": "Cryomni: Cryo-EM Foundation Model Using Self-Supervised Learning",
+    "link": "https://arxiv.org/abs/2612.49778",
+    "description": "arXiv:2612.49778v1 Announce Type: new Abstract: Cryo-electron microscopy (cryo-EM) density maps provide a common source of three-dimensional structural information for structure detection and automated model building, but most deep learning methods are developed for a specific downstream task or modeling workflow. How well representations learned from experimental density maps transfer across these tasks remains unclear. Here we present Cryomni, a cryo-EM foundation model that learns transferable representations of molecular structure directly from experimental density maps. Cryomni was pretrained using self-supervised 3D masked autoencoding on approximately 22,000 experimental cryo-EM maps with reported resolutions of 1-10 angstroms. The pretrained model captures local density patterns and their broader structural context, supporting a range of downstream tasks through task-specific fine-tuning. First, Cryomni improved the detection of atoms, amino acids, protein secondary structures and DNA/RNA density. Second, integrating Cryomni into established de novo modeling workflows improved the accuracy of protein backbone tracing and the precision of base assignments in DNA and RNA. Finally, Cryomni enabled more accurate placement of individual subunits during template-based assembly of protein complexes. Together, these findings demonstrate how self-supervised learning can harness the growing archive of experimental cryo-EM maps to advance automated structure determination across molecular scales.",
+    "publishedAt": "2027-01-02",
+    "author": "Yi Yang, Yuanyuan Zhang, Peng Sun, Guojun Qi, Xiao Wang, Tianfan Fu",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

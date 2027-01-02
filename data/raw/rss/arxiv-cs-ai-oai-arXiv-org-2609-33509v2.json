@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2609.33509v2",
+  "fetchedAt": "2027-01-02T08:58:15.678Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2609.33509v2",
+    "title": "Missing Evidence Triggers No Error: How Open-World LLM Agents Answer User Needs",
+    "link": "https://arxiv.org/abs/2609.33509",
+    "description": "arXiv:2609.33509v2 Announce Type: replace Abstract: Large language model (LLM) agents increasingly browse the web to answer open-ended questions for users. Yet unlike code execution, missing evidence raises no error: do seemingly well-tailored answers, despite visible reasoning, heavy search, and disclaimers, actually rest on user-specific search and verified facts? We study six proprietary, open-weight, and search-RL models by varying factual user details against no-profile baselines and auditing queries, retrieved pages, reports, and premises. When requests stand alone as queries, only of search sessions query user details unless requests explicitly refer to them, yet of reports tailor advice. Page swaps and open-weight activation patching show upper attention layers sustain tailoring by reading the user prompt directly over generic or mismatched pages. Adding user profiles redirects unsupported claims into user-specific premises ( of external tailored reports), often alongside disclaimers; in single-sentence tests, counter-evidence stops endorsements, whereas missing evidence leaves models endorsing options or asserting substitute premises. Explicit query planning nearly doubles user-specific search without reducing unsupported reports. When missing evidence triggers no error, evaluating or rewarding agents by how completely answers address user needs risks rewarding convincing completion without requiring agents to investigate or verify the facts advice depends on.",
+    "publishedAt": "2027-01-02",
+    "author": "Yimin Liu",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

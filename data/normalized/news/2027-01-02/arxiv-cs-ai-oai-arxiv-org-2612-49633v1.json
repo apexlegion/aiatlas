@@ -1,0 +1,30 @@
+{
+  "type": "news",
+  "slug": "arxiv-cs-ai-oai-arxiv-org-2612-49633v1",
+  "name": "BPEByte: Reusing BPE Vocabulary Priors for Robust Patching in Hierarchical Byte-Level Language Models",
+  "summary": "arXiv:2612.49633v1 Announce Type: new Abstract: Modern language models use Byte Pair Encoding (BPE) tokens as both input and prediction units, which makes their behavior depend on tokenizer-specifi...",
+  "description": "arXiv:2612.49633v1 Announce Type: new Abstract: Modern language models use Byte Pair Encoding (BPE) tokens as both input and prediction units, which makes their behavior depend on tokenizer-specific segmentation and causes sensitivity to prompt boundaries and character-level perturbations. Hierarchical byte-level models avoid this issue by operating on raw bytes while grouping them into patches...",
+  "tags": [
+    "news",
+    "arxiv-cs-ai"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv cs.AI",
+      "href": "https://arxiv.org/abs/2612.49633"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2027-01-02",
+      "type": "milestone",
+      "title": "Published",
+      "description": "Posted by arXiv cs.AI.",
+      "href": "https://arxiv.org/abs/2612.49633"
+    }
+  ],
+  "source": "arXiv cs.AI",
+  "publishedAt": "2027-01-02",
+  "expiryAt": "2027-02-01T00:00:00.000Z",
+  "author": "Hyunwoong Bae, Jihwan Kwak, Taesup Moon"
+}

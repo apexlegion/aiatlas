@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2612.47897v2",
+  "fetchedAt": "2027-01-02T08:58:15.678Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2612.47897v2",
+    "title": "Universal law of double descent from a single eigenvalue",
+    "link": "https://arxiv.org/abs/2612.47897",
+    "description": "arXiv:2612.47897v2 Announce Type: replace-cross Abstract: As a machine-learning model grows, its error on new data can fall, peak where the model just fits its training data, and fall again. Explanations of this double descent differ between models. Here we show that it follows from a single eigenvalue, the replicon, which measures the stability of replica symmetry in spin-glass theory. Its inverse amplifies the error and the response to replaced data. For vanishing regularization and independent features of equal variance the replicon equals the relative difference between the numbers of parameters and active constraints. It vanishes where they coincide, producing the peak, and grows again, producing the second descent. The peak is a jamming transition, where the model touches the boundary of replica symmetry breaking. The law unites least squares, support vector machines and logistic regression, with training samples as constraints, and maximum-likelihood learning, with system states. It extends to wide fully connected networks trained with small steps. It specifies when the second descent is absent. For correlated features it predicts further peaks, where the model again approaches this boundary, and the best size between peaks. From one trained model it predicts the stability of classifiers reading language models and their error at other sample sizes.",
+    "publishedAt": "2027-01-02",
+    "author": "Gilhan Kim",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

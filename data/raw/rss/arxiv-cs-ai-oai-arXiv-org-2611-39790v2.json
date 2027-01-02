@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2611.39790v2",
+  "fetchedAt": "2027-01-02T08:58:15.678Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2611.39790v2",
+    "title": "BRAPO: Alternating Belief Refinement and Program Optimization for Autonomous Research Agents",
+    "link": "https://arxiv.org/abs/2611.39790",
+    "description": "arXiv:2611.39790v2 Announce Type: replace Abstract: Autonomous research agents rely on repeated experimentation to improve programs. While high-fidelity experiments provide reliable feedback, their computational cost limits exploration. Low-fidelity experiments offer a cheaper alternative, yet their outcomes can be misleading when used directly to rank candidates. How agents can extract knowledge from these imperfect signals to guide high-fidelity program optimization remains underexplored. We propose BRAPO, a multi-fidelity framework that alternates belief refinement with program optimization. Through targeted low-fidelity experiments, agents test competing hypotheses about program behavior and revise their beliefs in light of experimental evidence. The refined beliefs then guide the generation and selection of programs for high-fidelity evaluation. Across four benchmarks, BRAPO surpasses the strongest of five evolutionary-search baselines with 80% fewer high-fidelity evaluations and achieves 1.64 times its improvement at the same evaluation count.",
+    "publishedAt": "2027-01-02",
+    "author": "Chengzhang Yu, Yiming Zhang, Zhendong Chu, Minghao Yang, Yuqi Fan, Qingsong Wen, Zhanpeng Jin",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "type": "news",
+  "slug": "arxiv-cs-ai-oai-arxiv-org-2612-49771v1",
+  "name": "Timetable: Serving LLM Agents with Efficiency Contexts",
+  "summary": "arXiv:2612.49771v1 Announce Type: cross Abstract: LLM agents have shifted from short, fixed-tool workflows to long-horizon sessions that synthesize arbitrary actions over large contexts. Between tu...",
+  "description": "arXiv:2612.49771v1 Announce Type: cross Abstract: LLM agents have shifted from short, fixed-tool workflows to long-horizon sessions that synthesize arbitrary actions over large contexts. Between turns, actions leave idle KV caches in GPU memory while other sessions wait. This forces a hard trade-off between prefix hit rate and concurrency that depends on pause duration. Popular serving systems...",
+  "tags": [
+    "news",
+    "arxiv-cs-ai"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv cs.AI",
+      "href": "https://arxiv.org/abs/2612.49771"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2027-01-02",
+      "type": "milestone",
+      "title": "Published",
+      "description": "Posted by arXiv cs.AI.",
+      "href": "https://arxiv.org/abs/2612.49771"
+    }
+  ],
+  "source": "arXiv cs.AI",
+  "publishedAt": "2027-01-02",
+  "expiryAt": "2027-02-01T00:00:00.000Z",
+  "author": "Yi Chen, Kaiming Wang, Mengze Tang, Youshan Miao, Fan Yang, Jing Liu, Peng Huang"
+}

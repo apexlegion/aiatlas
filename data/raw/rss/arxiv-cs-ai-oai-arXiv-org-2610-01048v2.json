@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2610.01048v2",
+  "fetchedAt": "2027-01-02T08:58:15.678Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2610.01048v2",
+    "title": "Network World Models as Environments for Algorithm Design on Complex Systems",
+    "link": "https://arxiv.org/abs/2610.01048",
+    "description": "arXiv:2610.01048v2 Announce Type: replace Abstract: World models, which simulate an environment and predict how it changes under actions, are increasingly used in real-world applications such as robotics. Networks are used to model complex systems, which calls for the same tool because actions need to be chosen that don't have an immediate effect. For example, when choosing nodes to seed a marketing campaign in a social network or vaccinating nodes to stop the spread of an infectious disease, the effect of the cascade is the outcome that unfolds over the horizon of steps that follow. Designing an algorithm to select such optimal actions that maximize a score as the expected outcome on a given task is inherently iterative. Prior works have relied on simulation-based methods, whose cost becomes a bottleneck when algorithms are evaluated over many sampled trajectories and on large networks. We propose a Network World Model framework that learns a network's unknown diffusion dynamics under actions over time, applies each action to the network, and predicts the expected outcome that follows. Within an algorithm design loop, the world model is used as a fast evaluation environment for a coding agent. The coding agent refines algorithms using feedback derived from the world model's full rollouts, like action-level credit and counterfactual probes. Across eight network tasks and five diffusion models, the designed algorithms match or beat the strongest reported baselines in 138 of 141 settings, with up to 14.5 times faster rollouts compared to Monte Carlo simulation.",
+    "publishedAt": "2027-01-02",
+    "author": "Rishab Alagharu, Hongji Pu, Zeeshan Memon, Xinyuan Song, Yuntong Hu, Liang Zhao",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

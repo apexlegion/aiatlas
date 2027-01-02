@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2612.42560v2",
+  "fetchedAt": "2027-01-02T08:58:15.678Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2612.42560v2",
+    "title": "AInur: Planetary-Scale Societal Simulation Without Per-Agent LLMs",
+    "link": "https://arxiv.org/abs/2612.42560",
+    "description": "arXiv:2612.42560v2 Announce Type: replace-cross Abstract: Artificial Intelligence (AI) has advanced rapidly in reasoning and scientific simulation, yet modeling population-scale crises without distortion or extreme compute remains a core challenge. Existing societal simulators force an unfavorable trade-off: LLM agent swarms drift toward polite consensus or alarmist persona echoes while requiring multi-GPU clusters, whereas classical differential equations average away local contact networks, income disparities, and tipping points. We present AInur, a dual-layer differentiable agent-based simulator built so agencies can rehearse high-stakes policies before communities bear the consequences. Rather than putting an LLM inside every citizen, AInur places AI where it excels: end-to-end differentiable learning inside a five-scale mechanistic simulator with user-configurable precision (float32 up to 10^6, 8-bit at 10^9, and 2-bit percolation up to 10 billion people on one workstation), paired with an isolated outer-loop LLM overseer behind a de-identification barrier that diagnoses missing mechanisms, parses anonymized policy text, and synthesizes equity-checked interventions. Across eight historical societies, AInur cuts holdout error by 30.4%-73.5% vs. 12 statistical and shock-matched ML baselines (18.5%-54.6% strictly shock-blind), tracks 2025 transit recovery within 0.98%, scores 62.27 Brier Index on ForecastBench via its macro/panel forecaster without LLM inference, and ranks #1 among non-pretrained models on the 33-task fev-bench societal suite. Composing cross-sector shocks reproduces compound disaster mortality (r=0.94-0.98) while exposing low-income equity traps, predicts 24-nation carbon-tax survival at 95.8%-100% vs. 70.8% for neutral-persona LLM swarms, lifts 13-world live LLM response from 34.6% to 92.3% (0% backfires), and solves a permuted 16-lever 20K-agent crisis at 100% safety (60% MED) vs. 0% for pure LLMs.",
+    "publishedAt": "2027-01-02",
+    "author": "Sanjay Das, Ethan Seefried, Tirthankar Ghosal",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

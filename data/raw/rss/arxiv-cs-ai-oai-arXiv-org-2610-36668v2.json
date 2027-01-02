@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2610.36668v2",
+  "fetchedAt": "2027-01-02T08:58:15.678Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2610.36668v2",
+    "title": "On Gradual Conformity in Large Language Models: Statistical Evidence from Answer Distributions",
+    "link": "https://arxiv.org/abs/2610.36668",
+    "description": "arXiv:2610.36668v2 Announce Type: replace-cross Abstract: Recent work on Large Language Models (LLMs) has sought to understand their emergent behaviors by adapting classic psychological experiments to use LLMs as subjects. The Asch conformity experiment, as both a landmark in psychological research and a study on conformity, has thus attracted a lot of recent attention in the LLM setting. These recent works have largely focused on demonstrating the presence of conformity in LLMs and do so convincingly. The focus of this paper is to redesign such conformity experiments to better suit LLM subjects, thus providing more fine-grained insight into the conditions that cause conformity and the degree to which it occurs. In particular, instead of sampling an LLM on a suite of questions, our approach samples a single question repeatedly to produce a distribution of answers. In doing so, we can compare the distributions of answers before and after the model is presented with the manufactured consensus. Our experiments not only show that frontier and open-weight LLMs exhibit conformity, but also reveal that this conformity is gradual, that is, it generally grows with the size of the consensus, and it is strongest toward answers closer in meaning to the model's answers and weakest toward answers further in meaning.",
+    "publishedAt": "2027-01-02",
+    "author": "Senthil Rajasekaran, Stylianos Loukas Vasileiou",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

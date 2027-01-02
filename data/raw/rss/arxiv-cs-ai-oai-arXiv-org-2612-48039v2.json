@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2612.48039v2",
+  "fetchedAt": "2027-01-02T08:58:15.678Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2612.48039v2",
+    "title": "Vibe Trading Agent OS: A Dual-Engine Harness Enabling Traditional Investors to Build Trustworthy and Usable Quantitative Strategies",
+    "link": "https://arxiv.org/abs/2612.48039",
+    "description": "arXiv:2612.48039v2 Announce Type: replace Abstract: The emergence of large language models (LLMs) and AI agents has enabled investors to develop quantitative trading strategies through natural-language interaction, a practice referred to as Vibe Trading. An important challenge is that the uncertainties introduced by LLMs into strategy formulation, financial computation and execution give rise to risks distinct from those inherent in financial markets. In this paper we propose Vibe-Trading GAOS, a dual-engine architecture that separates probabilistic reasoning from deterministic financial computation and execution through explicit privilege boundaries. The probabilistic reasoning engine translates investment intentions into structured strategy specifications, subject to verification and investor confirmation. The deterministic computation engine conducts quantitative research through controlled interactions with the financial data and computational tools of the Gildata Agent Operating System (GAOS), linking research outputs to their computational provenance. The framework integrates factor refinement, modular strategy construction and persistent research memory with multidimensional strategy evaluation to examine financial viability under varying market conditions and investment scales. The architecture further incorporates investor review and shadow testing to assess the readiness of strategies for trading, with live execution subject to explicit investor authorisation and applicable risk limits. Experimental results show that all nine end-to-end trials produced research outputs, with seven meeting the scored criteria. Behavioural verification detected all eight financial-logic errors missed by static checks, while all 23 computational-boundary tests passed and deterministic replay reproduced the eight output families across the selected strategies. The source code is available at https://github.com/openGildata/Vibe-Trading-GAOS.",
+    "publishedAt": "2027-01-02",
+    "author": "Dongnuan Tian, Hongtao Wang, Wenjun Tang, Yong Lei, Yangfan Liu, Zheng Liu, Liyuan Sun, Xiang Wang, Sicong Liu, Yangyang Zhang, Shuanghong Li",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

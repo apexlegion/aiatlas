@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2612.30254v2",
+  "fetchedAt": "2027-01-02T08:58:15.678Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2612.30254v2",
+    "title": "Parallax: Simulating Organizational AI Adoption Across Many Worlds",
+    "link": "https://arxiv.org/abs/2612.30254",
+    "description": "arXiv:2612.30254v2 Announce Type: replace-cross Abstract: When leaders introduce an intervention, such as a new incentive, policy or tool, its effect on behaviour is difficult to predict. Large language model (LLM) agent simulations have been proposed as one way to explore such questions, yet it remains unclear how they can help decision makers design, observe and evaluate interventions and quantify the effects that emerge. We present Parallax, a framework for studying interventions through LLM agent simulations of hybrid social settings, in which a rule-based environment determines the consequences of actions while agents, each taking the role of an individual, act and communicate in natural language. Parallax replays each intervention across many worlds with identical starting conditions. Our system also supports intervention discovery: a discovery agent mines the simulation records for any shortcomings and suggests new interventions to address them. We developed Parallax with organizational leaders and subject-matter experts (SMEs) through an exploratory case study of encouraging AI adoption within an organization, in which we compared six configurations. In this case study, human-designed interventions raised average AI use, but manual work persisted among some workers. Intervention discovery related these holdouts to concerns about their own professional reputation and to peer alignment, and in response proposed a team-centred reward. Combined with a human-designed time incentive, the proposed intervention raised the simulated rate of returning to AI after an incident, 72% against 30% with no incentive. The qualitative records also surfaced patterns such as conformity pressure and public support alongside private caution. Rather than producing forecasts, Parallax assists SMEs in developing interventions for complex social systems, and in our case study it supported them through an iterative development process.",
+    "publishedAt": "2027-01-02",
+    "author": "Ernest Bitkivskij, Bokang Jia, Neha Sengupta, Satheesh Katipomu, Larry Murray, Ashish Koshy",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

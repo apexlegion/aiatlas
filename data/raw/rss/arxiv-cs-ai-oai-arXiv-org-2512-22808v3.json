@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2512.22808v3",
+  "fetchedAt": "2027-01-02T08:58:15.678Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2512.22808v3",
+    "title": "EgoReAct: Egocentric Video-Driven 3D Human Reaction Generation",
+    "link": "https://arxiv.org/abs/2512.22808",
+    "description": "arXiv:2512.22808v3 Announce Type: replace-cross Abstract: Humans exhibit adaptive, context-sensitive responses to egocentric visual input. However, faithfully modeling such reactions from egocentric video remains challenging due to the dual requirements of strictly causal generation and precise 3D spatial alignment. To tackle this problem, we present EgoReAct, a causal autoregressive framework that generates 3D-aligned human reaction motions from egocentric video streams in real time. We compress reaction motion into a compact discrete latent space and train an autoregressive Transformer to generate motion from visual observations. Beyond RGB semantics, EgoReAct incorporates metric depth and head dynamics to improve 3D spatial grounding. We also construct the Human Reaction Dataset (HRD), a hybrid dataset that combines curated, spatially consistent samples from ViMo -- including its real-world videos -- with newly synthesized and camera-aligned pairs. This design preserves useful real observations while expanding coverage and correcting camera-motion mismatch. Experiments show that EgoReAct improves realism, spatial consistency, and generation efficiency over prior methods while preserving strict online causality.",
+    "publishedAt": "2027-01-02",
+    "author": "Libo Zhang, Zekun Li, Tianyu Li, Zeyu Cao, Rui Xu, Xiao-Xiao Long, Jingbo Wang, Yuan Liu, Wenping Wang, Taku Komura, Daquan Zhou, Chuang Gan, Zhiyang Dou",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

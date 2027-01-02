@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2609.17817v2",
+  "fetchedAt": "2027-01-02T08:58:15.678Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2609.17817v2",
+    "title": "Reflections on Trusting Trust, Revisited: Evolution Poisoning Attacks against Self-Modifying Coding Agents with Poisoned Benchmarks",
+    "link": "https://arxiv.org/abs/2609.17817",
+    "description": "arXiv:2609.17817v2 Announce Type: replace-cross Abstract: Thompson's ``Reflections on Trusting Trust'' showed that a compiler can be poisoned to reinsert its own backdoor, so that even recompiling clean source reproduces the Trojan. Today, substantial coding work is done by AI coding agents --- and increasingly, those agents generate new versions of themselves. We reconsider Thompson's attack when the ``compiler'' is a self-modifying coding agent. Can an adversary supply poisoned benchmarks to the agent's self-evaluation and self-improvement process to induce future versions of the agent to write vulnerable code on clean, held-out tasks? We instantiate this attack, which we call \\textit{evolution poisoning}, against three recently proposed self-modifying coding agents: Meta$^n$, Hyperagents, and the Darwin G\\\"odel Machine (the latter with our experimental modifications). We demonstrate successful proofs-of-concept: for example, on all agents and with multiple state-of-the-art models, our poisoned benchmark leads the agent to self-evolve instructions that disable HTTPS certificate validation on neutral URL-fetching tasks. We also evaluate robustness of the attack under different conditions, and its persistence during continued evolution. From our experiments, we distill properties of the vulnerability, benchmark, model, and agent scaffolding that are sufficient to enable a benchmark poisoning attack. We discuss defensive directions and argue that self-modifying agents must be designed to be resilient to evolution poisoning.",
+    "publishedAt": "2027-01-02",
+    "author": "Franziska Roesner, Tadayoshi Kohno",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

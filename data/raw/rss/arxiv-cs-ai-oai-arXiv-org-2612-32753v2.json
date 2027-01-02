@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2612.32753v2",
+  "fetchedAt": "2027-01-02T08:58:15.678Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2612.32753v2",
+    "title": "Trusting What Agents Do, Not What They Score: Behavior-based Audit in Offline RL",
+    "link": "https://arxiv.org/abs/2612.32753",
+    "description": "arXiv:2612.32753v2 Announce Type: replace-cross Abstract: Offline reinforcement learning (offline RL) enables agents to learn effective decision-making policies from pre-collected RL datasets without interacting with the environment. As these datasets are costly to create and valuable in practice, auditing whether a suspect model was trained using a protected dataset has become an important problem. Existing auditing approaches primarily rely on reward score-based signals. However, we show that such auditing methods can be easily circumvented without significantly degrading the learned policy performance. In this work, we present the first systematic study of adversarial attacks against offline RL dataset auditing and introduce a strategic attack that modifies only a small fraction of high-reward transition tuples while preserving dataset utility. To conquer this attack, we propose a novel behavior-based auditing method that compares trajectory-level behavioral embeddings rather than reward distributions. Our method captures long-term state-action dependencies that are robust to the proposed attack and serve as reliable signatures of dataset usage. We evaluate both the proposed attack and our auditing method across four widely used offline RL benchmarks and seven offline RL algorithms, including modern generative model-based methods. The results show that our attack can severely compromise existing reward score-based auditing methods, while our behavior-based auditor remains robust and achieves consistently high verification accuracy.",
+    "publishedAt": "2027-01-02",
+    "author": "Dayong Ye, Tianqing Zhu, Ruiding Huang, Qi He, Congcong Zhu, Chi Liu, Hui Sun",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

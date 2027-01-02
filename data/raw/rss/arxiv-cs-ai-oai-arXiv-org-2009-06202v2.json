@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2009.06202v2",
+  "fetchedAt": "2027-01-02T08:58:15.678Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2009.06202v2",
+    "title": "Statistical guarantees for Robust deep learning under heavy-tailed noise and covariates",
+    "link": "https://arxiv.org/abs/2009.06202",
+    "description": "arXiv:2009.06202v2 Announce Type: replace-cross Abstract: Robust loss functions are widely used in deep-learning pipelines to reduce sensitivity to outliers, heavy tails, and other forms of data corruption. In this paper, we support these empirical findings by providing statistical guarantees. We derive oracle inequalities for empirical risk minimization with Lipschitz losses over nonconvex function classes, including feedforward neural networks. Our results only require weak moment assumptions on the covariates, while remaining noise-agnostic in the oracle comparison. We also study non-Lipschitz target losses through training with Lipschitz surrogates. The resulting bounds provide guarantees for the original target risk and make explicit the estimation--approximation tradeoff, in accordance with the classical statistical robustness--efficiency perspective. The framework recovers Huber-type procedures and extends to more general losses. Numerical experiments under heavy-tailed corruption illustrate the benefits of Lipschitz surrogate training.",
+    "publishedAt": "2027-01-02",
+    "author": "Francesco Iafrate, Johannes Lederer, Rodrigo Ribeiro",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

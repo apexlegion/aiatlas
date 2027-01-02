@@ -1,0 +1,30 @@
+{
+  "type": "news",
+  "slug": "arxiv-cs-ai-oai-arxiv-org-2612-31016v3",
+  "name": "Incoherent Feedback: Eliminating Massive Activations at Softmax Boundaries",
+  "summary": "arXiv:2612.31016v3 Announce Type: replace Abstract: Muon preserves rotational symmetry across Transformer trunk weights, yet deep residual layers still concentrate activation energy onto one coordi...",
+  "description": "arXiv:2612.31016v3 Announce Type: replace Abstract: Muon preserves rotational symmetry across Transformer trunk weights, yet deep residual layers still concentrate activation energy onto one coordinate. Tracing these massive activations reveals a boundary mismatch where per-token normalization leaves a nonzero cross-token mean entering the LM head on AdamW. Calibrating skewed token frequencies...",
+  "tags": [
+    "news",
+    "arxiv-cs-ai"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv cs.AI",
+      "href": "https://arxiv.org/abs/2612.31016"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2027-01-02",
+      "type": "milestone",
+      "title": "Published",
+      "description": "Posted by arXiv cs.AI.",
+      "href": "https://arxiv.org/abs/2612.31016"
+    }
+  ],
+  "source": "arXiv cs.AI",
+  "publishedAt": "2027-01-02",
+  "expiryAt": "2027-02-01T00:00:00.000Z",
+  "author": "Peng Xu, Jiacheng Sun"
+}

@@ -1,0 +1,30 @@
+{
+  "type": "news",
+  "slug": "arxiv-cs-ai-oai-arxiv-org-2612-49994v1",
+  "name": "PassFlow: Serving Looped LMs One Pass at a Time",
+  "summary": "arXiv:2612.49994v1 Announce Type: cross Abstract: Looped Transformers can rival much larger models on selected benchmarks by applying a shared block of layers multiple times per token. Translating...",
+  "description": "arXiv:2612.49994v1 Announce Type: cross Abstract: Looped Transformers can rival much larger models on selected benchmarks by applying a shared block of layers multiple times per token. Translating this parameter efficiency into efficient inference serving remains challenging. Although recurrent passes share weights, each pass may require a separate attention history. Existing parallelization st...",
+  "tags": [
+    "news",
+    "arxiv-cs-ai"
+  ],
+  "externalLinks": [
+    {
+      "label": "arXiv cs.AI",
+      "href": "https://arxiv.org/abs/2612.49994"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2027-01-02",
+      "type": "milestone",
+      "title": "Published",
+      "description": "Posted by arXiv cs.AI.",
+      "href": "https://arxiv.org/abs/2612.49994"
+    }
+  ],
+  "source": "arXiv cs.AI",
+  "publishedAt": "2027-01-02",
+  "expiryAt": "2027-02-01T00:00:00.000Z",
+  "author": "Ruiyang Ding, Zhicheng Xu, Xianlong Lv, Yuze Sun"
+}

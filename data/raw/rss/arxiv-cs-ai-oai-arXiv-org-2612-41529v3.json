@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2612.41529v3",
+  "fetchedAt": "2027-01-02T08:58:15.678Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2612.41529v3",
+    "title": "MeshPrior: Training-Time 3D Supervision for Photorealistic Generation",
+    "link": "https://arxiv.org/abs/2612.41529",
+    "description": "arXiv:2612.41529v3 Announce Type: replace-cross Abstract: Fine-tuning a text-to-image model on photographs can make portraits more realistic, but it can also degrade anatomy and image quality. We introduce MeshPrior, a fine-tuning method that uses 3D body geometry only during training. For each training photograph, we fit a body mesh and render it in place of the person, preserving the surrounding scene. The model learns to reconstruct the photograph from this guide and its caption, and a joint loss aligns upper-body joints in the decoded prediction with the mesh. Because the guide already fixes pose and layout, training can focus on fine photographic detail. Unlike pose-controlled generators, MeshPrior needs only a text prompt at inference. In blind pairwise comparisons on 64 FLUX.3 cases, it earned 68.8% of preference credit for photographic realism against the base model.",
+    "publishedAt": "2027-01-02",
+    "author": "David Dongjun Yang, Luis Park, Amber Elise Eikenberry, Travis Jon Hammond, Kevin Villanueva, Steven Hogue",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

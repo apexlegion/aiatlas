@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2605.12963v2",
+  "fetchedAt": "2027-01-02T08:58:15.678Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2605.12963v2",
+    "title": "Sustaining AI safety: Control-theoretic external impossibility, intrinsic necessity, and structural requirements",
+    "link": "https://arxiv.org/abs/2605.12963",
+    "description": "arXiv:2605.12963v2 Announce Type: replace Abstract: As AI systems become increasingly capable, safety strategies must be evaluated not only by how much they reduce present risk, but by whether they can sustain safety over time. This paper uses control theory to examine the limits of externally enforced safety-sustaining strategies and the requirements for viable alternatives. It establishes two main results. First, under explicit assumptions, it proves a class-wide external impossibility result: no externally enforced strategy can sustain AI safety while preserving required AI functionality. This failure is structural across that class rather than contingent on any particular strategy. Second, under the stated premises, any viable safety-sustaining strategy must be intrinsic, meaning that sustaining safety cannot require continued external control. Building on this result, the paper identifies four structural requirements for viable strategies: independence from continued external enforcement, safety-compatible initialization, preservation of safety compatibility through internal changes, including self-modification, and continued safety as capability grows. The paper does not construct a strategy that satisfies these requirements. Its contribution is to give formal structure to concerns about the limits of external control by identifying which strategies are ruled out and what requirements viable safety-sustaining strategies must satisfy.",
+    "publishedAt": "2027-01-02",
+    "author": "James M. Mazzu",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

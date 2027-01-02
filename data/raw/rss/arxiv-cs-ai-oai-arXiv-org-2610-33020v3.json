@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2610.33020v3",
+  "fetchedAt": "2027-01-02T08:58:15.678Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2610.33020v3",
+    "title": "Mine or Yours? Self-Other Confusion in Latent LLM Communication",
+    "link": "https://arxiv.org/abs/2610.33020",
+    "description": "arXiv:2610.33020v3 Announce Type: replace-cross Abstract: If two minds were linked, would each still know which thoughts are its own? We show that latent communication between language models can induce self-other confusion. Two copies of a model receive different instructions and make independent decisions. One then attends to both key-value caches. With overlapping token positions and equal weights, Qwen3-4B and Llama-3.1-8B correctly report a fact given only to their partner in all 600 decisions. Yet when asked what they were originally told, each model names its partner's instruction in 49% of answers. We systematically vary instruction wording, cache access and the positions encoded in the keys. In separate tests, ending access to the partner's cache just before questioning nearly eliminates the error, suggesting that the instructions compete as the model answers. When access continues but token positions no longer overlap, both models rarely report following their partner's instruction. Llama still claims it as its original assignment in 43% of answers, compared with 5% for Qwen. The shift also makes both models less accurate about their partner's assignment. Our findings show that the way language models share internal states can shift the boundary they draw between self and other.",
+    "publishedAt": "2027-01-02",
+    "author": "Yunlong Xu",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

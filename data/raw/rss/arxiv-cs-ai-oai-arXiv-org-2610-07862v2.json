@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2610.07862v2",
+  "fetchedAt": "2027-01-02T08:58:15.678Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2610.07862v2",
+    "title": "A self-learning scientific agent for X-ray diffraction",
+    "link": "https://arxiv.org/abs/2610.07862",
+    "description": "arXiv:2610.07862v2 Announce Type: replace-cross Abstract: The history of science is a history of learning how to learn from the physical world. Can artificial intelligence acquire this ability? We introduce Gan Jiang, a scientific agent equipped with domain-specific workflows and tools that uses prediction errors to improve how it acquires and interprets evidence. In powder X-ray diffraction, Gan Jiang autonomously controls experiments and uses each measured pattern to guide the next scan towards identifying the underlying crystal structures. Through recursive self-improvement, it learns from failed refinements by revising and testing its own analysis code. Given the crystalline phases, the revised code independently characterised materials from unseen diffraction patterns without further intervention from a language model. Across 900 paired tests, Gan Jiang reduced refinement failures by 77\\%, from 389 to 88, and improved weighted mean fit scores across all three refinement programs. These results show that a scientific agent can distil what it learns from a single experiment into a procedure that others can test and reuse. Once validated, such procedures could transform one laboratory's experience into scientific expertise shared worldwide.",
+    "publishedAt": "2027-01-02",
+    "author": "Bin Cao, Huichi Zhou, Runyu Yang, Jingsong Li, Yizhi Wang, Shuchen Sun, Yongtai Wu, Xu Dong, Hanyu Gao, Peng Fei Liang, Yan Song, Zhongwei Yu, Lawrence W-Y Wong, Yang Ren, Lu-Tao Weng, Tong-Yi Zhang, Jun Wang",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

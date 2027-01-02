@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2612.30364v2",
+  "fetchedAt": "2027-01-02T08:58:15.678Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2612.30364v2",
+    "title": "Image2MUA: Generative Modeling of Trial-Level Macaque MUA with Area-Structured Visual Expert Routing",
+    "link": "https://arxiv.org/abs/2612.30364",
+    "description": "arXiv:2612.30364v2 Announce Type: replace Abstract: Neural encoding models have become essential tools for studying how the primate ventral stream represents natural images across V1, V4, and IT. Existing approaches, however, focus predominantly on conditional mean responses, overlooking coordinated variability across trials and how distinct cortical areas rely on different visual features. To bridge this gap, we introduce IMAGE2MUA, a unified neural population backbone that models simultaneous multi-unit activity (MUA) across V1, V4, and IT from one response per training image. Central to our architecture is combining population self-attention with a factorized channel and image router over visual experts, supporting deterministic regression alongside Gaussian, diffusion, and rectified flow objectives without redesign. Across two macaques, IMAGE2MUA outperforms evaluated external encoders on mean prediction under deterministic and top generative heads, recovers joint population response distributions, and matches the distribution of images decoded from recorded MUA by frozen downstream decoders. Moreover, learned routing reveals a reproducible ventral stream hierarchy across V1, V4, and IT, and route masking across generative heads confirms that this functional division of labor is critical for downstream visual reconstruction.",
+    "publishedAt": "2027-01-02",
+    "author": "Yifei Jiang, Mingliang Xu, Shaocheng Ma, Guoxin Zhang, Fei He",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

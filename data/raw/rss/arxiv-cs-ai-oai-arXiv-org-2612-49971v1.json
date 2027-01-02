@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2612.49971v1",
+  "fetchedAt": "2027-01-02T08:58:15.678Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2612.49971v1",
+    "title": "Discovering Sequential Color Encodings for Machine Map Reading through Vision-Language Model Feedback",
+    "link": "https://arxiv.org/abs/2612.49971",
+    "description": "arXiv:2612.49971v1 Announce Type: cross Abstract: Cartographic color design has traditionally been guided by human visual perception, but as machines increasingly become map readers, whether they can guide color design for themselves remains unclear. Moving beyond evaluating predefined encodings, we develop a closed-loop framework using vision-language model (VLM) reading feedback to optimize sequential choropleth palettes. We employ Bayesian optimization guided by four VLMs to refine four-class lightness configurations across three hues with fixed chroma. Final Top-25 palettes outperform initial Top-25 palettes by 7.74-8.01 percentage points (pp), with median lightness spans covering 95.9-97.5% of feasible ranges and contrast allocation varying across hues and models. On 100 independent maps, learned palettes achieve accuracy differences of +1.01, -1.14, and -3.74 pp relative to ColorBrewer Purples, YlGn, and GnBu, respectively, despite distinct lightness configurations and task-specific performance profiles. These findings demonstrate the potential of machine-reading feedback to discover alternative cartographic color encodings beyond human-oriented designs.",
+    "publishedAt": "2027-01-02",
+    "author": "Chengyun Zhou, Yonghe Sun, Hua Liao, Wenjia Xu, Kaichun Zhou, Mengjie Zhou, Weihua Dong, Zhiwei Wei",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

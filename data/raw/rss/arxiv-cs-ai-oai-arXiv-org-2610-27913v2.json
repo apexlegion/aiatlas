@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2610.27913v2",
+  "fetchedAt": "2027-01-02T08:58:15.678Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2610.27913v2",
+    "title": "ACE-Compression: Ability-Centric Evaluation for Large Language Model Compression",
+    "link": "https://arxiv.org/abs/2610.27913",
+    "description": "arXiv:2610.27913v2 Announce Type: replace Abstract: Model compression makes large language models deployable, but current evaluation practice tells an incomplete story: it measures retained task performance and stops there. Because compression perturbs the distributed knowledge embedded across billions of weights, task scores alone cannot reveal which underlying abilities survive and which quietly collapse. We introduce ACE-Compression, an ability-centric framework that shifts the question from \"Does the model still answer correctly?\" to \"Which of its core abilities remain intact?\" Grounded in UNESCO's four pillars of learning, it probes four complementary dimensions: procedural reasoning and constraint execution, knowledge grounding and truthfulness, social cognition and affective understanding, and persona fidelity and stylistic consistency. Across 35 core checkpoints from six open-weight LLMs under post-training quantization and one-shot pruning, we find that compression redistributes ability profiles: coarse, surface-level signals often persist, while fine-grained, long-tail, and deeper abilities prove fragile. Quantization generally outperforms 50% one-shot pruning, though the practical gap depends on which abilities an application requires. These diagnostics help deployers look beyond leaderboard averages when choosing methods and guide designers to preserve what matters. We believe that ACE-Compression turns compression from a black-box accuracy drop into an interpretable intervention -- one we can measure, understand, and ultimately improve.",
+    "publishedAt": "2027-01-02",
+    "author": "Jiahui Ning, Liang Chen, Yuchen Liang, Yi Zhang, Fenglei Fan",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

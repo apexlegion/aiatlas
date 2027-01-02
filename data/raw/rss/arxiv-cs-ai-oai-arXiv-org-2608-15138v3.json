@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2608.15138v3",
+  "fetchedAt": "2027-01-02T08:58:15.678Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2608.15138v3",
+    "title": "Continual LLM-Driven Algorithm Design With Bounded Forgetting for Adaptive Bitrate Streaming",
+    "link": "https://arxiv.org/abs/2608.15138",
+    "description": "arXiv:2608.15138v3 Announce Type: replace Abstract: Adaptive bitrate (ABR) algorithms were first designed by hand, then trained with reinforcement learning, and recently designed by large language models (LLMs). An LLM-designed ABR algorithm is still finished at delivery, so it has to generalize in advance to scenarios it has not seen. We argue that an algorithm revised quickly and reliably whenever a new scenario arrives would not need such generalization, and ask whether LLM-driven ABR can stay unfinished without forgetting earlier scenarios. Our approach is expertise separation. Existing ABR algorithms hold knowledge that is costly to obtain, so we keep them frozen as experts, and the LLM writes only a router that decides at every chunk which expert to use. A revision then needs a few episodes and no retraining, and only the router can forget. ReForge replays each rewritten router in a GPU simulation of every scenario served so far and deploys it only if it improves on average and harms none beyond a small tolerance. Over four arriving scenarios, ReForge raises the mean QoE from 1.43 to 1.79, no earlier scenario falls by more than 0.015 on the test splits (0.024 with other LLMs, policy forms or orders), and an arrival takes about 9 minutes against hours for an evolutionary search or Crucible. In a real hls.js player, the revised router also outperforms the unrevised one and RobustMPC on average.",
+    "publishedAt": "2027-01-02",
+    "author": "Zhiqiang He, Zhi Liu",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

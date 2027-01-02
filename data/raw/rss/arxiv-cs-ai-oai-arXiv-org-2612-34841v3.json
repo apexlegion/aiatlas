@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2612.34841v3",
+  "fetchedAt": "2027-01-02T08:58:15.678Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2612.34841v3",
+    "title": "Confirming a Known Fact Can Cost Language Models Correct Answers Elsewhere",
+    "link": "https://arxiv.org/abs/2612.34841",
+    "description": "arXiv:2612.34841v3 Announce Type: replace-cross Abstract: Even an accurate reply to a language model's query can cost it correct answers elsewhere. We gave Gemma, Qwen and GLM one query per set of four unrelated two-step questions. For each of 32 sets per model, we collected joint answers in separate calls with each possible reply and without one. For one question, the prompt supplied one fact and the model could reliably recall the other. Gemma and Qwen almost always answered it correctly without a reply. In a controlled follow-up, confirming the recalled fact reduced accuracy on the other three questions by 8.33 percentage points for Gemma and 9.38 for Qwen relative to no reply. Gemma avoided enough errors to benefit when wrong answers cost one point. We used the initial answers to score the queries Gemma and Qwen chose to maximize total accuracy. Losses elsewhere largely offset gains on the chosen question. We showed each model a list of questions it expected to answer correctly. The list appeared only during query selection. Both models gained about 0.30 correct answers per set. Roughly 30 percent of the gain came on the two questions neither query addressed, where accuracy nearly returned to its no-reply level.",
+    "publishedAt": "2027-01-02",
+    "author": "Bintao Liu, Liyan Xu",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

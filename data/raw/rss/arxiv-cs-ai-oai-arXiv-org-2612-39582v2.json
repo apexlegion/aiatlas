@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2612.39582v2",
+  "fetchedAt": "2027-01-02T08:58:15.678Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2612.39582v2",
+    "title": "Intuit-WAM: A World Action Model with Intuition as the First Step of Imagination",
+    "link": "https://arxiv.org/abs/2612.39582",
+    "description": "arXiv:2612.39582v2 Announce Type: replace Abstract: World action models (WAMs) let a robot imagine the future before it acts, but most of them fix in advance how far they imagine. A model that always completes its imagination reacts late, one that always stops early cannot imagine further when it is stuck, and both often fail where the scene has changed. The human brain avoids this choice on a spectrum between habit and planning: it recalls a practiced reach, trusts an unreliable sense less, and plans only to a limited depth. We show that a WAM already contains this spectrum, because intuition is the first step of its imagination. The first denoising step returns the mean of the experience, and the linear part of every step weighs this mean against the current draft of the future as humans weigh an expectation against an observation. The gains of three public WAMs agree with this rule without a fitted parameter. Built on this finding, Intuit-WAM carries three features of the brain over to one WAM. An intuition memory recalls the next actions as the first denoising step, relative to the objects that they serve. Surprise attribution compares the look that the model has imagined with the look that it sees, trusts a disturbed picture less, and moves the memory if an object has moved. Imagination on demand foresees the outcome of the recalled actions and decides whether to act, to fuse, or to run the later steps. Trained on the standard demonstrations and pictures recombined from them, Intuit-WAM succeeds on 98.1% of 1,518 changed tasks of LIBERO-Plus, where nine public WAMs reach 67.9% to 94.8%, and on 75.7% of the LIBERO-PRO episodes with moved objects, where the best published WAM that we found reaches 47.7%. On the same GPU, it decides in 30 ms and the fastest of the nine in 70 ms. As in human perception, its trust in a camera falls as the picture is blurred, although it is never told which picture is disturbed.",
+    "publishedAt": "2027-01-02",
+    "author": "Haoyi Zhang",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

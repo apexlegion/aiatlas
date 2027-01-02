@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2608.08176v2",
+  "fetchedAt": "2027-01-02T08:58:15.678Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2608.08176v2",
+    "title": "Matching Supervision to the Student's Learning Capacity: A Unified Framework for On-Policy Self-Distillation",
+    "link": "https://arxiv.org/abs/2608.08176",
+    "description": "arXiv:2608.08176v2 Announce Type: replace Abstract: On-policy self-distillation (OPSD) improves the reasoning capabilities of large language models (LLMs) by pulling on-policy rollouts toward a privileged teacher, the same model conditioned on privileged information (PI) such as reference solutions. Recent extensions refine vanilla OPSD along two separate axes: selecting which tokens to supervise and controlling how strongly PI guides this teacher. However, on thinking-mode reasoning models, vanilla OPSD and extensions that only filter tokens or attenuate this guidance still underperform the base model, because PI broadens narrow distributions on some tokens while collapsing exploratory reasoning into hindsight shortcuts on others. Moreover, existing methods tune token selection and PI guidance separately or heuristically, rather than coordinating both decisions within the student's learning capacity. To address both limitations, we propose \\textbf{U}nified on-policy \\textbf{S}elf-\\textbf{D}istillation (\\textbf{USD}), formulating capacity-matched supervision as a constrained optimization that maximizes directional supervision gain under a single learning-difficulty budget. Specifically, USD derives closed-form token weights and bidirectional guidance strengths via one-dimensional bisection on a single dual variable, pulling toward helpful broadening, pushing away from hindsight shortcuts, and filtering ambiguous tokens. Across competition math benchmarks on three Qwen3 scales, USD improves average accuracy by 1.7--4.3 points over the base models and 5.0--9.5 points over vanilla OPSD, outperforming prior token-selection and unidirectional OPSD baselines.",
+    "publishedAt": "2027-01-02",
+    "author": "Yongkang Yang, Zhezheng Hao, Yi Liu, Xiankun Lin, Wence Ji, Fanjunduo Wei, Jiarui Yu, Qiang Lin, Xiaoyun Liang, Hande Dong",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

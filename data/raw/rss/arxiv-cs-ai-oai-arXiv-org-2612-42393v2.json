@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2612.42393v2",
+  "fetchedAt": "2027-01-02T08:58:15.678Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2612.42393v2",
+    "title": "Teaching Coding Agents Engineering Judgment",
+    "link": "https://arxiv.org/abs/2612.42393",
+    "description": "arXiv:2612.42393v2 Announce Type: replace-cross Abstract: We trained GLM-5.3 on what an engineer would object to in its work. Tests do not notice when an agent leaves a risk in the code without a word, or reports a check it never ran. Each of the 2,209 tasks in our dataset was built by a professional engineer around a failure seen in real agent runs, and comes with a rubric, hidden from the agent, that says what good work has to do and which mistakes it has to avoid. We prepared 1,838 of the tasks for reinforcement learning, and the reward came from the rubrics, not from tests: a grading agent, which can run the code, reads the whole transcript and gives a verdict on every item. After 40 updates the pass rate on sudo L7, our benchmark of staff-level engineering work, had more than doubled, from 14.4% to 30.3%. It also rose on two external benchmarks that use no rubrics, from 34.8% to 59.1% on Terminal-Bench 4, most of it not software engineering, and from 66.9% to 75.2% on DeepSWE. We then read the two models' transcripts side by side on 49 tasks where the trained model did better. It questioned a requirement that nobody had confirmed, built a case that the model before training had looked at and set aside, and closed a gap that the model before training had called \"not critical\".",
+    "publishedAt": "2027-01-02",
+    "author": "Sushant Mehta, Nick Heiner, Edwin Chen",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2612.36028v2",
+  "fetchedAt": "2027-01-02T08:58:15.678Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2612.36028v2",
+    "title": "Homotopy-Class Enumeration with Multi-Solution Jump Point Search",
+    "link": "https://arxiv.org/abs/2612.36028",
+    "description": "arXiv:2612.36028v2 Announce Type: replace Abstract: On 8-connected grids, the k shortest paths often follow the same route and differ only in move order. Jump Point Search (JPS) prunes such reorderings, but it is designed to preserve only one shortest path, so alternative routes might be lost. We show that none is: under strict no-corner-cutting, JPS pruning retains exactly one walk in every homotopy class, that is, in every set of walks that can be deformed into one another without crossing an obstacle, and this walk has minimum cost in its class. Building on this, Multi-Solution Jump Point Search (MS-JPS) enumerates homotopy classes in nondecreasing cost, each exactly once, by best-first search over JPS successors, without the topological signatures of homotopy-augmented search. On MovingAI room, street, and game maps, MS-JPS achieved median speedups of 23 to 49 over homotopy-augmented A* in time to the tenth class.",
+    "publishedAt": "2027-01-02",
+    "author": "Taiquan Sui",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

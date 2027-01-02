@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2605.28114v4",
+  "fetchedAt": "2027-01-02T08:58:15.678Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2605.28114v4",
+    "title": "Agent Personas Shift Allocation Decisions About People: A Detail Shared with One Candidate Can Outweigh Merit",
+    "link": "https://arxiv.org/abs/2605.28114",
+    "description": "arXiv:2605.28114v4 Announce Type: replace Abstract: AI agents are increasingly used to make decisions, even about people, such as whom to interview. They are expected to choose on merit. However, an agent also reads text written by its developer, which can name the project or office it works for, and one candidate's record can carry the same detail. If the agent favors that candidate, a better qualified person can lose an interview over a project code. We tested this with 64 open language models, which chose between two candidates, one sharing a detail with the agent. First, 61 models favored that candidate when both were equally qualified. In our eight main models, sharing a detail also raised the selection of a less qualified candidate from 13.9% to 33.7%. Second, the models responded to what the detail means, not only to the repeated word. Third, telling them to use merit alone and that the detail is irrelevant prevented most of the effect. Hence, audits of AI agents should test the text that developers write, not only the candidates' race or gender.",
+    "publishedAt": "2027-01-02",
+    "author": "Messi H. J. Lee",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

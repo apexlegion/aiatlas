@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2602.00420v2",
+  "fetchedAt": "2027-01-02T08:58:15.678Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2602.00420v2",
+    "title": "Text is All You Need for Vision-Language Model Jailbreaking",
+    "link": "https://arxiv.org/abs/2602.00420",
+    "description": "arXiv:2602.00420v2 Announce Type: replace-cross Abstract: Large Vision-Language Models (LVLMs) increasingly incorporate safeguards against harmful prompts, yet text recovered through the visual channel remains an important attack surface. We study whether the natural-image distractors used by decomposition-based multimodal jailbreaks are necessary. Text-DJ replaces them with unrelated factual questions rendered as text tiles. It decomposes a harmful query into three component sub-queries, selects unrelated text distractors, and presents all twelve items in a composite grid image. We evaluate Text-DJ on three open-weight and three closed-source LVLMs. Repeated comparisons with a common Beaver-Dam judge support gains over CS-DJ on Qwen3-VL-4B, Qwen3-VL-8B, GPT-4o-mini, and GPT-4.1-mini. The 4B/8B gains also hold under a secondary GPT-5.4-mini evaluator on both benchmarks. A 150-query common-backend control repeated over three generation seeds yields $54.00\\pm0.67\\%$ ASR for visual delivery versus $14.44\\pm1.68\\%$ for matched direct text. Under the original CS-DJ construction, changing only the nine distractor tile bodies gives a $9.78$-point gain on 8B ($95\\%$ CI $[3.56,16.22]$). A human survey with twenty annotators on 40 responses from 4B and 8B finds $65\\%$ success for Text-DJ versus $35\\%$ for CS-DJ. These results establish rendered text as an effective distractor construction and demonstrate the contribution of visual delivery to the evaluated attacks. The code repository is at https://github.com/yhangchen/Text-DJ.git.",
+    "publishedAt": "2027-01-02",
+    "author": "Yihang Chen, Zhao Xu, Youyuan Jiang, Tianle Zheng, Cho-Jui Hsieh",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

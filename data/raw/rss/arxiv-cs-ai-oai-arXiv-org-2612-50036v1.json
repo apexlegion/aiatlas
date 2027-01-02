@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2612.50036v1",
+  "fetchedAt": "2027-01-02T08:58:15.678Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2612.50036v1",
+    "title": "Routing by Block Summaries Can Miss High-Scoring Keys in Compressed Sparse Attention",
+    "link": "https://arxiv.org/abs/2612.50036",
+    "description": "arXiv:2612.50036v1 Announce Type: cross Abstract: A compressed block can rank below a router's cutoff even when it contains a key that the query needs. We isolate this effect by varying the grid used to build stored summaries independently of the grid used to select raw tokens. At a fixed summary-grid origin, changing the routing grid changes final-word predictions on 24.46% of natural documents on average. We then test Axis16, which scores retained keys on 16 query-selected coordinates and reranks 32 candidates for 16 attention links. Across three fixed Qwen3-0.6B checkpoints and 512 retrieval examples at 8K context, worst-phase accuracy reaches 98.57%, compared with 95.51% for the original block router and 93.62% for a control that admits every closed block overlapping the 48 nonlocal raw positions. The gain after boundary repair is 4.95 percentage points. With the same weights, stored history and final link budget, how the router discovers candidates determines which retained evidence the model can use.",
+    "publishedAt": "2027-01-02",
+    "author": "Jin Kang, Lin Tian",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

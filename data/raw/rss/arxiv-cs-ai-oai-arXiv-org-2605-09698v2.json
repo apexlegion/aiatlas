@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2605.09698v2",
+  "fetchedAt": "2027-01-02T08:58:15.678Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2605.09698v2",
+    "title": "Ambig-DS: How Coding Agents Handle Evaluation Ambiguity in Data Science",
+    "link": "https://arxiv.org/abs/2605.09698",
+    "description": "arXiv:2605.09698v2 Announce Type: replace Abstract: As users increasingly delegate data-science workflows to LLM agents, they may also inadvertently delegate the decision of what counts as success. Even when an evaluation metric is specified, choices about how it is applied can remain unresolved and favor different solutions. We introduce Ambig-DS, a benchmark of 50 tasks grounded in evaluation questions that participants raised in 42 Kaggle competitions. Each task pairs an Ambiguous version with two resolved versions whose evaluation rules change which realistic output is preferred. Across four LLM agents, we find that agents adapt their solutions to specified evaluation rules, and specifying the rule improves predictions for two of the four. When the choice is left unresolved, however, agents routinely make it on the user's behalf without acknowledging it as an assumption: of 600 Ambiguous executions, 277 state the adopted rule, but only 40 acknowledge an assumption and two ask for clarification. An evaluation-specific invitation raises asking to 80% of Ambiguous executions for GPT-Sol 6 and 60% for Claude Opus 5.5 (of 50 each), with inconclusive effects on prediction quality. Our findings highlight a gap between communicating how a task was solved and communicating what the agent decided for itself. The dataset and code are available at https://github.com/anonymous222bit/ambig-ds-eval",
+    "publishedAt": "2027-01-02",
+    "author": "Josefa Lia Stoisser, Marc Boubnovski Martell, Kaspar M\\\"artens, Jonathan G. Hedley, Jialin Yu, Robert R. Kitchen",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

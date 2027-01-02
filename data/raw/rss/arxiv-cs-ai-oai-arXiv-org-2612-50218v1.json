@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2612.50218v1",
+  "fetchedAt": "2027-01-02T08:58:15.678Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2612.50218v1",
+    "title": "$\\mu$AP: Feature Learning with Standard Attention in the Infinite-Width Limit",
+    "link": "https://arxiv.org/abs/2612.50218",
+    "description": "arXiv:2612.50218v1 Announce Type: cross Abstract: The maximal update parametrization ($\\mu$P) enables hyperparameter transfer from smaller to wider neural networks (Yang &amp; Hu, 2021; Yang et al., 2021). It scales initial weights and learning rates with width to control signal propagation both at initialization and during training. In Transformers, however, the original $\\mu$P formulation uses the attention multiplier $1/n$---i.e., $q^{\\mathsf{T}}k/n$, where $n$ is the head dimension---rather than the standard multiplier $1/\\sqrt{n}$ (Vaswani et al., 2017) to keep attention logits bounded. For single-layer attention trained by SGD, we show that the criteria used to derive $\\mu$P uniquely select $1/n$, whereas under the same stability criterion, $1/\\sqrt{n}$ scaling forces changes in the input representation to vanish as $n$ grows. To extend $\\mu$P beyond $1/n$ scaling, we propose the generalized Maximal Feature Learning Principle (generalized $\\mu$-Principle), which relaxes the requirements on query and key scales and on the contributions of weight updates to attention logits. The resulting $\\mu$-attention parametrization ($\\mu$AP) covers all multipliers $n^{-\\gamma}$ with $0\\le\\gamma\\le1$ and recovers $\\mu$P at $\\gamma=1$. At $\\gamma=1/2$, $\\mu$AP enables maximal feature learning as in $\\mu$P by reducing the scale of queries and keys. The generalized $\\mu$-Principle also recovers $\\mu$P for deep MLPs and gives sufficient scaling conditions for deep Transformers. We conduct extensive synthetic experiments to support these theoretical findings.",
+    "publishedAt": "2027-01-02",
+    "author": "Tansheng Zhu, Jian Li",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

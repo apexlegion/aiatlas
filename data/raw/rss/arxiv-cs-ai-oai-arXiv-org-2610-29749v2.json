@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2610.29749v2",
+  "fetchedAt": "2027-01-02T08:58:15.678Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2610.29749v2",
+    "title": "Metamodel-Guided LLM Decoding for Consistent DSL Generation",
+    "link": "https://arxiv.org/abs/2610.29749",
+    "description": "arXiv:2610.29749v2 Announce Type: replace-cross Abstract: Large language models (LLMs) are increasingly used to generate software engineering artifacts written in domain-specific languages (DSLs). Correct DSL instances must comply with not only the concrete syntax defined in a grammar but also the abstract syntax defined by a metamodel augmented with well-formedness constraints. Existing constrained decoding approaches typically guarantee compliance only with concrete syntax or with semantic constraints checked over the generated text. Such checks are tied to a particular concrete syntax and cannot distinguish an instance that is merely incomplete from one that is already incorrect. We present MeMoDecode, a decoding framework that jointly enforces the concrete syntax, abstract syntax, and well-formedness constraints of a DSL. Whenever the LLM generates a complete syntactic unit, MeMoDecode maps the current output to a partial model and verifies whether it can still be completed into a consistent instance. This check covers global constraints that span several syntactic units and distinguishes fixable from unfixable violations. When a violation is unfixable, MeMoDecode backtracks and resumes decoding from the most recent completable output. Assuming a sound verifier and an alignment metric that assigns zero scores to inconsistent instances, the alignment score of MeMoDecode is never lower than that of grammar-constrained decoding. Across four DSLs and six open-weight LLMs ranging from 0.6B to 70B parameters, MeMoDecode achieves the highest consistency, improving it by 24% on average over unconstrained decoding and by 8% on average over grammar-constrained decoding. It also improves benchmark performance with only modest runtime overhead. These results show that metamodel-guided decoding is effective for enforcing DSL consistency across diverse DSLs and LLM scales.",
+    "publishedAt": "2027-01-02",
+    "author": "Boqi Chen, Aren A. Babikian, Jos\\'e Antonio Hern\\'andez L\\'opez",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

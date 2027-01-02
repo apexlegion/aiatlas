@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2608.02677v2",
+  "fetchedAt": "2027-01-02T08:58:15.678Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2608.02677v2",
+    "title": "When Policies Change Probabilities: Modular Decision-Making for LLM Code Review",
+    "link": "https://arxiv.org/abs/2608.02677",
+    "description": "arXiv:2608.02677v2 Announce Type: replace-cross Abstract: A code review policy sets how much risk a team will accept. It can also change the risk a language model reports for the same code. We asked four reviewers to estimate the probability that a proposed code change, or patch, would fail its tests and decide whether to approve it. Each of 200 issues had one passing and one failing patch. Holding the evidence fixed, we raised the cost of approving a failure from one to ten times the cost of rejecting a pass and supplied the corresponding cutoff. Mean absolute changes in reported risk ranged from 13.6 to 16.9 percentage points. At 10:1 each reviewer would have incurred less loss by rejecting every patch. GPT/Codex followed the rule on 387 of 400 patches. Enforcing it on all 400 lowered its loss per issue from 3.74 to 3.53 but still left 59 failures among 143 approvals. Applying the same rule to estimates from the equal-cost prompt reduced loss further for all four reviewers. For GPT/Codex it fell to 1.08. We also tested a modular design that combines two models' scores before applying a policy. At equal costs it reduced the error rate from 43.1% for the reviewer alone to 39.5%, close to the 39.8% obtained by choosing one model on calibration data. At 10:1 it approved no patches. Checking compliance alone can miss costly shifts in reported risk.",
+    "publishedAt": "2027-01-02",
+    "author": "Rasvik Kudum, Max Corbett, Hitansh Paliwal, Romaisa Fatima, Thomas Jiralerspong, Sneheel Sarangi",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

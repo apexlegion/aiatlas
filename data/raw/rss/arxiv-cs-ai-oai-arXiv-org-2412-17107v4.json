@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2412.17107v4",
+  "fetchedAt": "2027-01-02T08:58:15.678Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2412.17107v4",
+    "title": "Grams: Gradient Descent with Adaptive Momentum Scaling",
+    "link": "https://arxiv.org/abs/2412.17107",
+    "description": "arXiv:2412.17107v4 Announce Type: replace-cross Abstract: When the momentum of an adaptive optimizer and the current gradient disagree in sign on a coordinate, Adam follows the momentum uphill and Cautious optimizers stop moving. We study a third option, Gradient Descent with Adaptive Momentum Scaling (Grams), which takes the direction of each coordinate from the current gradient and its magnitude from the Adam update. We show that Grams is normalized steepest descent in the geometry of the Adam magnitudes: among all updates that move every coordinate by at most as much as Adam, it maximizes the first-order decrease of the loss, in discrete and in continuous time. From a common state, one step of Grams reaches a lower loss than one step of Cautious Adam, which in turn beats Adam, whenever the step size is below an explicit threshold proportional to the conflict between momentum and gradient; the constant is unimprovable, and no such ordering holds for whole trajectories. A momentum-tracking Lyapunov function yields $O(1/T)$ stationarity without bounded gradients, linear convergence under the Polyak-{\\L}ojasiewicz condition, and summable total conflict; we also prove $O(1/\\sqrt{T})$ and $O(\\log T/T)$ rates with horizon-dependent step sizes. With stochastic gradients, Grams converges up to a residual of order $\\sigma^2$ for small step sizes, and we show that this order cannot be improved. In single runs, Grams attains lower validation perplexity than Adam, Lion, and their Cautious variants after 1,000 steps of Llama pre-training and the highest accuracy in a 10-epoch CIFAR-10 run, outperforms Adam and Cautious Adam in full fine-tuning, and matches Adam in parameter-efficient fine-tuning. Code: https://github.com/Gunale0926/Grams",
+    "publishedAt": "2027-01-02",
+    "author": "Yang Cao, Xiaoyu Li, Zhao Song",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

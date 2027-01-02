@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2609.12436v2",
+  "fetchedAt": "2027-01-02T08:58:15.678Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2609.12436v2",
+    "title": "LifeFuse-Mem: Lifecycle-Aware Residual Fusion Against Temporary Instruction Overwriting for Long-Term Memory",
+    "link": "https://arxiv.org/abs/2609.12436",
+    "description": "arXiv:2609.12436v2 Announce Type: replace Abstract: Long-horizon personal AI agents must maintain a persistent state across sessions to honor user preferences and system policies. Yet the information they receive has different lifetimes: a system default should remain in force, whereas a user instruction may apply only to the current turn. When both are written into one compact memory, a temporary instruction can overwrite durable behavior and silently become a lasting policy. We call this failure \\emph{temporary instruction overwrite} and ask whether a memory-augmented agent can comply with a temporary instruction on the turn it is given and then, without any reset cue, return to its durable defaults. We introduce TempoSwitch, a conflict-and-recovery benchmark that uses a deterministic per-sample checker to separate conflict compliance (CC) from recovery adherence (RA). We propose LifeFuse-Mem, a lifecycle-aware memory adapter that fuses a frozen compliance memory with a per-layer recovery residual through a small hypernetwork conditioned only on the previous user turn. On TempoSwitch, LifeFuse-Mem achieves the best combined CC and RA performance (Both) among all compared methods across two backbones, with statistically significant improvements of 9.8 and 7.0 points over $\\delta$-Mem, and it transfers to LoCoMo without benchmark-specific tuning.",
+    "publishedAt": "2027-01-02",
+    "author": "Hanyu Zhao, Yuqian Feng, Zhenyu Song, Zihan Que, Yuanchao Cheng, Yance Jiao, Tengfei Pan, Li Du",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

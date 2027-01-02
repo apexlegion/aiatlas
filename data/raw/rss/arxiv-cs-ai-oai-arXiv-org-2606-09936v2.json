@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2606.09936v2",
+  "fetchedAt": "2027-01-02T08:58:15.678Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2606.09936v2",
+    "title": "WorldModelLens: From Attention to Rollouts, a Framework for World Model Interpretability",
+    "link": "https://arxiv.org/abs/2606.09936",
+    "description": "arXiv:2606.09936v2 Announce Type: replace-cross Abstract: World models predict how environments evolve, but interpreting their computations is difficult when a single state change can affect a sequence of imagined steps. In action-conditioned models, the measured effect also depends on how subsequent actions and stochastic latents are sampled. We present WorldModelLens, a world-model interpretability toolkit designed for (1) caching activations, (2) attribution, (3) probing, (4) activation and path patching, and (5) editing and replaying rollouts, on recurrent, token-based and joint-embedding models through one shared interface, without rewriting analysis code for each model. We evaluate its temporal intervention workflow on a pretrained DreamerV3 checkpoint for Atari Boxing. Across 1,000 trajectories, resampling recurrent memory once at imagined step 5 increases relative memory drift at step 10 by 81.0 percentage points under recorded actions and 85.3 under actor-selected actions, compared with matched latent-noise controls; both effects persist through step 15. We separately evaluate representation-level interventions on I-JEPA ViT-H/14. In 50 disjoint image pairs, plain attribution patching tracks exact encoder-head effects more closely, whereas an eight-step integrated estimate has higher correlation with exact block-output effects. Broadly, we aim to make rigorous interpretability tooling accessible for new world-model architectures as they appear.",
+    "publishedAt": "2027-01-02",
+    "author": "Bhavith Chandra Challagundla, Sanskar Pandey, Param Thakkar, Rishikesh Mallagundla, Yugandhar Reddy Gogireddy, Wenhao Lu, Hindol Roy Choudhury, Shravani Challagundla, Mohamed Deraz Nasr, Spursh Deshpande",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2611.36322v2",
+  "fetchedAt": "2027-01-02T08:58:15.678Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2611.36322v2",
+    "title": "Compiling Agent Traces into Typed Workflows for Cheaper and Faster Execution of Recurring Tasks",
+    "link": "https://arxiv.org/abs/2611.36322",
+    "description": "arXiv:2611.36322v2 Announce Type: replace Abstract: Large language model (LLM) agents can automate recurring multi-application workflows such as reconciling shared payments across messaging, note-taking, and payment applications, but an interactive reasoning loop for every request is slow, costly, and variable. Successful agent traces can be compiled into reusable software artifacts, yet it remains unclear how to separate deterministic operations from steps that require language understanding, and whether compiled workflows remain reliable under rephrasing. We propose a typed intermediate representation and trace-compilation framework that compiles successful traces into directed graphs with three node categories: EXECUTE for deterministic computation and application programming interface calls, DECIDE for bounded semantic choices over declared or runtime-enumerated candidates, and GENERATE for open-ended extraction under a typed schema. A deterministic engine owns control flow and validates semantic outputs, bindings, and graph transitions, while the representation makes each semantic call site explicit and lets specialized decision models replace general-purpose models without editing the workflow. On 60 held-out instances from six AppWorld families, compiled workflows solve 180/180 original runs and 60/60 diverse unseen paraphrases. Median execution cost on original requests falls 49x relative to the native agent and 47x relative to a skill-guided agent, with 46x faster execution. A matched Python script using the same decision model achieves similar execution costs ($0.26 versus $0.20 per 1,000 requests), indicating that the primary engineering advantage of the typed representation lies in explicit semantic interfaces, centralized validation, and interchangeable decision backends.",
+    "publishedAt": "2027-01-02",
+    "author": "Jorge Garcia-Carrasco, Javier Sanchis, Sandra Garcia-Ponsoda, Alejandro Mate, Juan Trujillo",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

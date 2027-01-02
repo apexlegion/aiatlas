@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2605.07129v3",
+  "fetchedAt": "2027-01-02T08:58:15.678Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2605.07129v3",
+    "title": "RRCM: Ranking-Driven Retrieval over Collaborative and Meta Memories for LLM Recommendation",
+    "link": "https://arxiv.org/abs/2605.07129",
+    "description": "arXiv:2605.07129v3 Announce Type: replace-cross Abstract: Large language models (LLMs) have emerged as a promising paradigm for recommender systems, offering strong semantic understanding and natural-language reasoning. Despite recent progress, LLM-based recommenders still face two challenges in constructing decision-relevant contexts from heterogeneous evidence. First, existing methods often rely on fixed context construction strategies: collaborative behavioral evidence and item-side metadata are typically incorporated through predefined prompts, static retrieval pipelines, or hand-crafted injection mechanisms, making it difficult to determine what information is truly beneficial for each instance. Second, rich metadata and interaction histories can easily overwhelm the context window, while aggressive compression or filtering may discard fine-grained evidence critical for ranking. To address these challenges, we propose RRCM, a ranking-driven retrieval-and-reasoning framework over collaborative and metadata memories for LLM-based agentic recommendation. Starting from a lightweight user history, RRCM learns whether to recommend directly, query either memory, or interleave queries to both as it reasons. Both memories are represented in natural language and accessed through a unified retrieval interface. We train RRCM with group relative policy optimization so that final top-k ranking quality guides retrieval decisions. RRCM improves NDCG@10 by 15.1-23.4% over the strongest baseline on each of three datasets.",
+    "publishedAt": "2027-01-02",
+    "author": "Shijun Li, Pranav Belligundu, Tianxin Wei, Wooseong Yang, Yu Wang, Joydeep Ghosh",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

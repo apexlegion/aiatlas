@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2604.10702v5",
+  "fetchedAt": "2027-01-02T08:58:15.678Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2604.10702v5",
+    "title": "Learned Modality Gating for Prostate MRI Lesion Segmentation: Five-Fold Component Contrasts and Gate Behavior in Convolutional and State-Space Networks",
+    "link": "https://arxiv.org/abs/2604.10702",
+    "description": "arXiv:2604.10702v5 Announce Type: replace-cross Abstract: Whether learned modality gating improves multi-sequence prostate MRI segmentation, and adapts weights to each case, is rarely tested against matched controls. On 1499 PI-CAI biparametric MRI studies resampled to a common grid, we trained a nested five-fold factorial crossing four fusion levels (no gate, fixed equal weights, learned constant weights, learned input-dependent gate) with deep supervision and modality dropout: 360 convolutional and 140 Mamba models. Under label-free whole-volume evaluation of held-out folds, the learned gate and fixed equal weights scored lower than concatenation in the convolutional network (learned - none -0.032, 95% CI -0.044 to -0.021; uniform - none -0.041), and input-dependent gating showed no clear difference from constant weights (+0.003, -0.002 to +0.008); its entry weights hardly varied between cases. In the Mamba network, 19 of 20 gating contrasts showed no clear difference. Inside a label-centered patch, context-averaged convolutional gating contrasts changed sign (+0.019) and the network ranking reversed. Selecting checkpoints by a label-free inner-fold score kept the PI-CAI deficits, not this sign change. Under added noise, gated convolutional models lost more than the non-gated one; the Mamba gate down-weighted zeroed sequences without an established detection benefit. Conclusions about fusion gates depended on the evaluation protocol and checkpoint selection.",
+    "publishedAt": "2027-01-02",
+    "author": "Yongbo Shu, Wenzhao Xie, Shanhu Yao, Zirui Xin, Luo Lei, Yue Zhou, Kewen Chen, Aijing Luo",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

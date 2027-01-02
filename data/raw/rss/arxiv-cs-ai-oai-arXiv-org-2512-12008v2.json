@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2512.12008v2",
+  "fetchedAt": "2027-01-02T08:58:15.678Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2512.12008v2",
+    "title": "Hold Onto That Thought: Assessing KV Cache Compression On Reasoning",
+    "link": "https://arxiv.org/abs/2512.12008",
+    "description": "arXiv:2512.12008v2 Announce Type: replace-cross Abstract: Large language models (LLMs) have demonstrated remarkable performance on long-context tasks, but are often bottlenecked by memory constraints. Namely, the KV cache, which is used to significantly speed up attention computations, grows linearly with context length. A suite of compression algorithms has been introduced to alleviate cache growth for single-turn queries by evicting unimportant tokens. However, several popular strategies are targeted towards the prefill phase, i.e., processing long prompt context, and their performance is rarely assessed on reasoning tasks requiring long decoding. In particular, short but complex prompts, such as those in benchmarks like GSM8K and MATH500, often benefit from multi-step reasoning and self-reflection, resulting in long reasoning sequences. In this work, we study the performance of several popular compression strategies on single-query long-reasoning tasks. We determine that heavy-hitter methods such as SCOPE, RPC, H2O and our SnapKV-D ecoding are dominant strategies for reasoning model cache compression. We also find that embedding and output similarity to uncompressed responses is positively correlated with performance.",
+    "publishedAt": "2027-01-02",
+    "author": "Minghui Liu, Aadi Palnitkar, Tahseen Rabbani, Kyle Rui Sang, Dixi Yao, Hyunwoo Jae, Shayan Shabihi, Kaiwen Chen, Fuheng Zhao, Kunpeng Zhang, Tian Li, Ce Zhang, Furong Huang",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

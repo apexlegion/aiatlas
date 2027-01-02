@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2611.36881v2",
+  "fetchedAt": "2027-01-02T08:58:15.678Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2611.36881v2",
+    "title": "WorldOcc: Real-Time Counterfactual Simulation in 3D Occupancy for Autonomous Driving",
+    "link": "https://arxiv.org/abs/2611.36881",
+    "description": "arXiv:2611.36881v2 Announce Type: replace Abstract: Interactive driving simulation faces a fundamental trade-off between geometric fidelity and computational efficiency: 2D vector simulators scale readily but discard 3D structure, elevation, and occlusion, whereas 3D graphics engines and neural renderers tie simulation speed to photorealistic image synthesis. While 3D semantic occupancy offers a compelling intermediate representation for perception and planning, recorded occupancy logs remain fixed to the original ego trajectory and cannot support counterfactual interaction. We introduce WorldOcc, a real-time 3D semantic occupancy simulator built on a policy-scene disentangled architecture. By decoupling static world geometry and non-planar terrain from dynamic actors, WorldOcc synthesizes counterfactual 3D occupancy observations under arbitrary ego and traffic motions through analytic rigid-body updates and view-consistent visibility modeling. We further prove that this explicit formulation admits a horizon-independent discretization error bound and exact fixed-viewpoint locality. Across six driving datasets, WorldOcc sustains stable geometric fidelity over extended rollouts, aligns closely with multi-modal scene representations, and runs orders of magnitude faster than 3D rendering simulators on commodity CPUs---making interactive 3D occupancy simulation lightweight enough to run directly in a web browser.",
+    "publishedAt": "2027-01-02",
+    "author": "Cong Feng, Jiakai Wang, Haozheng Wang, Pu Feng, Xuesong Bai, Hui He, Xianglong Liu",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

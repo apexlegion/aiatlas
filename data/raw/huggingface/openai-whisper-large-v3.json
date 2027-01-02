@@ -1,7 +1,7 @@
 {
   "source": "huggingface",
   "sourceId": "openai/whisper-large-v3",
-  "fetchedAt": "2027-01-01T09:35:47.193Z",
+  "fetchedAt": "2027-01-02T08:58:14.777Z",
   "data": {
     "_id": "654a84cadff2f49007ce6c37",
     "id": "openai/whisper-large-v3",
@@ -123,8 +123,8 @@
       "deploy:sagemaker",
       "region:us"
     ],
-    "downloads": 2853297,
-    "likes": 6622,
+    "downloads": 2847745,
+    "likes": 6624,
     "modelId": "openai/whisper-large-v3",
     "author": "openai",
     "sha": "06f233fe06e710322aca913c1bc4249a0d71fce1",
@@ -345,18 +345,20 @@
       }
     ],
     "spaces": [
+      "hf-audio/open_asr_leaderboard",
       "hf-audio/open_tts_leaderboard",
       "openai/whisper",
-      "fastgpu/vram-and-gpu-cost-calculator",
       "RollsRohid/kural-voice-studio",
-      "y3fai/SaudiASR",
-      "hugging-apps/llm-jp-live-v1",
       "hf-audio/whisper-large-v3",
+      "fastgpu/vram-and-gpu-cost-calculator",
+      "hugging-apps/llm-jp-live-v1",
+      "embedl/hfviewer",
       "phinam112/OmniVoice-Studio",
+      "y3fai/SaudiASR",
       "DayanIbrar/gaia-research-agent",
       "xclusivkhodes/clipper-app",
-      "embedl/hfviewer",
       "elmresearchcenter/open_universal_arabic_asr_leaderboard",
+      "treble-technologies/ffasr",
       "Hafsa0/darija-asr-cs",
       "kirupika26/voicestudio-test1",
       "AiJudgment/Youtube_Chelovechek",
@@ -414,7 +416,6 @@
       "distil-whisper/whisper-vs-distil-whisper",
       "cstr/transcribe_audio",
       "gobeldan/insanely-fast-whisper-webui",
-      "treble-technologies/ffasr",
       "alexnasa/HuMo_local",
       "devilent2/whisper-v3-zero",
       "wcy1122/MGM-Omni",
@@ -443,8 +444,7 @@
       "AFischer1985/AI-RAG-Interface-to-Hub",
       "yerang/LivePortrait",
       "FreedomIntelligence/EchoX",
-      "Olivier-Truong/whisper-large-v3",
-      "tensorlake/audio-extractors"
+      "Olivier-Truong/whisper-large-v3"
     ],
     "createdAt": "2023-11-07T18:41:14.000Z",
     "safetensors": {

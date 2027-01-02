@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2604.24162v3",
+  "fetchedAt": "2027-01-02T08:58:15.678Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2604.24162v3",
+    "title": "Defusing the Trigger: Trajectory-Informed Attention Rebalancing for LLM Backdoor Mitigation",
+    "link": "https://arxiv.org/abs/2604.24162",
+    "description": "arXiv:2604.24162v3 Announce Type: replace-cross Abstract: Deploying third-party open-weight large language models (LLMs) exposes services to implanted backdoors. Offline repairs require clean data to alter the model, yet struggle to erase backdoors without degrading general capabilities. Existing inference-time defenses keep weights frozen, yet often add costly generation-time overhead. In chat prompts, causal attention normally shifts across context tokens. Activated localized triggers instead tend to lock successive queries onto the same prompt positions from prefill into decoding. We introduce TIARA, an inference-time defense operating on a single frozen model without clean data or per-model calibration. During prefill, TIARA compares attention heads within each layer to attenuate tokens receiving persistent cross-query focus. It routes the freed weight to the sequence-initial token, a natural attention sink with minimal output impact. Because decoding still reads the prompt cache, prefill attenuation alone lets triggers reactivate. TIARA avoids per-token hooks by reformulating per-step attention routing to this sink as a single post-prefill value-cache update. One frozen TIARA configuration cuts mean macro attack success rate (ASR) from over 96% to 11.6% across seven 7B-70B models spanning five localized backdoor families. This soft attenuation toward the sink largely preserves general model capabilities. In vLLM chat serving, TIARA adds modest prefill overhead while retaining over 98% of native peak goodput on tested 8B and 70B models.",
+    "publishedAt": "2027-01-02",
+    "author": "Kaisheng Fan, Xunzhu Tang, Yishu Gao, Tegawend\\'e F. Bissyand\\'e, Weizhe Zhang",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

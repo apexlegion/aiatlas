@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2610.28479v2",
+  "fetchedAt": "2027-01-02T08:58:15.678Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2610.28479v2",
+    "title": "Claims of emergence in AI should be grounded in information decomposition",
+    "link": "https://arxiv.org/abs/2610.28479",
+    "description": "arXiv:2610.28479v2 Announce Type: replace Abstract: When a language model develops capabilities not traceable to its individual components, when a multi-agent AI system outperforms each agent on its own, or when a human-AI pair succeeds where either fails in isolation, AI researchers describe it as a case of \"synergy\" or \"emergence\". However, these are usually informal assessments not supported by a theoretical framework. This makes such claims impossible to compare or even meaningfully dispute. Here we argue that information decomposition can serve as a unifying formal framework to operationalize assessments about synergy in AI systems. Information decomposition provides a way to distinguish qualitatively different types of information, including unique information available from individual components, redundant information shared across multiple components, and synergistic information accessible only from parts taken together. This gives claims of emergence a precise, falsifiable criterion: a system's behavior is emergent only if it carries synergistic information about task-relevant outcomes. We apply this lens to attention heads, autonomous agents, and human-AI teams. We show how it organizes existing knowledge across scales and substrates. Finally, we generate testable predictions across these scales that separate subfields would otherwise overlook.",
+    "publishedAt": "2027-01-02",
+    "author": "Christoph Riedl, Fernando E. Rosas",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

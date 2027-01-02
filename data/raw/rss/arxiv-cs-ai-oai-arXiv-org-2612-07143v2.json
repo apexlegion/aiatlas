@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2612.07143v2",
+  "fetchedAt": "2027-01-02T08:58:15.678Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2612.07143v2",
+    "title": "GaNsZO: Gauss-Newton Step-sized Zeroth-Order Optimization for Memory-Efficient LLM Fine-Tuning",
+    "link": "https://arxiv.org/abs/2612.07143",
+    "description": "arXiv:2612.07143v2 Announce Type: replace-cross Abstract: Zeroth-order fine-tuning avoids backpropagation through the transformer. HiZOO estimates diagonal curvature using three loss evaluations per update and stores one estimate per parameter. Under strong smoothing, most estimates in the layers we study remain near initialization. We introduce GaNsZO, which adapts the stepsize using a single curvature scalar. GaNsZO estimates the slope and Gauss-Newton curvature along a random direction from the same hidden-state difference obtained in two forward passes. Only the output head and loss require differentiation. We bound the effect of sharing a mini-batch between the two estimates. On a fixed-dimensional quadratic with eigenvalues $1,\\ldots,1,\\kappa$ and exact derivatives along Gaussian directions, GaNsZO halves the expected loss gap in $O(\\sqrt{\\kappa})$ steps when the weight $\\alpha$ on the current curvature estimate satisfies $1-\\alpha=O(1/\\kappa)$. The best fixed stepsize requires $\\Theta(\\kappa)$ steps in the worst case. GaNsZO improves mean scores over MeZO and the corresponding HiZOO baseline on OPT and Llama. Across ten OPT-1.3B tasks, its estimated geometric mean speedup over HiZOO in reaching MeZO's final smoothed training loss is $5.95\\times$. On MultiRC, where inputs are longest and hidden states require the most memory on average, GaNsZO uses 21.9~GiB of peak GPU memory to fine-tune Llama-3.1-8B, 43\\% less than HiZOO.",
+    "publishedAt": "2027-01-02",
+    "author": "Xuanlin Yang, Zhoutong Wu, Pengyun Yue, Kun Yuan, Zhouchen Lin",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

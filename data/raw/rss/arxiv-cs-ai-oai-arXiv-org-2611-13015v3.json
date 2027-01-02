@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2611.13015v3",
+  "fetchedAt": "2027-01-02T08:58:15.678Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2611.13015v3",
+    "title": "Ask2Decide: Benchmarking How Well LLM Agents Acquire Decision-Relevant Information from Humans",
+    "link": "https://arxiv.org/abs/2611.13015",
+    "description": "arXiv:2611.13015v3 Announce Type: replace Abstract: Optimization benchmarks for LLMs typically provide complete problem statements, yet in operational decisions such as train scheduling and vehicle routing, some decisive facts are known only to humans and LLMs have to ask for them. Existing interactive evaluations rarely measure how much a missing fact costs the decision, and often simulate humans with uncalibrated LLMs that volunteer facts real people would leave unsaid. We introduce Ask2Decide, a benchmark of 130 planning tasks, including 25 real-world cases. Each has an underlying optimization model, so a solver can score plans and quantify how much each hidden fact matters. A simulated operator, calibrated to human replies from a 46-participant study, holds these facts. Without such calibration, an LLM simulator states the missing fact in 98% of its replies to an incorrect plan, versus 61% for real people. Across ten LLMs, acquiring missing facts is a greater bottleneck than planning for most: even the three that plan nearly optimally with full information submit infeasible initial plans on 47-72% of tasks in the interactive setting. LLMs often settle for partial answers and show little preference for the facts that matter to the decision. After a rejected plan they often recover, either because the rejection states a missed fact or by asking about it afterwards. Obtaining decision-relevant information from humans is thus a distinct skill from planning, and one where current LLMs still fall short.",
+    "publishedAt": "2027-01-02",
+    "author": "Yuhan Tang, Ke Fan, Xinkai Zou, Baichuan Mo, Haoze He, Kangxin Cui, Ao Qu, Ou Zheng, Jiangbo Yu, Xuan Jiang, Haris N. Koutsopoulos, Jinhua Zhao, Yuan Zhou",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}

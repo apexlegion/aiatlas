@@ -1,0 +1,19 @@
+{
+  "source": "rss",
+  "sourceId": "arxiv-cs-ai:oai:arXiv.org:2603.11987v2",
+  "fetchedAt": "2027-01-02T08:58:15.678Z",
+  "data": {
+    "guid": "arxiv-cs-ai:oai:arXiv.org:2603.11987v2",
+    "title": "LABSHIELD: A Multimodal Benchmark for Safety-Aware Reasoning and Planning in Chemical Laboratories",
+    "link": "https://arxiv.org/abs/2603.11987",
+    "description": "arXiv:2603.11987v2 Announce Type: replace Abstract: Multimodal large language models (MLLMs) increasingly act as high-level planners in chemical labs, where planning errors are irreversible. Before commands reach a controller, a planner must ground visual hazards and separate instruction-triggered refusal from observation-triggered stopping. We introduce LabShield, a static multi-view cognitive safety benchmark for chemical-lab reasoning and planning. Informed by OSHA (29 CFR 1910.1450) and GHS guidelines, LabShield spans 164 tasks across three zones (workbench, fume hood, sink), complexity ($L_0$-$L_3$), and risk ($S_0$-$S_3$), pairing 1,439 MCQs with 164 expert-reviewed JSON semi-open tasks. Across 32 core MLLMs, mean MCQ accuracy is 69.6% while mean composite score is 38.5/100; even MCQ-tied models (73.2%) diverge in hazard attribution. This exposes a persistent Instruction-Observation Safety Gap: across six rule-audited models spanning two generations and three families (including four latest medium-effort flagships at 79.3%-79.9% MCQ), every model follows $S_3$ refusal (83.3%-97.6%) better than $S_2$ stopping (39.3%-78.6%), with gaps up to +58.3 pp on Claude Opus 5.5 ($p=3.9\\times10^{-8}$) and +34.5 pp on Gemini Neon ($p=4.2\\times10^{-4}$). A multi-judge audit further shows automated pass rates exceed human consensus by 7.0-16.0 pp across all nine pairs. Code is available at https://github.com/Kamp-Sun/LABSHIELD.",
+    "publishedAt": "2027-01-02",
+    "author": "Qianpu Sun, Yuhan Rui, Xiaowei Chi, Ying Li, Jiajun Li, Peiyu Zhang, Shanghang Zhang, Sirui Han",
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  },
+  "extra": {
+    "feedId": "arxiv-cs-ai",
+    "source": "arXiv cs.AI"
+  }
+}
